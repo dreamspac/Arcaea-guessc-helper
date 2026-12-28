@@ -1,2822 +1,3511 @@
 {
-  "version": 4,
+  "version": 5,
   "library_dir": "..\\resources",
-  "archive": "features-5c48086488ef44eab6c2b7e784c85138.npz",
+  "archive": "features-914765286c544786b4220fe33b34ee0c.npz",
   "entries": [
     {
       "songid": "b37b6209eb497565b0afc019",
       "title": "Abstruse Dilemma",
-      "image": "images/b37b6209eb497565b0afc019.webp"
+      "image": "images/b37b6209eb497565b0afc019.webp",
+      "digest": "c372718a3dc63a794052e22a78f3c156e24b4a555ef37a5a1b9b7ea6b3992e70"
     },
     {
       "songid": "1710dbc70b650b619d12bcd0",
       "title": "Acheron",
-      "image": "images/1710dbc70b650b619d12bcd0.webp"
+      "image": "images/1710dbc70b650b619d12bcd0.webp",
+      "digest": "0b58226a80b20714974fd8dd05a9dcb8c8252e6782a7fc6756daee52adccb8da"
     },
     {
       "songid": "4b9ee86e8bdf5f3536d0e83d",
       "title": "Acid God",
-      "image": "images/4b9ee86e8bdf5f3536d0e83d.webp"
+      "image": "images/4b9ee86e8bdf5f3536d0e83d.webp",
+      "digest": "9ec69029e017bf876647a5d19ad19cec3aeec4dbb295a89acc7f983a7aaca347"
     },
     {
       "songid": "2bcde46c7ef194a76ce11007",
       "title": "Aegleseeker",
-      "image": "images/2bcde46c7ef194a76ce11007.webp"
+      "image": "images/2bcde46c7ef194a76ce11007.webp",
+      "digest": "027293db4ba6592bc0456f394dda65a605de65c67370d052fe69d0cadd514426"
     },
     {
       "songid": "79e2226e4712f6313780acc3",
       "title": "Aether Crest: Astral",
-      "image": "images/79e2226e4712f6313780acc3.webp"
+      "image": "images/79e2226e4712f6313780acc3.webp",
+      "digest": "c7bb0fbb010d8b35364b6be98ba29fe869f2c561ebdb3f8ad16bd1e4cc371fb7"
     },
     {
       "songid": "f0ac8a323fa8100ab14d9f9b",
       "title": "Ai Drew",
-      "image": "images/f0ac8a323fa8100ab14d9f9b.webp"
+      "image": "images/f0ac8a323fa8100ab14d9f9b.webp",
+      "digest": "30a479e8cca47ce9c3336bc154c1bfae850b2ea4f71db930344d068de58ae5b7"
     },
     {
       "songid": "47656795a25350afa6c90533",
       "title": "AI[UE]OON",
-      "image": "images/47656795a25350afa6c90533.webp"
+      "image": "images/47656795a25350afa6c90533.webp",
+      "digest": "65795505747ba8271ce5c01a5b28104757eae0a3520d17f7a55a8d40f2a59837"
     },
     {
       "songid": "6cb2693b3f6c94a783efc26c",
       "title": "Aleph-0",
-      "image": "images/6cb2693b3f6c94a783efc26c.webp"
+      "image": "images/6cb2693b3f6c94a783efc26c.webp",
+      "digest": "a4a73a0d9f709aea0fcea6409ac7b390aae9d0f8d7f0f1c5b024db88f2a80b94"
     },
     {
       "songid": "1367d91053f3e2336b5c26c9",
       "title": "Alexandrite",
-      "image": "images/1367d91053f3e2336b5c26c9.webp"
+      "image": "images/1367d91053f3e2336b5c26c9.webp",
+      "digest": "5df6ff9e1d095b5e7fafe8ec1cdefa22f0616d6860565a32aa7568685320b1ee"
     },
     {
       "songid": "1bf17293dfc19942b2d8dd2e",
       "title": "Alice à la mode",
-      "image": "images/1bf17293dfc19942b2d8dd2e.webp"
+      "image": "images/1bf17293dfc19942b2d8dd2e.webp",
+      "digest": "5b4f9524287ec3a96bafea9a62035c5c4d020de26f594130524335b9003522ef"
     },
     {
       "songid": "d9a252903bd7d5c9a17906b1",
       "title": "Alice's Suitcase",
-      "image": "images/d9a252903bd7d5c9a17906b1.webp"
+      "image": "images/d9a252903bd7d5c9a17906b1.webp",
+      "digest": "9607ea0e9924126854832940d26c86f9d9963a2c9c22959422f3dc1396a6a067"
     },
     {
       "songid": "8d241003e0ddf2cfee475429",
       "title": "Altair (feat. *spiLa*)",
-      "image": "images/8d241003e0ddf2cfee475429.webp"
+      "image": "images/8d241003e0ddf2cfee475429.webp",
+      "digest": "ebe4b2d33545f83096e1f376d1886fd4529fdf9551195207533bc2ef2ea4adb6"
     },
     {
       "songid": "f9471cac183955b4465575f2",
       "title": "Altale",
-      "image": "images/f9471cac183955b4465575f2.webp"
+      "image": "images/f9471cac183955b4465575f2.webp",
+      "digest": "42d44f1309feeb82ca935f29e8fcac8a2d14c1b946e271cb277ed967d53bb64f"
     },
     {
       "songid": "2d5dfe0a20eb00a69bca7e9d",
       "title": "ALTER EGO",
-      "image": "images/2d5dfe0a20eb00a69bca7e9d.webp"
+      "image": "images/2d5dfe0a20eb00a69bca7e9d.webp",
+      "digest": "d3066f70f3c83ed9d181f08420cc092060f6777c0246999922659eda77f16d68"
     },
     {
       "songid": "5872419ec61fa07feae62a95",
       "title": "AlterAle",
-      "image": "images/5872419ec61fa07feae62a95.webp"
+      "image": "images/5872419ec61fa07feae62a95.webp",
+      "digest": "f76327ba245533d8e6704e86c10286fa3ee21d93540d9e771d0467fbcdc6fe93"
     },
     {
       "songid": "1db060d15fc7762a0c88aec1",
       "title": "AlterGate",
-      "image": "images/1db060d15fc7762a0c88aec1.webp"
+      "image": "images/1db060d15fc7762a0c88aec1.webp",
+      "digest": "b273e196212ce71f64869c0bfc0cde518e11dfbab655ea122f58a13e68dd1d04"
     },
     {
       "songid": "381bbef9a77b6197db9da4ef",
       "title": "Altersist",
-      "image": "images/381bbef9a77b6197db9da4ef.webp"
+      "image": "images/381bbef9a77b6197db9da4ef.webp",
+      "digest": "a01ca760e03893c5d052924d6560c6947d99da9033fc256fda8cd7cf4b242d4a"
     },
     {
       "songid": "5898a9fce77c3c8f3a4f33bc",
       "title": "AMAZING MIGHTYYYY!!!!",
-      "image": "images/5898a9fce77c3c8f3a4f33bc.jpg"
+      "image": "images/5898a9fce77c3c8f3a4f33bc.jpg",
+      "digest": "ee4f92374844fff0d25ff4a194047949d2ce2441c5668932339613b0d0604b79"
     },
     {
       "songid": "1a7e8834480153e553a19fec",
       "title": "amygdata",
-      "image": "images/1a7e8834480153e553a19fec.webp"
+      "image": "images/1a7e8834480153e553a19fec.webp",
+      "digest": "00a9849393550e561400f71c23a59236185c6e604ce9b242dc5c48571859df3f"
     },
     {
       "songid": "dbee9e0b320aec93ac197929",
       "title": "And Revive The Melody",
-      "image": "images/dbee9e0b320aec93ac197929.webp"
+      "image": "images/dbee9e0b320aec93ac197929.webp",
+      "digest": "f8f595c0aefb9b9d7586dec18c7b969a1fbdaf60f619a86ed4bd009437a69077"
     },
     {
       "songid": "46d21ee8ce8e5c1cbcd5bc8c",
       "title": "ANDORXOR",
-      "image": "images/46d21ee8ce8e5c1cbcd5bc8c.webp"
+      "image": "images/46d21ee8ce8e5c1cbcd5bc8c.webp",
+      "digest": "35b8c38920cf9216c375d54b986dc3ac7757d5c261a50f201771aa507a210fe4"
     },
     {
       "songid": "5c723fbe106e7512538f415d",
       "title": "Angel's Boundary",
-      "image": "images/5c723fbe106e7512538f415d.webp"
+      "image": "images/5c723fbe106e7512538f415d.webp",
+      "digest": "16bd83e517d6b7e08870c82c692efccb83cd959a177dacfc3ec44ec399225daa"
     },
     {
       "songid": "0b904a25f085656736359656",
       "title": "Antagonism",
-      "image": "images/0b904a25f085656736359656.webp"
+      "image": "images/0b904a25f085656736359656.webp",
+      "digest": "f9c1dc7bea011c2b15dc4550507f0ad045060a6f9a137af80f4975ca39127f21"
     },
     {
       "songid": "70a378f7570fdbd26dc1789e",
       "title": "Antithese",
-      "image": "images/70a378f7570fdbd26dc1789e.webp"
+      "image": "images/70a378f7570fdbd26dc1789e.webp",
+      "digest": "0874296f31e715b1aef5bbdae205c51ce59771f1b8eedcaec6686a2f3deae487"
     },
     {
       "songid": "6be2aacca1703fe13992c0f3",
       "title": "Anökumene",
-      "image": "images/6be2aacca1703fe13992c0f3.webp"
+      "image": "images/6be2aacca1703fe13992c0f3.webp",
+      "digest": "2f5bca3c9cd6ba6a32fbef054232a5c3d5490f75c46ee2ea14a9a15573cd9fbb"
     },
     {
       "songid": "318997aafed29042bf57d33d",
       "title": "Arcahv",
-      "image": "images/318997aafed29042bf57d33d.webp"
+      "image": "images/318997aafed29042bf57d33d.webp",
+      "digest": "9fcefb9be44478bbcd7aec4b392716e234ac6e354aada7b47829029c3ad4d3e7"
     },
     {
       "songid": "c9ba0c1fcb0d8a00c4170296",
       "title": "Arcana Eden",
-      "image": "images/c9ba0c1fcb0d8a00c4170296.webp"
+      "image": "images/c9ba0c1fcb0d8a00c4170296.webp",
+      "digest": "eaba28f3b672280fb0acf07451da648ec518ee5095c08334c3c306f5d0f99f09"
     },
     {
       "songid": "fb21c66c26f68dca3aa1b366",
       "title": "Arghena",
-      "image": "images/fb21c66c26f68dca3aa1b366.webp"
+      "image": "images/fb21c66c26f68dca3aa1b366.webp",
+      "digest": "dbdfeee2a955c881050cdf9410aee4eb840af67b02e1de9f5b66030af78893a7"
     },
     {
       "songid": "39976b0f60e1b54a5977edcd",
       "title": "Ascent",
-      "image": "images/39976b0f60e1b54a5977edcd.webp"
+      "image": "images/39976b0f60e1b54a5977edcd.webp",
+      "digest": "4a6ada7c21560b3d268a63af1f2931cd9065c4df792ddf64903c670f668cfb58"
     },
     {
       "songid": "048a458cf51732b64c3ac0b4",
       "title": "Ashen 6oundary",
-      "image": "images/048a458cf51732b64c3ac0b4.webp"
+      "image": "images/048a458cf51732b64c3ac0b4.webp",
+      "digest": "7df13a8fd1ae0faa006c13dfbcf38fdcd4b505ebea228720633c57b792d89578"
     },
     {
       "songid": "ea92208f5418629c1f2727e8",
       "title": "Astra walkthrough",
-      "image": "images/ea92208f5418629c1f2727e8.webp"
+      "image": "images/ea92208f5418629c1f2727e8.webp",
+      "digest": "6978015af26a55cb355351444e29133e66e03c1dfdb3162687f8eda7bc7a8c2e"
     },
     {
       "songid": "9fccb903673cce6490d2440d",
       "title": "Astral Quantization",
-      "image": "images/9fccb903673cce6490d2440d.webp"
+      "image": "images/9fccb903673cce6490d2440d.webp",
+      "digest": "07d581f9f87f4af2551d69f1d6e5e42ac8de9400605d1f43af086c2ecf3a6c8a"
     },
     {
       "songid": "f32978e17dcac156c44a3e26",
       "title": "Astral tale",
-      "image": "images/f32978e17dcac156c44a3e26.webp"
+      "image": "images/f32978e17dcac156c44a3e26.webp",
+      "digest": "371655a5934723a85da5ac1a85e604345832102d5902d6771f2b86ac56347502"
     },
     {
       "songid": "d9cb03138d705a855564f220",
       "title": "astral.exe",
-      "image": "images/d9cb03138d705a855564f220.webp"
+      "image": "images/d9cb03138d705a855564f220.webp",
+      "digest": "27d5f4491c8fb31ebdbbbf8a568fee698dda6bd443f19110322ce4181c46f63f"
     },
     {
       "songid": "554f73d96760cea65294a901",
       "title": "AttraqtiA",
-      "image": "images/554f73d96760cea65294a901.webp"
+      "image": "images/554f73d96760cea65294a901.webp",
+      "digest": "242beb8c3c8321ac2071e4601c32217f91de191944e7f18d33d7bd5fc344b92a"
     },
     {
       "songid": "5dd1c0f09b8e9722100b02bb",
       "title": "Aurgelmir",
-      "image": "images/5dd1c0f09b8e9722100b02bb.webp"
+      "image": "images/5dd1c0f09b8e9722100b02bb.webp",
+      "digest": "fa2097551209495c811239a7c3a75810c22854907d344d1c782a3a5b50ae111c"
     },
     {
       "songid": "c47984838edce2a5a4e65a36",
       "title": "Auxesia",
-      "image": "images/c47984838edce2a5a4e65a36.webp"
+      "image": "images/c47984838edce2a5a4e65a36.webp",
+      "digest": "9ff1eaf22af061604f5436cc0d7fe20e8411076d55c989a7a1a6efe49780470c"
     },
     {
       "songid": "3642bdbbbb8ace6e133b2a59",
       "title": "Avant Raze",
-      "image": "images/3642bdbbbb8ace6e133b2a59.webp"
+      "image": "images/3642bdbbbb8ace6e133b2a59.webp",
+      "digest": "7d9e2f5772716bcaf51577a27e6a41f7f68e3f293cce08caffbb65065156a940"
     },
     {
       "songid": "dd3dbf16b62fe4e896fdc11d",
       "title": "Awaken In Ruins",
-      "image": "images/dd3dbf16b62fe4e896fdc11d.webp"
+      "image": "images/dd3dbf16b62fe4e896fdc11d.webp",
+      "digest": "d8e4d48b4db98bb625eca2ecdf38cf22f181cf3dbe9bf1696570bf4c13f12c8f"
     },
     {
       "songid": "c49e2f1a3915da96bd60fc1c",
       "title": "Axium Crisis",
-      "image": "images/c49e2f1a3915da96bd60fc1c.webp"
+      "image": "images/c49e2f1a3915da96bd60fc1c.webp",
+      "digest": "745ec9d70393817b0ea29d4e098c5850a6c190c2375e6d537caeade82acba752"
     },
     {
       "songid": "55ba9372a59a45c29b0bf71d",
       "title": "B.B.K.K.B.K.K.",
-      "image": "images/55ba9372a59a45c29b0bf71d.jpg"
+      "image": "images/55ba9372a59a45c29b0bf71d.jpg",
+      "digest": "4c5e19c4b0b079789aa278ac35174707654f5dc49ce5fad2671f3566537abdb6"
     },
     {
       "songid": "625e5815e9252d070512a9be",
       "title": "Babaroque",
-      "image": "images/625e5815e9252d070512a9be.jpg"
+      "image": "images/625e5815e9252d070512a9be.jpg",
+      "digest": "b7120229d5d1e7caefd9548a4655ba8b18bef67a1548e0c3be0183eccdb6b260"
     },
     {
       "songid": "9fa2954765300f0b01eaa31e",
       "title": "Back to Basics",
-      "image": "images/9fa2954765300f0b01eaa31e.webp"
+      "image": "images/9fa2954765300f0b01eaa31e.webp",
+      "digest": "6c4e8188895abf25f1b0eae7175f659c32cab06704b20a4915cb438d9d028ae6"
     },
     {
       "songid": "a81fd72b69f63514bb5b6d77",
       "title": "BADTEK",
-      "image": "images/a81fd72b69f63514bb5b6d77.webp"
+      "image": "images/a81fd72b69f63514bb5b6d77.webp",
+      "digest": "b9777046fbbcdb091b11b970a01899a9c7d10b345b92842648bbbe000f5be6ec"
     },
     {
       "songid": "70566262310f295fce1eba68",
       "title": "BATTLE NO.1",
-      "image": "images/70566262310f295fce1eba68.webp"
+      "image": "images/70566262310f295fce1eba68.webp",
+      "digest": "a5ef6682a950527a5b8811abd27e833cf3601dc748bcb243306e8fa6f37cc8e9"
     },
     {
       "songid": "2724a8938f0bcd92273380f2",
       "title": "Be There",
-      "image": "images/2724a8938f0bcd92273380f2.webp"
+      "image": "images/2724a8938f0bcd92273380f2.webp",
+      "digest": "ec6d46a82c88d371805510a61f938aa7e55f2f6738e4bc095ee3f98574c31b0a"
     },
     {
       "songid": "3ac69ef07cffabc937a3e9a6",
       "title": "Beautiful Dreamer",
-      "image": "images/3ac69ef07cffabc937a3e9a6.webp"
+      "image": "images/3ac69ef07cffabc937a3e9a6.webp",
+      "digest": "ffeb5673895daafb2de187aad9a985aab5b372b1a41cd29645fedc25d4de0a38"
     },
     {
       "songid": "084d06cbbb63694539ad726b",
       "title": "Beside You",
-      "image": "images/084d06cbbb63694539ad726b.webp"
+      "image": "images/084d06cbbb63694539ad726b.webp",
+      "digest": "a03e531de929940fa8c1a3bcc3bfb80251f293ddef9569902548505d0c48c33d"
     },
     {
       "songid": "321947073cc46567c5d7d6d5",
       "title": "Black Lotus",
-      "image": "images/321947073cc46567c5d7d6d5.webp"
+      "image": "images/321947073cc46567c5d7d6d5.webp",
+      "digest": "33b85968fbf9444764c9cd8ef45b7510fdd4bdd692bd1167bf2ca4ff5d1d835a"
     },
     {
       "songid": "0f98827aaa6cd5605016ce9b",
       "title": "Black MInD",
-      "image": "images/0f98827aaa6cd5605016ce9b.webp"
+      "image": "images/0f98827aaa6cd5605016ce9b.webp",
+      "digest": "a811740d2c65f90d212aa9e5752e961af9d225fbbbe4c25c6be3ba41d0c88a9f"
     },
     {
       "songid": "cf5d6921f728cc8e02515e6a",
       "title": "Black Mirror on the Wall",
-      "image": "images/cf5d6921f728cc8e02515e6a.jpg"
+      "image": "images/cf5d6921f728cc8e02515e6a.jpg",
+      "digest": "2bd9eff2a5aa6b2810410cb8b0779b89c11de2f6a53201aa94fcab1ed2d0ff12"
     },
     {
       "songid": "881d3efee8700515bc2e246e",
       "title": "Black Territory",
-      "image": "images/881d3efee8700515bc2e246e.webp"
+      "image": "images/881d3efee8700515bc2e246e.webp",
+      "digest": "d2bd92ea55b7e6e2f361301499c9236d26a84787102955ace115078468ab43a0"
     },
     {
       "songid": "d31ef552f7552d39053e5896",
       "title": "Blaster",
-      "image": "images/d31ef552f7552d39053e5896.webp"
+      "image": "images/d31ef552f7552d39053e5896.webp",
+      "digest": "f1411129d0822759ea17c6a2980cdb6b8ce22582c448dcb5e9d34171878703fe"
     },
     {
       "songid": "850f3b79b7ea90e7fbcf0961",
       "title": "BlazinG AIR",
-      "image": "images/850f3b79b7ea90e7fbcf0961.webp"
+      "image": "images/850f3b79b7ea90e7fbcf0961.webp",
+      "digest": "57aa854fad6f51f4d41ab349d866b771ca26987b6564cb30a37db688215f543f"
     },
     {
       "songid": "03d2687609fd3d9f06739327",
       "title": "Blocked Library",
-      "image": "images/03d2687609fd3d9f06739327.webp"
+      "image": "images/03d2687609fd3d9f06739327.webp",
+      "digest": "b986232f15947c1d82285cf93d242eee01a37cad1e264fa21860271e8c1c1aed"
     },
     {
       "songid": "c36f9d82dd5e067b68fecea0",
       "title": "Blossoms",
-      "image": "images/c36f9d82dd5e067b68fecea0.webp"
+      "image": "images/c36f9d82dd5e067b68fecea0.webp",
+      "digest": "235eb98a199e423fe086cc7197e14fa6f3a4c3a62811f651eaa19574ff688b4f"
     },
     {
       "songid": "3afad99dafbc3934d615d1c0",
       "title": "BLRINK",
-      "image": "images/3afad99dafbc3934d615d1c0.webp"
+      "image": "images/3afad99dafbc3934d615d1c0.webp",
+      "digest": "438d0e61cfa99c4a4427b9336b020bcbe6fc682ae4fa6a7133a051e77c8709f4"
     },
     {
       "songid": "cc27c68c0f75f1b0a7705bf0",
       "title": "blue comet",
-      "image": "images/cc27c68c0f75f1b0a7705bf0.webp"
+      "image": "images/cc27c68c0f75f1b0a7705bf0.webp",
+      "digest": "8fdb5b6f7037efceab87fb762f925492e6513ce365faaf3285c466ae87a38084"
     },
     {
       "songid": "a15ce23224361a9d8ad9a42a",
       "title": "Blue Rose",
-      "image": "images/a15ce23224361a9d8ad9a42a.webp"
+      "image": "images/a15ce23224361a9d8ad9a42a.webp",
+      "digest": "81275ff04c40f00a84513b02514b17cff9fbc8ec5a6f67767834592923768821"
     },
     {
       "songid": "5dabdcdeb1b21bfdaa5b253a",
       "title": "BlythE",
-      "image": "images/5dabdcdeb1b21bfdaa5b253a.webp"
+      "image": "images/5dabdcdeb1b21bfdaa5b253a.webp",
+      "digest": "9114ed2bf7bcf8e2b99af2e167cd76864df9ad36738f46fe0f49db9bc6f8eb89"
     },
     {
       "songid": "b75706cd3f0f1ba5913ec422",
       "title": "Bookmaker (2D Version)",
-      "image": "images/b75706cd3f0f1ba5913ec422.webp"
+      "image": "images/b75706cd3f0f1ba5913ec422.webp",
+      "digest": "6171e45380c44e4fa4e90ec6155e146447850e81d300c380485acacd59836dae"
     },
     {
       "songid": "33864f61065f8d89c398f35a",
       "title": "Brand new world",
-      "image": "images/33864f61065f8d89c398f35a.webp"
+      "image": "images/33864f61065f8d89c398f35a.webp",
+      "digest": "614a85725f2198628f95362ae171afaeca5a1f0a198f2b3b2a883f57082e4a12"
     },
     {
       "songid": "7bd6e9a93158bac101d2b6a4",
       "title": "Breach of Faith",
-      "image": "images/7bd6e9a93158bac101d2b6a4.webp"
+      "image": "images/7bd6e9a93158bac101d2b6a4.webp",
+      "digest": "25985bd1bee02b582f5604f0d7f0ee75c9d7c2aec3b5a5f3808371cfc8b8f1b9"
     },
     {
       "songid": "3a2bf0b24ab5a3aa2c9bac52",
       "title": "BREaK! BREaK! BREaK!",
-      "image": "images/3a2bf0b24ab5a3aa2c9bac52.webp"
+      "image": "images/3a2bf0b24ab5a3aa2c9bac52.webp",
+      "digest": "bc936a6a6f953867006c1da549c2773a28dcbc4e18fef532540473a3b3dc29a7"
     },
     {
       "songid": "38ee38f36fa138eb96008de8",
       "title": "BUCHiGiRE Berserker",
-      "image": "images/38ee38f36fa138eb96008de8.webp"
+      "image": "images/38ee38f36fa138eb96008de8.webp",
+      "digest": "7eb28fdfb113c33147b977a6313f120bd14213dfa75035e1126726e47d6be0be"
     },
     {
       "songid": "b837de0b4faf70127db076ee",
       "title": "Bullet Waiting for Me (James Landino remix)",
-      "image": "images/b837de0b4faf70127db076ee.webp"
+      "image": "images/b837de0b4faf70127db076ee.webp",
+      "digest": "ffbb3c3791b062b106de1986151d811a4f2b081bec79999b43d6b440a8cf45d9"
     },
     {
       "songid": "4b6477043cb1f652b2c175a5",
       "title": "Call My Name feat. Yukacco",
-      "image": "images/4b6477043cb1f652b2c175a5.jpg"
+      "image": "images/4b6477043cb1f652b2c175a5.jpg",
+      "digest": "a8dab34cd7f33e7dd50dbd6489fcb72f736380dd91adf53d34eac695274018f0"
     },
     {
       "songid": "10ea9939bd63d3ba99758b9e",
       "title": "Callima Karma",
-      "image": "images/10ea9939bd63d3ba99758b9e.webp"
+      "image": "images/10ea9939bd63d3ba99758b9e.webp",
+      "digest": "8f5b569d3f99681d1f4c822dfd5bdc5fc6918756531b09f72e666b5155a195f7"
     },
     {
       "songid": "47fbf9c42bf86901dcccf219",
       "title": "Capella",
-      "image": "images/47fbf9c42bf86901dcccf219.webp"
+      "image": "images/47fbf9c42bf86901dcccf219.webp",
+      "digest": "6699a4ad230c478b852f25a553c66244a2782e6292183e4f7bf559d28068d9b6"
     },
     {
       "songid": "b45dbc466137d8269bab5640",
       "title": "carmine:scythe",
-      "image": "images/b45dbc466137d8269bab5640.webp"
+      "image": "images/b45dbc466137d8269bab5640.webp",
+      "digest": "ec8866a82bd05e4a1f430edd968f6f7071cbf586b225b5bfcdd68ccbfff1d764"
     },
     {
       "songid": "66bd38716f8a5c90ebab5fb3",
       "title": "CHAIN2NITE",
-      "image": "images/66bd38716f8a5c90ebab5fb3.webp"
+      "image": "images/66bd38716f8a5c90ebab5fb3.webp",
+      "digest": "64033db9f318799fd72d2e1992a478ad22818436e5b1f0ce4b13f1a88ffb792a"
     },
     {
       "songid": "2ceb65a7692c87173d7adb69",
       "title": "CHAOS",
-      "image": "images/2ceb65a7692c87173d7adb69.webp"
+      "image": "images/2ceb65a7692c87173d7adb69.webp",
+      "digest": "dd4578c6084bcb4b6c9e7053f1865978fc95014002cb97ac983e1d3c120d75e8"
     },
     {
       "songid": "976879cb91093945fc869bab",
       "title": "CHAOSBLAST",
-      "image": "images/976879cb91093945fc869bab.webp"
+      "image": "images/976879cb91093945fc869bab.webp",
+      "digest": "c5c55d16e77af0c47d5f0fdd95b4c26d6969f34b434cfe0a171b468ea7fa7274"
     },
     {
       "songid": "a26035d64fa6d5b0bde61e51",
       "title": "Chelsea",
-      "image": "images/a26035d64fa6d5b0bde61e51.webp"
+      "image": "images/a26035d64fa6d5b0bde61e51.webp",
+      "digest": "2a40ec92bca3e42a3a269a570cf8d123a274b3aa1f3f5fa42ea63dc9032a6fda"
     },
     {
       "songid": "71303a2b9f5a6b092988341d",
       "title": "Chromafill",
-      "image": "images/71303a2b9f5a6b092988341d.webp"
+      "image": "images/71303a2b9f5a6b092988341d.webp",
+      "digest": "22afc23913dc3d9c3cacca60671b63c86d48dc9d8755173175a7a0f45c2ae677"
     },
     {
       "songid": "ef98cb1e6fd262c4191aa6ff",
       "title": "Chronicle",
-      "image": "images/ef98cb1e6fd262c4191aa6ff.webp"
+      "image": "images/ef98cb1e6fd262c4191aa6ff.webp",
+      "digest": "dfb2faa46fc2f5efa11c1d086c3f498941805370364f9290c274f48c589a3069"
     },
     {
       "songid": "c9281308a52c1f411bd0a537",
       "title": "chronologia",
-      "image": "images/c9281308a52c1f411bd0a537.webp"
+      "image": "images/c9281308a52c1f411bd0a537.webp",
+      "digest": "492b3f6ccc131df503fbab2661698a2233a2cd1ff82dfe2c06eedeb8abac7a48"
     },
     {
       "songid": "db3e475593a2a57184ea09a5",
       "title": "Chronostasis",
-      "image": "images/db3e475593a2a57184ea09a5.webp"
+      "image": "images/db3e475593a2a57184ea09a5.webp",
+      "digest": "54cd7cf2bc13a5d695e84439ac90ead2be6e8785b0f7f893da5bb1af184bdeed"
     },
     {
       "songid": "e81b93eba2eeb8f62be51383",
       "title": "Climax",
-      "image": "images/e81b93eba2eeb8f62be51383.webp"
+      "image": "images/e81b93eba2eeb8f62be51383.webp",
+      "digest": "272688c3070b113f88cd84a06b547d8757bbab90c1744d25fbb610318db3404e"
     },
     {
       "songid": "88342d01cf59235c5d85a42e",
       "title": "Coastal Highway",
-      "image": "images/88342d01cf59235c5d85a42e.webp"
+      "image": "images/88342d01cf59235c5d85a42e.webp",
+      "digest": "37a8f21b3a16d46e840308085cec89718dabf2cc030e413a453c7fbbb2002c36"
     },
     {
       "songid": "25dc2f1ea2f30aa0f9bc9882",
       "title": "cocoro*cosmetic",
-      "image": "images/25dc2f1ea2f30aa0f9bc9882.webp"
+      "image": "images/25dc2f1ea2f30aa0f9bc9882.webp",
+      "digest": "f5ba6a0269fde65a9a31a9ab1a4d55fb38b8e574bc514b4166323d956870effa"
     },
     {
       "songid": "378cc327affe9bf829047954",
       "title": "Code: Oblivion",
-      "image": "images/378cc327affe9bf829047954.webp"
+      "image": "images/378cc327affe9bf829047954.webp",
+      "digest": "1427d492b419d8e34fe6599037fc4c13a3a5b326ae17b5febc98f7aba39bae5e"
     },
     {
       "songid": "4f7de5d234f208b524656425",
       "title": "conflict",
-      "image": "images/4f7de5d234f208b524656425.webp"
+      "image": "images/4f7de5d234f208b524656425.webp",
+      "digest": "cdee53cd8ea55e99d9474d9536185017524cec47b545b0dd8af0d2a4e4cc9f4c"
     },
     {
       "songid": "52267450cd686161baff21f9",
       "title": "corps-sans-organes",
-      "image": "images/52267450cd686161baff21f9.webp"
+      "image": "images/52267450cd686161baff21f9.webp",
+      "digest": "899fc971f79bcfa457c2000e7117daa789b89ebdeec84fc78679da628fa9606c"
     },
     {
       "songid": "36d2ada97e304cbc9f9a8cc0",
       "title": "Corruption",
-      "image": "images/36d2ada97e304cbc9f9a8cc0.webp"
+      "image": "images/36d2ada97e304cbc9f9a8cc0.webp",
+      "digest": "b244816ad0328f7bbbf9c093f524e7bb5cb30d91a957e15c00fd3cd2ff7bb241"
     },
     {
       "songid": "f90cd4f5608f0941ed1a787d",
       "title": "Cosmica",
-      "image": "images/f90cd4f5608f0941ed1a787d.webp"
+      "image": "images/f90cd4f5608f0941ed1a787d.webp",
+      "digest": "6dd6193e028e734fc28e7539c03bf93eb08ea71504cff72a33899bca3bf38629"
     },
     {
       "songid": "a8f6c007ac581246f527946a",
       "title": "Cosmogyral",
-      "image": "images/a8f6c007ac581246f527946a.webp"
+      "image": "images/a8f6c007ac581246f527946a.webp",
+      "digest": "86c68b2ffdcb178bcde44896dd04880f2df0fab8d0b5e1dc7d7bb1822daeee24"
     },
     {
       "songid": "a1cb5547b0ec13544f63d918",
       "title": "Crimson Quartz",
-      "image": "images/a1cb5547b0ec13544f63d918.webp"
+      "image": "images/a1cb5547b0ec13544f63d918.webp",
+      "digest": "f59191ad788dcad784494221e05d5881f12c531e991274c5f13580098b573952"
     },
     {
       "songid": "dc597a1ce17dfef2123cacfb",
       "title": "Crimson Throne",
-      "image": "images/dc597a1ce17dfef2123cacfb.webp"
+      "image": "images/dc597a1ce17dfef2123cacfb.webp",
+      "digest": "a24bc9cae68ae99aff9cf1ddbf713fa14b8be9b2d409971f732f706b7769a1be"
     },
     {
       "songid": "2c563c58dc2388f410c5acb4",
       "title": "CROSS†OVER",
-      "image": "images/2c563c58dc2388f410c5acb4.webp"
+      "image": "images/2c563c58dc2388f410c5acb4.webp",
+      "digest": "456b4ae66c3f0301ef562ac9c0c70f20e9db451d01db1a2624f560311cbbbabd"
     },
     {
       "songid": "03bf3eaac28060580e22c474",
       "title": "CROSS†SOUL",
-      "image": "images/03bf3eaac28060580e22c474.webp"
+      "image": "images/03bf3eaac28060580e22c474.webp",
+      "digest": "6a2c277363758e2857df31173b2af0a0d49f741ab04691ec7c63c09ac75cfd1d"
     },
     {
       "songid": "31702045af384c60e7ad4e1d",
       "title": "cry of viyella",
-      "image": "images/31702045af384c60e7ad4e1d.webp"
+      "image": "images/31702045af384c60e7ad4e1d.webp",
+      "digest": "f164771f458430b4ab87cd3f250aeae058b07083d1c79d32f0d1e0ea872c2752"
     },
     {
       "songid": "db90142f38a38e3beb046f59",
       "title": "Cryogenic",
-      "image": "images/db90142f38a38e3beb046f59.webp"
+      "image": "images/db90142f38a38e3beb046f59.webp",
+      "digest": "1fb9b9a21838d53c1ebef44177a0ac955628fef51913f26a50e031c174f9a68f"
     },
     {
       "songid": "1ee46cb8b363c0c6c88853f2",
       "title": "Crystal Gravity",
-      "image": "images/1ee46cb8b363c0c6c88853f2.webp"
+      "image": "images/1ee46cb8b363c0c6c88853f2.webp",
+      "digest": "5d886b3e06e03cd01c934e1c3d1b11cbdb37161d9ad19de05554109ae4f6e6e8"
     },
     {
       "songid": "4fca47931c2ed30bde59a789",
       "title": "Cyaegha",
-      "image": "images/4fca47931c2ed30bde59a789.webp"
+      "image": "images/4fca47931c2ed30bde59a789.webp",
+      "digest": "0bcc1c17f414f6a835f1d53f514b4da742204c3f39dd24033785303df3e777e5"
     },
     {
       "songid": "7c7d8a4afc8736b507fb5f73",
       "title": "cyanine",
-      "image": "images/7c7d8a4afc8736b507fb5f73.webp"
+      "image": "images/7c7d8a4afc8736b507fb5f73.webp",
+      "digest": "940029e2cb93c7d90334dddee032557234331de6fa4dfb45726bdca2389e2b38"
     },
     {
       "songid": "2e73f6d82811e422ee709cdd",
       "title": "Cybernecia Catharsis",
-      "image": "images/2e73f6d82811e422ee709cdd.webp"
+      "image": "images/2e73f6d82811e422ee709cdd.webp",
+      "digest": "090d583061d64b45d42f20f2419d34034e9ed9457e1d30666674d4b35a293775"
     },
     {
       "songid": "c9dea9f45fd68147954ae94e",
       "title": "CYCLES",
-      "image": "images/c9dea9f45fd68147954ae94e.jpg"
+      "image": "images/c9dea9f45fd68147954ae94e.jpg",
+      "digest": "691e4079ba594dc7e354d7b4b49a1bab9839df753ee241431c2c1b13eb61461a"
     },
     {
       "songid": "0e16de833055e31d5e9c0276",
       "title": "c.s.q.n.",
-      "image": "images/0e16de833055e31d5e9c0276.jpg"
+      "image": "images/0e16de833055e31d5e9c0276.jpg",
+      "digest": "5f3a5f8e25a82f11d6a12b039d3d6bd671758b711cb52e34cf11365a5c249dcc"
     },
     {
       "songid": "61f1dafdb0f02832793721bd",
       "title": "DA'AT -The First Seeker of Souls-",
-      "image": "images/61f1dafdb0f02832793721bd.webp"
+      "image": "images/61f1dafdb0f02832793721bd.webp",
+      "digest": "e203f99be8b395535f93f18f0179f019bf4a238ab3a612bb90e0a84f1bc2f44c"
     },
     {
       "songid": "af99c9940cda109e501eaf8a",
       "title": "Dandelion",
-      "image": "images/af99c9940cda109e501eaf8a.jpg"
+      "image": "images/af99c9940cda109e501eaf8a.jpg",
+      "digest": "881d4e461022292a8bbbcf36e34a3a217f2f39c8fcc8456e3682ef0233cd3874"
     },
     {
       "songid": "10fae54a492095a322470478",
       "title": "Dantalion",
-      "image": "images/10fae54a492095a322470478.webp"
+      "image": "images/10fae54a492095a322470478.webp",
+      "digest": "117c679a8dd7a19a252c79a36f238c58479d0844a33ddbf6996a0ff7ec56728f"
     },
     {
       "songid": "bdc5151d812a6769fb9ced99",
       "title": "DataErr0r",
-      "image": "images/bdc5151d812a6769fb9ced99.webp"
+      "image": "images/bdc5151d812a6769fb9ced99.webp",
+      "digest": "90436dd095c9c569a07df8a20b165fd12f1ef94554aa033b3e124213184fe979"
     },
     {
       "songid": "ef675e6825aefe58e5d66b3b",
       "title": "Dazzle hop",
-      "image": "images/ef675e6825aefe58e5d66b3b.webp"
+      "image": "images/ef675e6825aefe58e5d66b3b.webp",
+      "digest": "52a28b28ab08cdf27ef87373803e24359389d1f758b10fcca16ddb85da05afa5"
     },
     {
       "songid": "1eda775166b16cfaf92cd00c",
       "title": "DDD",
-      "image": "images/1eda775166b16cfaf92cd00c.webp"
+      "image": "images/1eda775166b16cfaf92cd00c.webp",
+      "digest": "ea4daebef6c0a1e8efcc9f3da7f5827a1560f01a7cda33d34b7cbdcb81ee014d"
     },
     {
       "songid": "4dc544fa6d5b7db3e7f6e070",
       "title": "Defection",
-      "image": "images/4dc544fa6d5b7db3e7f6e070.webp"
+      "image": "images/4dc544fa6d5b7db3e7f6e070.webp",
+      "digest": "f0c3a9d37602c56ff6553478ebcb8eda403b8a7d1427410a818e308ae17ba5a3"
     },
     {
       "songid": "e7dd60bb3781d905f0f7f2bb",
       "title": "Dematerialized",
-      "image": "images/e7dd60bb3781d905f0f7f2bb.webp"
+      "image": "images/e7dd60bb3781d905f0f7f2bb.webp",
+      "digest": "e9040fe058e3d72e4f91baea1fefb33e65ff4dca25cef1f686199001d5fae815"
     },
     {
       "songid": "e92e6090c395f61c04aba4cd",
       "title": "Dement ~after legend~",
-      "image": "images/e92e6090c395f61c04aba4cd.webp"
+      "image": "images/e92e6090c395f61c04aba4cd.webp",
+      "digest": "9a6550733c419451493852f0ca7a3748864416bc982c77ca1afdf20dbb6a1fed"
     },
     {
       "songid": "835dd4097129167a877750dd",
       "title": "Desertrealm",
-      "image": "images/835dd4097129167a877750dd.webp"
+      "image": "images/835dd4097129167a877750dd.webp",
+      "digest": "9a52a9f2404ec26deaa0b63ba80584f92070bf5dbbbd0434bbdd3308e30977e4"
     },
     {
       "songid": "04bc2363b4d23c36fedc0722",
       "title": "Designant.",
-      "image": "images/04bc2363b4d23c36fedc0722.webp"
+      "image": "images/04bc2363b4d23c36fedc0722.webp",
+      "digest": "c16c1076d645023e3abf8d771bfd95e03d31842869413a0cec9b572f2395152d"
     },
     {
       "songid": "d1810ea81e605bb53561a1e9",
       "title": "Devillic Sphere",
-      "image": "images/d1810ea81e605bb53561a1e9.webp"
+      "image": "images/d1810ea81e605bb53561a1e9.webp",
+      "digest": "4fa93fe4ed3ba4969266dcc805dd74c6e12d7875bbe76f0932e1a08b1a3611e6"
     },
     {
       "songid": "9a6b22e575af3074a3f78d0c",
       "title": "Dies irae",
-      "image": "images/9a6b22e575af3074a3f78d0c.webp"
+      "image": "images/9a6b22e575af3074a3f78d0c.webp",
+      "digest": "f74eb4ba618439b1bc2061e6f84ae59ce635dbcebf5ac06653bbbb043a46cf80"
     },
     {
       "songid": "edb956fac9c709e63dce4aee",
       "title": "Diode",
-      "image": "images/edb956fac9c709e63dce4aee.webp"
+      "image": "images/edb956fac9c709e63dce4aee.webp",
+      "digest": "c9082fc1304a574ebcbd329405036059cf358f4c325b1aa6ed41ce5c9521f91c"
     },
     {
       "songid": "66cff52e8d7054facc52acab",
       "title": "disintegration",
-      "image": "images/66cff52e8d7054facc52acab.webp"
+      "image": "images/66cff52e8d7054facc52acab.webp",
+      "digest": "4eb018c3fb563b320187a00aadc7593e93d74c31922dc1e6f836006fa55385ab"
     },
     {
       "songid": "f559441112ebc474e51cc3c1",
       "title": "Distorted Fate",
-      "image": "images/f559441112ebc474e51cc3c1.webp"
+      "image": "images/f559441112ebc474e51cc3c1.webp",
+      "digest": "8a341bfde553e84a13e1caf7e35265dc583ad5eee48ecd52892a82f009c1abaf"
     },
     {
       "songid": "f0275dd6364ee9e26af90cb6",
       "title": "Don't Die",
-      "image": "images/f0275dd6364ee9e26af90cb6.webp"
+      "image": "images/f0275dd6364ee9e26af90cb6.webp",
+      "digest": "a68779c5e69aed5849a053947c1aaeb1e87462dc5805a7e45b325931b94f778f"
     },
     {
       "songid": "fd4a75e823030d660fa12fc4",
       "title": "Don't Fight The Music",
-      "image": "images/fd4a75e823030d660fa12fc4.webp"
+      "image": "images/fd4a75e823030d660fa12fc4.webp",
+      "digest": "4615d7704ab21eacd4d995c27865d1b45fb7486ddbb85ef7ce8e20f52fd9c1b3"
     },
     {
       "songid": "05986c6fca5dd4b0af640af3",
       "title": "Dot to Dot feat. shully",
-      "image": "images/05986c6fca5dd4b0af640af3.webp"
+      "image": "images/05986c6fca5dd4b0af640af3.webp",
+      "digest": "7437fa4a10c359229f4d8080ac8b1236dfc6c26222aebdfe4a5f55f1e8dc89d3"
     },
     {
       "songid": "49b62bc13faa2ad8351d1af3",
       "title": "Dreadnought",
-      "image": "images/49b62bc13faa2ad8351d1af3.webp"
+      "image": "images/49b62bc13faa2ad8351d1af3.webp",
+      "digest": "7e84311b7bc9570e940fbb3c7dd6ed0059bb894316e2715a294c883d3558a37b"
     },
     {
       "songid": "132951a03d77d923a5ee8a6f",
       "title": "Dream goes on",
-      "image": "images/132951a03d77d923a5ee8a6f.jpg"
+      "image": "images/132951a03d77d923a5ee8a6f.jpg",
+      "digest": "3ab3fc7a4e7db48963469acaa53b0f54b4b4fc555e9525ba2d0eb1e790c5cf77"
     },
     {
       "songid": "0e0d9f6fa2fc67002812b586",
       "title": "Dreamin' Attraction!!",
-      "image": "images/0e0d9f6fa2fc67002812b586.webp"
+      "image": "images/0e0d9f6fa2fc67002812b586.webp",
+      "digest": "48b11937ed637e2d88509cb30f813ec98511e398b86dbf0a91d4db5b958f1bc1"
     },
     {
       "songid": "ac7d7fe5905daa286afb096f",
       "title": "DRG",
-      "image": "images/ac7d7fe5905daa286afb096f.webp"
+      "image": "images/ac7d7fe5905daa286afb096f.webp",
+      "digest": "50ec16f4ba84856392d37cb328af9c5a9bb226fa0d2be6f359a40b80de316ee2"
     },
     {
       "songid": "64dcf12b2214611d9bb3769a",
       "title": "dropdead",
-      "image": "images/64dcf12b2214611d9bb3769a.webp"
+      "image": "images/64dcf12b2214611d9bb3769a.webp",
+      "digest": "a13241c2b03c3447f330ca406286528a155c987fbead3b25692470fa7c4b9b5b"
     },
     {
       "songid": "f3dc28609061a6621b5f33c0",
       "title": "Dual Dependency",
-      "image": "images/f3dc28609061a6621b5f33c0.webp"
+      "image": "images/f3dc28609061a6621b5f33c0.webp",
+      "digest": "a15761d4984b45a9ffd827d6032a2b5e00d74ab640ac6d3137119ac9e836f2ae"
     },
     {
       "songid": "1589cfd24e30e2b5c01c05d0",
       "title": "Dual Doom Deathmatch",
-      "image": "images/1589cfd24e30e2b5c01c05d0.webp"
+      "image": "images/1589cfd24e30e2b5c01c05d0.webp",
+      "digest": "ab5f546ad43d7ce0eeb9615c755ab084d382be8a955c66b198407f6baf8682df"
     },
     {
       "songid": "4bfab0d528ccd4cb0fc4b36d",
       "title": "Dull Blade",
-      "image": "images/4bfab0d528ccd4cb0fc4b36d.webp"
+      "image": "images/4bfab0d528ccd4cb0fc4b36d.webp",
+      "digest": "2e2258ea14e1e5667bbdb27cb2494a4e1e3e56f383438b27941473752e4a2c17"
     },
     {
       "songid": "13cd5b9238bf2d5bb68667fc",
       "title": "DX Choseinou Full Metal Shojo",
-      "image": "images/13cd5b9238bf2d5bb68667fc.webp"
+      "image": "images/13cd5b9238bf2d5bb68667fc.webp",
+      "digest": "6698bc4e8dc1aa6b9e2b348ffbfe12f4cf28d470c3943bc45d48a526219c8891"
     },
     {
       "songid": "4d3bbdea58d408e22834176c",
       "title": "Dynitikós",
-      "image": "images/4d3bbdea58d408e22834176c.webp"
+      "image": "images/4d3bbdea58d408e22834176c.webp",
+      "digest": "d8342e318384feb991425cb876a14a74ec68b0e0ab2e5de2f3613b3c0df6dd2d"
     },
     {
       "songid": "ee3bf11889c746fe2f392c01",
       "title": "Désive",
-      "image": "images/ee3bf11889c746fe2f392c01.webp"
+      "image": "images/ee3bf11889c746fe2f392c01.webp",
+      "digest": "a47549e9372f31d1922cf03508ec01b22a2b8ee58acb7713261798cf8eca6e7b"
     },
     {
       "songid": "da5b1a04e9d4d822d747964e",
       "title": "Eccentric Tale",
-      "image": "images/da5b1a04e9d4d822d747964e.webp"
+      "image": "images/da5b1a04e9d4d822d747964e.webp",
+      "digest": "9be2a55d4faa1a8744dd033f1f2023e3dd1f24eda3306c706592f3b609d10b49"
     },
     {
       "songid": "c09fa42aadbc09443bf8e84a",
       "title": "eden",
-      "image": "images/c09fa42aadbc09443bf8e84a.webp"
+      "image": "images/c09fa42aadbc09443bf8e84a.webp",
+      "digest": "0957bd8eabde5f1dd853b51516960fefab4e0fba6bd8a45566b2fc3971dd387c"
     },
     {
       "songid": "aa2257d60bf6af9e4e53ba55",
       "title": "Ego Eimi",
-      "image": "images/aa2257d60bf6af9e4e53ba55.webp"
+      "image": "images/aa2257d60bf6af9e4e53ba55.webp",
+      "digest": "92d74a08b328bd9968fc9918fba2d347384b292326c79f0ae24e9761f0360ad3"
     },
     {
       "songid": "7103a6391a372c7be087b073",
       "title": "Einherjar Joker",
-      "image": "images/7103a6391a372c7be087b073.webp"
+      "image": "images/7103a6391a372c7be087b073.webp",
+      "digest": "28723e49865917147d9676a52e99c7fea053616f70ec53a16048c16d77969ec6"
     },
     {
       "songid": "d2b8a182118fe1ad7a6e2a13",
       "title": "Empire of Winter",
-      "image": "images/d2b8a182118fe1ad7a6e2a13.webp"
+      "image": "images/d2b8a182118fe1ad7a6e2a13.webp",
+      "digest": "52c37203ed0f7a13e0c122d33833989bd965a33ae63ea45d4d888eda5b58734a"
     },
     {
       "songid": "22679fed4b5756dc6dac23c8",
       "title": "enchanted love",
-      "image": "images/22679fed4b5756dc6dac23c8.webp"
+      "image": "images/22679fed4b5756dc6dac23c8.webp",
+      "digest": "ed84d6e57e12e13cc26c0d594a99f72e20716c9fe4b4cd6e68656c8d28ef077c"
     },
     {
       "songid": "60de31db7b781c4058edb488",
       "title": "End of The Moonlight",
-      "image": "images/60de31db7b781c4058edb488.webp"
+      "image": "images/60de31db7b781c4058edb488.webp",
+      "digest": "f4fcf089e87aa33d4848129558f442843ea28942afd703d52b68a0dd75c56650"
     },
     {
       "songid": "e3fe80a29b1f8b39c69c50e6",
       "title": "ENERGY SYNERGY MATRIX",
-      "image": "images/e3fe80a29b1f8b39c69c50e6.webp"
+      "image": "images/e3fe80a29b1f8b39c69c50e6.webp",
+      "digest": "aadc4bfd0ddd396717cccd99d339785d795c6136a4d309545efdb44002cb35e6"
     },
     {
       "songid": "290529ceaaeaa005b4c35986",
       "title": "epitaxy",
-      "image": "images/290529ceaaeaa005b4c35986.webp"
+      "image": "images/290529ceaaeaa005b4c35986.webp",
+      "digest": "c02a8e86f1bf6726171f9ef5e009e91234cfc73f30e77d9ff16c3e07e81d29cc"
     },
     {
       "songid": "00005b98c56d004c13890ced",
       "title": "Equilibrium",
-      "image": "images/00005b98c56d004c13890ced.webp"
+      "image": "images/00005b98c56d004c13890ced.webp",
+      "digest": "560d2921102ac862821bb1cf1a94c45e3a1aab759d5514c02b3cf61fdf4b7cb6"
     },
     {
       "songid": "ab919075abb41799ddd12379",
       "title": "Essence of Twilight",
-      "image": "images/ab919075abb41799ddd12379.webp"
+      "image": "images/ab919075abb41799ddd12379.webp",
+      "digest": "f86d985464ea311002ecfc70098d7e58cf829021f5a9373c8f1d0742e86136c5"
     },
     {
       "songid": "5d4fce5beb3f9702ef596a66",
       "title": "Eternity Break",
-      "image": "images/5d4fce5beb3f9702ef596a66.webp"
+      "image": "images/5d4fce5beb3f9702ef596a66.webp",
+      "digest": "14686ab45cba1529cc19f1a34976e3e40feaf99b187b12b1f46ee3d05607d095"
     },
     {
       "songid": "41ead282925a796421de2e52",
       "title": "Ether Strike",
-      "image": "images/41ead282925a796421de2e52.webp"
+      "image": "images/41ead282925a796421de2e52.webp",
+      "digest": "96b999a5c7009b95232825fe2d773847bc1ea7df2ea1aeb18b4378a9bb5c4de3"
     },
     {
       "songid": "a9574abfefcfc3b8d2950c4e",
       "title": "Evoltex (poppi'n mix)",
-      "image": "images/a9574abfefcfc3b8d2950c4e.webp"
+      "image": "images/a9574abfefcfc3b8d2950c4e.webp",
+      "digest": "a117642435024b39dc7282e36a13de76e86825e3247ef31860ed724935bd774c"
     },
     {
       "songid": "017c3185417dc3511421a622",
       "title": "Factorder",
-      "image": "images/017c3185417dc3511421a622.webp"
+      "image": "images/017c3185417dc3511421a622.webp",
+      "digest": "fe090d92675994505f3c735c15f0e168b07c95ed052bad68cd781791871abbfa"
     },
     {
       "songid": "5c63e6f373c33683960526f4",
       "title": "Faint Light (Arcaea Edit)",
-      "image": "images/5c63e6f373c33683960526f4.webp"
+      "image": "images/5c63e6f373c33683960526f4.webp",
+      "digest": "a4febf0ceee19724ad64feba63e8006e5f189c5f8b135658cb995052c9122171"
     },
     {
       "songid": "1945be05b9dfd35e7a732d63",
       "title": "Fairytale",
-      "image": "images/1945be05b9dfd35e7a732d63.webp"
+      "image": "images/1945be05b9dfd35e7a732d63.webp",
+      "digest": "46d5c58dc796dc671c3f33b17e256c26ea7fe422d1531b2776fcb7230936d45c"
     },
     {
       "songid": "00d8852bc6d01e005520de0e",
       "title": "Fallensquare",
-      "image": "images/00d8852bc6d01e005520de0e.webp"
+      "image": "images/00d8852bc6d01e005520de0e.webp",
+      "digest": "50b0330fda7cdf0906d7cefe12c5da46f4e78fc38196b8b1428645ed681a46a9"
     },
     {
       "songid": "755bfb32a82218a08cf3bd84",
       "title": "FANTA5Y",
-      "image": "images/755bfb32a82218a08cf3bd84.webp"
+      "image": "images/755bfb32a82218a08cf3bd84.webp",
+      "digest": "42ff9bc92a73ecdc6ed861820f5f3218559b7446be8ca3368d1e9d0424ec8053"
     },
     {
       "songid": "6f0bf999fd1a720674886763",
       "title": "Far Away Light",
-      "image": "images/6f0bf999fd1a720674886763.webp"
+      "image": "images/6f0bf999fd1a720674886763.webp",
+      "digest": "92397a2bcbd3a5789afe085c7896d3ed3513ce13bc22fabe00600faad9e972d4"
     },
     {
       "songid": "006d70c1618a0904ecc50756",
       "title": "Feels So Right feat. Renko",
-      "image": "images/006d70c1618a0904ecc50756.webp"
+      "image": "images/006d70c1618a0904ecc50756.webp",
+      "digest": "8b8ca9e7394419e5224d20f5c10be3d3bc841a1517ccdbc3aa137cdbe0560f75"
     },
     {
       "songid": "67441b489e2c08ec3cd519f5",
       "title": "Felis",
-      "image": "images/67441b489e2c08ec3cd519f5.webp"
+      "image": "images/67441b489e2c08ec3cd519f5.webp",
+      "digest": "7ac2471a3137310e457b2ff41bf713f019be8f9ac5dbb29d86c99a584f3fde89"
     },
     {
       "songid": "32bdeffa312f9393bf7b29d4",
       "title": "felys final remix",
-      "image": "images/32bdeffa312f9393bf7b29d4.webp"
+      "image": "images/32bdeffa312f9393bf7b29d4.webp",
+      "digest": "e2d92ed79da2db134035f11b3464ab4c2383ed62e0d770cf5dbe03f40e4cf2a4"
     },
     {
       "songid": "4c609006daef1f43a99b576f",
       "title": "Filament",
-      "image": "images/4c609006daef1f43a99b576f.webp"
+      "image": "images/4c609006daef1f43a99b576f.webp",
+      "digest": "383a7d5d6e8e60cc50d21bfe5667d41861d86bdc5bdf4ccfc9eb0372a5fd3f85"
     },
     {
       "songid": "9de0e1d7a3c78530015a8337",
       "title": "Final Step!",
-      "image": "images/9de0e1d7a3c78530015a8337.webp"
+      "image": "images/9de0e1d7a3c78530015a8337.webp",
+      "digest": "780d41f0b655c40d52edfe79f58a748faa5fef8f2692144b1bd709c5ae8e4b6d"
     },
     {
       "songid": "67b19b84abd6c0b6d2229a03",
       "title": "First Snow",
-      "image": "images/67b19b84abd6c0b6d2229a03.webp"
+      "image": "images/67b19b84abd6c0b6d2229a03.webp",
+      "digest": "0c31cd4f41fe52049e25519d52ba96c612f1e32ec6f9aa9f33242120085049b9"
     },
     {
       "songid": "9c4fc1531e5a86ce3915bd17",
       "title": "Flashback",
-      "image": "images/9c4fc1531e5a86ce3915bd17.webp"
+      "image": "images/9c4fc1531e5a86ce3915bd17.webp",
+      "digest": "bbd1aa20d8863472e05f28e55308e6eea4728c48fa4fa491f62ecab437565ebe"
     },
     {
       "songid": "a8d09bc545d2099c19e6cca8",
       "title": "flexidefine",
-      "image": "images/a8d09bc545d2099c19e6cca8.webp"
+      "image": "images/a8d09bc545d2099c19e6cca8.webp",
+      "digest": "8e6f559c19cb773255af77d7e168e820a34c37ff30c7fe0d33837f0be981d964"
     },
     {
       "songid": "a7fc34f3dbd8512c5e7596d1",
       "title": "Floating World",
-      "image": "images/a7fc34f3dbd8512c5e7596d1.webp"
+      "image": "images/a7fc34f3dbd8512c5e7596d1.webp",
+      "digest": "75e4c0646c567f5ab3c1c8fda8635599f54371cb56ac2b6fda037cdc0c09dd91"
     },
     {
       "songid": "5387f53d756e201ae37255fc",
       "title": "FLUFFY FLASH",
-      "image": "images/5387f53d756e201ae37255fc.webp"
+      "image": "images/5387f53d756e201ae37255fc.webp",
+      "digest": "72a7954d585932032e7a28b36490c9e7321d7dfe48ff8097536fc3461bd896de"
     },
     {
       "songid": "8b325172f855a1fac6ef532e",
       "title": "Fracture Ray",
-      "image": "images/8b325172f855a1fac6ef532e.webp"
+      "image": "images/8b325172f855a1fac6ef532e.webp",
+      "digest": "9fb660bc9a8b57e61412a78d552a17a0ab312cc94f9545e9b9dd31a32b745c03"
     },
     {
       "songid": "17ce217fda49507196585033",
       "title": "Free Myself",
-      "image": "images/17ce217fda49507196585033.webp"
+      "image": "images/17ce217fda49507196585033.webp",
+      "digest": "2fbd6b8610c6a6114a07c62dee7127605659073ac1cabcd306a8222b70b22bb4"
     },
     {
       "songid": "5c8abec205b568962ed4bb07",
       "title": "FREEF4LL",
-      "image": "images/5c8abec205b568962ed4bb07.webp"
+      "image": "images/5c8abec205b568962ed4bb07.webp",
+      "digest": "77a4613f540758a90c17493981941689f61d739a2355f7f7641630c814d1f470"
     },
     {
       "songid": "10aa46d9da07319549e6ca1f",
       "title": "G e n g a o z o",
-      "image": "images/10aa46d9da07319549e6ca1f.webp"
+      "image": "images/10aa46d9da07319549e6ca1f.webp",
+      "digest": "063844fee3c6e40d845cc92cecf5e7abe505275e2ae78f0903b1876ffcdb2fba"
     },
     {
       "songid": "b0f188eafd8390389170761c",
       "title": "Galactic Love",
-      "image": "images/b0f188eafd8390389170761c.webp"
+      "image": "images/b0f188eafd8390389170761c.webp",
+      "digest": "2da2f2d7efbf02f25f8f1b860e13ea44c811245ac7906efe395ef36fd48fa560"
     },
     {
       "songid": "9d9e40f31ccbc74d63b7764f",
       "title": "Galaxy Friends",
-      "image": "images/9d9e40f31ccbc74d63b7764f.webp"
+      "image": "images/9d9e40f31ccbc74d63b7764f.webp",
+      "digest": "6f256311cbd098696da9b293f689f3719e16da41f62b7704c70b4fd44b000bd5"
     },
     {
       "songid": "199e0c58e851eb9bb1705a18",
       "title": "Garakuta Doll Play",
-      "image": "images/199e0c58e851eb9bb1705a18.webp"
+      "image": "images/199e0c58e851eb9bb1705a18.webp",
+      "digest": "fcc616928ba7b178eaf9c2d5519ec3a7f017dbc009acdd58eb65d418d064dd0d"
     },
     {
       "songid": "f0832d849eee7bbfc1a70f8a",
       "title": "Gekka (Short Version)",
-      "image": "images/f0832d849eee7bbfc1a70f8a.webp"
+      "image": "images/f0832d849eee7bbfc1a70f8a.webp",
+      "digest": "585ea979747ab95c8cc2725f9193a0a97bd839c8d1e1cbb7bcd90831ec526215"
     },
     {
       "songid": "0662674ed12273f010b4fec9",
       "title": "Genesis",
-      "image": "images/0662674ed12273f010b4fec9.webp"
+      "image": "images/0662674ed12273f010b4fec9.webp",
+      "digest": "f0a12d9b40a28a790eac0dc924d133ffb2be081e7c564f83637f3258aecf9ac7"
     },
     {
       "songid": "698db63e3d3e9ff6c27fed15",
       "title": "Genesis",
-      "image": "images/698db63e3d3e9ff6c27fed15.webp"
+      "image": "images/698db63e3d3e9ff6c27fed15.webp",
+      "digest": "efba1363847ef48af004096cb9ec425ba113c642bb0a7a047b7da4934c5f41ed"
     },
     {
       "songid": "c17dca4b28e847d0ae250553",
       "title": "GENOCIDER",
-      "image": "images/c17dca4b28e847d0ae250553.webp"
+      "image": "images/c17dca4b28e847d0ae250553.webp",
+      "digest": "74c882ef9a272216285628026b4045d9ed0d0d297c50d5a165762fa448292254"
     },
     {
       "songid": "6457d0865bbc49ab9d55990e",
       "title": "GIMME DA BLOOD",
-      "image": "images/6457d0865bbc49ab9d55990e.webp"
+      "image": "images/6457d0865bbc49ab9d55990e.webp",
+      "digest": "19db0f04ff3b664161003a606fe19f4b984162d2b07c5dd3b5dbb133a7750942"
     },
     {
       "songid": "647f0335bdfa833baab3c2e8",
       "title": "GIMMICK",
-      "image": "images/647f0335bdfa833baab3c2e8.webp"
+      "image": "images/647f0335bdfa833baab3c2e8.jpg",
+      "digest": "ae9fc34cf9dd0060b290f7767d98b4303e98275f07691c4270bd5f784021995a"
     },
     {
       "songid": "789da217fdaaad40226564eb",
       "title": "Give Me a Nightmare",
-      "image": "images/789da217fdaaad40226564eb.webp"
+      "image": "images/789da217fdaaad40226564eb.webp",
+      "digest": "9343607e12254b6bbf7c521bc25a744f18b1e6598128d702b4e827d44c9ac73d"
     },
     {
       "songid": "9d16903e69828cd3bb112389",
       "title": "GLORY：ROAD",
-      "image": "images/9d16903e69828cd3bb112389.webp"
+      "image": "images/9d16903e69828cd3bb112389.webp",
+      "digest": "b8cc752c341e13e41aae1c8326b223fb13528ab69e55cca34e540c5ff71c679f"
     },
     {
       "songid": "e56e1968870a6402539e1505",
       "title": "Glow",
-      "image": "images/e56e1968870a6402539e1505.webp"
+      "image": "images/e56e1968870a6402539e1505.webp",
+      "digest": "780251f5dd23d3d9aa7cb51589a0dec0394f3108d4cc444d59af41c87a66f628"
     },
     {
       "songid": "98b4e6b8ae4635f41cb86ad2",
       "title": "goldenslaughterer",
-      "image": "images/98b4e6b8ae4635f41cb86ad2.webp"
+      "image": "images/98b4e6b8ae4635f41cb86ad2.webp",
+      "digest": "622270a1bbb59a97fbd4baf59078ef9db0d6a2f838fc6cb6bc7dabbcf062b7ff"
     },
     {
       "songid": "ca56d86acab29adb827fce23",
       "title": "Good bye, Merry-Go-Round.",
-      "image": "images/ca56d86acab29adb827fce23.webp"
+      "image": "images/ca56d86acab29adb827fce23.webp",
+      "digest": "627422ea4f5cde31ada9b1134947d0b959545d1e454ffe4bd3955942d1a9df89"
     },
     {
       "songid": "881ed0a07166c4533ab454db",
       "title": "GOODRAGE",
-      "image": "images/881ed0a07166c4533ab454db.webp"
+      "image": "images/881ed0a07166c4533ab454db.webp",
+      "digest": "2474421ac212d52a7b9916c5dda512bfc07691261336c86cd7d253a78bde751e"
     },
     {
       "songid": "b16569fac59e0c57d48a16b8",
       "title": "GOODTEK (Arcaea Edit)",
-      "image": "images/b16569fac59e0c57d48a16b8.webp"
+      "image": "images/b16569fac59e0c57d48a16b8.webp",
+      "digest": "9cfd660471c07a094a281ec6f07311a9771e00504dada178ad0668fbb746822c"
     },
     {
       "songid": "2e3bd18c2375e10feedb547a",
       "title": "Got hive of Ra",
-      "image": "images/2e3bd18c2375e10feedb547a.webp"
+      "image": "images/2e3bd18c2375e10feedb547a.webp",
+      "digest": "1e83271fb3fa509a6ca12ca277d5bf139ce5d213c84cd7d87dc3f26d6d4b6ce5"
     },
     {
       "songid": "9d9a9e4cc128452b1d42ba27",
       "title": "Grandspell",
-      "image": "images/9d9a9e4cc128452b1d42ba27.webp"
+      "image": "images/9d9a9e4cc128452b1d42ba27.webp",
+      "digest": "64573cce236ffe41a7438bc6725b07efa0d235d140ffda7e45a3ef751352dde6"
     },
     {
       "songid": "27277f625deb56ad298d0083",
       "title": "Grievous Lady",
-      "image": "images/27277f625deb56ad298d0083.webp"
+      "image": "images/27277f625deb56ad298d0083.webp",
+      "digest": "a7ac2a59a0170f6a80ade496b3862b2d066862a4dd11b7c29a6ef72e58ab5783"
     },
     {
       "songid": "d8c472f54bf4a8b31ef0c6ab",
       "title": "Grimheart",
-      "image": "images/d8c472f54bf4a8b31ef0c6ab.webp"
+      "image": "images/d8c472f54bf4a8b31ef0c6ab.webp",
+      "digest": "1a4b0991abab4708ef390e3892d33ef360135c708412c582e45f7bf173cda389"
     },
     {
       "songid": "d8af3264676dc6cd4afee445",
       "title": "Hailstone",
-      "image": "images/d8af3264676dc6cd4afee445.webp"
+      "image": "images/d8af3264676dc6cd4afee445.webp",
+      "digest": "e6c4629653c07e0f8904867c73b4ab6943b28a319b31de7800cd6120166f0cb3"
     },
     {
       "songid": "0909743d5cfeec717c4e2a95",
       "title": "Halcyon",
-      "image": "images/0909743d5cfeec717c4e2a95.webp"
+      "image": "images/0909743d5cfeec717c4e2a95.webp",
+      "digest": "654b62081371f21ce87e6c02bfd5c0c5913b662a75772395e35a869cff407dc1"
     },
     {
       "songid": "acc3cc200f4d406d7ee6a84f",
       "title": "Hall of Mirrors",
-      "image": "images/acc3cc200f4d406d7ee6a84f.webp"
+      "image": "images/acc3cc200f4d406d7ee6a84f.webp",
+      "digest": "c087e05d0d957360a21e1da58b17843967a109705e39bff6a071a36468f50ed3"
     },
     {
       "songid": "ed737a73b1d420ae46f7ee76",
       "title": "Head BONK ache",
-      "image": "images/ed737a73b1d420ae46f7ee76.webp"
+      "image": "images/ed737a73b1d420ae46f7ee76.webp",
+      "digest": "1102cbaeed63e22291ec402f779b59eac18ade7ece226e26545ce72178e97bc4"
     },
     {
       "songid": "9a5f553b340a8884c97d2fe3",
       "title": "Heart Jackin'",
-      "image": "images/9a5f553b340a8884c97d2fe3.webp"
+      "image": "images/9a5f553b340a8884c97d2fe3.webp",
+      "digest": "fa251a44dc60de9a68d6231a5ef53d5d0e72559027a675378714313a02414504"
     },
     {
       "songid": "77c9638d84bd0c65c48d5d90",
       "title": "Heavenly caress",
-      "image": "images/77c9638d84bd0c65c48d5d90.webp"
+      "image": "images/77c9638d84bd0c65c48d5d90.webp",
+      "digest": "a8d0798152bac36317f7ba4bad63d78d7f615fd5eb47432cb4e6c0d712ad2433"
     },
     {
       "songid": "60e259695ba52e72f4af12a9",
       "title": "Heavensdoor",
-      "image": "images/60e259695ba52e72f4af12a9.jpg"
+      "image": "images/60e259695ba52e72f4af12a9.jpg",
+      "digest": "240484783a07f29d70ed0fd2b98bdd6d0f69abd638caa001aff71ae4e48a8098"
     },
     {
       "songid": "6854d1d6222d873fdf436da5",
       "title": "HELLOHELL",
-      "image": "images/6854d1d6222d873fdf436da5.webp"
+      "image": "images/6854d1d6222d873fdf436da5.webp",
+      "digest": "4664a2feffcbc475e0662dbfbc27ac788efd7db3de72eebd7548474b676df0c1"
     },
     {
       "songid": "1c408bae3d05f91f29637a22",
       "title": "HIVEMIND",
-      "image": "images/1c408bae3d05f91f29637a22.webp"
+      "image": "images/1c408bae3d05f91f29637a22.webp",
+      "digest": "7493fc8fbcf79cbc1f2acc480df4d131888de53fd14559ba97d2fa608b084d95"
     },
     {
       "songid": "20df1ad8dc5ebae5dfb151c9",
       "title": "HIVEMIND INTERLINKED",
-      "image": "images/20df1ad8dc5ebae5dfb151c9.webp"
+      "image": "images/20df1ad8dc5ebae5dfb151c9.webp",
+      "digest": "529a46b9cd196e97c1f10250db4ecc07535581fa43c7409123905e403535d532"
     },
     {
       "songid": "275bf6f60167932b34c18ce0",
       "title": "HYPER VISION",
-      "image": "images/275bf6f60167932b34c18ce0.webp"
+      "image": "images/275bf6f60167932b34c18ce0.webp",
+      "digest": "18f1b40ee63aaa5fa7dbd4058a927e309b865d393c04f483439823e171c8e8ac"
     },
     {
       "songid": "53a8a1467ad7774fe27963f6",
       "title": "Hypnotize",
-      "image": "images/53a8a1467ad7774fe27963f6.webp"
+      "image": "images/53a8a1467ad7774fe27963f6.webp",
+      "digest": "e7a4ab247c71d76bef928912c68d8c6dce4418e4c4b1281f886d6bf80bc754d0"
     },
     {
       "songid": "82fac12d2947c8aebca7520d",
       "title": "I want You",
-      "image": "images/82fac12d2947c8aebca7520d.webp"
+      "image": "images/82fac12d2947c8aebca7520d.webp",
+      "digest": "cc93c16d1b3c82d64c92a13918964bfa5ef22a20d897f9bda2cb2be0f164838e"
     },
     {
       "songid": "a66f0744eda7d95a43d6180d",
       "title": "I've heard it said",
-      "image": "images/a66f0744eda7d95a43d6180d.webp"
+      "image": "images/a66f0744eda7d95a43d6180d.webp",
+      "digest": "2798308127bd98c40e83a32a2189520f688c435a240c1ad05adf53fdaba09cde"
     },
     {
       "songid": "e38ae595968c2d1f9eaff45e",
       "title": "Iconoclast",
-      "image": "images/e38ae595968c2d1f9eaff45e.webp"
+      "image": "images/e38ae595968c2d1f9eaff45e.webp",
+      "digest": "c09258dc232688c0422b78f61faf39235434876407970a280a2192140440adc3"
     },
     {
       "songid": "2edc2023744b6a7f5e90e2ab",
       "title": "Ignition",
-      "image": "images/2edc2023744b6a7f5e90e2ab.webp"
+      "image": "images/2edc2023744b6a7f5e90e2ab.webp",
+      "digest": "01178d2c86177eb7846a02f0d696b7827d6c1d2d475c690239e0a0f89ad33293"
     },
     {
       "songid": "8cbf91741372b8895ac9cf47",
       "title": "Ignotus",
-      "image": "images/8cbf91741372b8895ac9cf47.webp"
+      "image": "images/8cbf91741372b8895ac9cf47.webp",
+      "digest": "f5498b91f13dd01b6b55aa3881cdf095356e81727b66df4a71c8f6c57016fd64"
     },
     {
       "songid": "2735dad6c06e4bdbd7c05b11",
       "title": "Ignotus Afterburn",
-      "image": "images/2735dad6c06e4bdbd7c05b11.webp"
+      "image": "images/2735dad6c06e4bdbd7c05b11.webp",
+      "digest": "5d06afac9ac728f874b9aa32d2ac76abbdf53baf49f4e6c8fd4546c6d10d977b"
     },
     {
       "songid": "34a3122f414c09614835a9e0",
       "title": "IMPACT",
-      "image": "images/34a3122f414c09614835a9e0.webp"
+      "image": "images/34a3122f414c09614835a9e0.webp",
+      "digest": "db345575ea3a9095c17513eaca71e3fb927376bed4d96c45e35f2c9d0e2db416"
     },
     {
       "songid": "25984aba3d3773092d555df3",
       "title": "In Vain",
-      "image": "images/25984aba3d3773092d555df3.webp"
+      "image": "images/25984aba3d3773092d555df3.webp",
+      "digest": "f4fce936daa4cca7ed9e4201e95bd78a8fe9cca54d1f68965ead35e9d35fa16f"
     },
     {
       "songid": "4e54085ca4f95089ce71e775",
       "title": "INCARNATOR₀₀",
-      "image": "images/4e54085ca4f95089ce71e775.webp"
+      "image": "images/4e54085ca4f95089ce71e775.webp",
+      "digest": "80c76eec380de56dc4de06100cbd657055ae2b06eca419a781553c6fe89e5cba"
     },
     {
       "songid": "bd2d3a080b14c7f7e2b05b05",
       "title": "incomplete the one",
-      "image": "images/bd2d3a080b14c7f7e2b05b05.webp"
+      "image": "images/bd2d3a080b14c7f7e2b05b05.webp",
+      "digest": "70fea79be0a47714bfd4d5ab6761d8347f026142677a034ce1d983c2bf9efa81"
     },
     {
       "songid": "aa57e5abb3b806fd39ec2c63",
       "title": "INFINITE DIMENSION",
-      "image": "images/aa57e5abb3b806fd39ec2c63.webp"
+      "image": "images/aa57e5abb3b806fd39ec2c63.webp",
+      "digest": "8b51637431c7e673c108a87c27769568af4066d5af7dae1bb3404fb48ede16ec"
     },
     {
       "songid": "25f9438c151e2f6fe02dc925",
       "title": "Infinite Strife,",
-      "image": "images/25f9438c151e2f6fe02dc925.webp"
+      "image": "images/25f9438c151e2f6fe02dc925.webp",
+      "digest": "ca7469f9f48cd8f9b374c217d92af2eaeaa8130d8c81fa2cb8667c655e89342f"
     },
     {
       "songid": "dd766837e825d4ec2366eec1",
       "title": "Infinity Heaven",
-      "image": "images/dd766837e825d4ec2366eec1.webp"
+      "image": "images/dd766837e825d4ec2366eec1.webp",
+      "digest": "c6f56be0cd50f761e34ad695c8d1af1afdb37a1e1f377d53b0ee44f33b081bbe"
     },
     {
       "songid": "f5de04a36719b0d9371c0443",
       "title": "init()",
-      "image": "images/f5de04a36719b0d9371c0443.webp"
+      "image": "images/f5de04a36719b0d9371c0443.webp",
+      "digest": "767a86c5e656c31a24182d3102ce29d45a5c7718e7fb2a909b30558dc8645820"
     },
     {
       "songid": "acf1467174862af3dcfd7781",
       "title": "inkar-usi",
-      "image": "images/acf1467174862af3dcfd7781.webp"
+      "image": "images/acf1467174862af3dcfd7781.webp",
+      "digest": "de98b76530b0f50715a166243aefecc6fc3584ac7aece4efd2662dba4117545c"
     },
     {
       "songid": "c8de91fa61d057bfe52f89ea",
       "title": "Innocence",
-      "image": "images/c8de91fa61d057bfe52f89ea.webp"
+      "image": "images/c8de91fa61d057bfe52f89ea.webp",
+      "digest": "6033fe6e37288d54371bca4bd471ef29ee1a4dc213b41fa8f1a50641896cd696"
     },
     {
       "songid": "1e6cb70ba5d7279c6e5136d7",
       "title": "INTERNET OVERDOSE",
-      "image": "images/1e6cb70ba5d7279c6e5136d7.webp"
+      "image": "images/1e6cb70ba5d7279c6e5136d7.webp",
+      "digest": "3756a1d780978fc3830c7813a3d7fcc2ca66c903034443ab06626bd899d3aac1"
     },
     {
       "songid": "a19a9b67deede4be688e3c07",
       "title": "INTERNET YAMERO",
-      "image": "images/a19a9b67deede4be688e3c07.webp"
+      "image": "images/a19a9b67deede4be688e3c07.webp",
+      "digest": "e4930f957bdbdcf561250971b181b2cd8ae2f25f797cda964d6aae5bc14f3b2f"
     },
     {
       "songid": "ce3a2b04c47b48c18923de5a",
       "title": "Inverted World",
-      "image": "images/ce3a2b04c47b48c18923de5a.webp"
+      "image": "images/ce3a2b04c47b48c18923de5a.webp",
+      "digest": "85cf1db34e9317280c09748d9ac1864b29defef7f5cac0d043d7477988e8c489"
     },
     {
       "songid": "3491c94e28736c7138342389",
       "title": "IONOSTREAM",
-      "image": "images/3491c94e28736c7138342389.webp"
+      "image": "images/3491c94e28736c7138342389.webp",
+      "digest": "b44fc82813639f75a635445bf62f749c90c44fb28bec1986a31c45b387abc852"
     },
     {
       "songid": "eb406498ffecd850c61b28e1",
       "title": "IZANA",
-      "image": "images/eb406498ffecd850c61b28e1.webp"
+      "image": "images/eb406498ffecd850c61b28e1.webp",
+      "digest": "348b6f0dc2415b2f8f70d89279bb80654270e47284697f47be0880db01565b76"
     },
     {
       "songid": "2cec693734dbdece5641f319",
       "title": "Jingle",
-      "image": "images/2cec693734dbdece5641f319.webp"
+      "image": "images/2cec693734dbdece5641f319.webp",
+      "digest": "fee9dff91bc75cd3e4e97c3f186be9a30b464cb0728e79e2be8a7eb7d063b024"
     },
     {
       "songid": "743d2cb70463c4b5b73d8d66",
       "title": "Journey",
-      "image": "images/743d2cb70463c4b5b73d8d66.webp"
+      "image": "images/743d2cb70463c4b5b73d8d66.webp",
+      "digest": "6f4413a902900a8f551c929357a92ec2d12a64d172df23ebf37ed64a62430474"
     },
     {
       "songid": "7f48d2e87a3406488a86b8fa",
       "title": "Judgement",
-      "image": "images/7f48d2e87a3406488a86b8fa.webp"
+      "image": "images/7f48d2e87a3406488a86b8fa.webp",
+      "digest": "dc323dd99d1e218596ed279313475c6e5f5d1c516c2091434c1470f97b1049bb"
     },
     {
       "songid": "f90465349f84ac9d4fd4eb9d",
       "title": "Jump",
-      "image": "images/f90465349f84ac9d4fd4eb9d.webp"
+      "image": "images/f90465349f84ac9d4fd4eb9d.webp",
+      "digest": "4a078cd6922b09c097693c73f61de1546d39ea85369c0bd837a9e04b5843c907"
     },
     {
       "songid": "0460b21f6919f5bf0d181f36",
       "title": "Kissing Lucifer",
-      "image": "images/0460b21f6919f5bf0d181f36.webp"
+      "image": "images/0460b21f6919f5bf0d181f36.webp",
+      "digest": "46f027fdcb9dc6960a75af4f638fcb24890708de39274be9d2699b49a8aa8d34"
     },
     {
       "songid": "6cae58153872b7f823135ab7",
       "title": "La'qryma of the Wasteland",
-      "image": "images/6cae58153872b7f823135ab7.webp"
+      "image": "images/6cae58153872b7f823135ab7.webp",
+      "digest": "31e2ba28efb43254dbe19e476e3205c1df489401111dce64b999bc679977bded"
     },
     {
       "songid": "5fd79b087cbc0e6c6fd9c227",
       "title": "Ladymade Star",
-      "image": "images/5fd79b087cbc0e6c6fd9c227.webp"
+      "image": "images/5fd79b087cbc0e6c6fd9c227.webp",
+      "digest": "bd9cc7169f5e20798a3c5732f165817adf5166793d09286026ba091edca887b6"
     },
     {
       "songid": "206db58a6d02b1a84ab9c0ac",
       "title": "Lament Rain",
-      "image": "images/206db58a6d02b1a84ab9c0ac.webp"
+      "image": "images/206db58a6d02b1a84ab9c0ac.webp",
+      "digest": "e1406b8ae12e85ec33d067e150658fe37fbae57b64eab8d9c9d69420ad0ca052"
     },
     {
       "songid": "8d3b0b0191178e07b9e602d2",
       "title": "LAMIA",
-      "image": "images/8d3b0b0191178e07b9e602d2.webp"
+      "image": "images/8d3b0b0191178e07b9e602d2.webp",
+      "digest": "6c19bc46eabe66708e002dc4a5172256eae11123ec07482b63bf2b09c5d9a619"
     },
     {
       "songid": "28f126b85042756e8ab55387",
       "title": "Lapis",
-      "image": "images/28f126b85042756e8ab55387.webp"
+      "image": "images/28f126b85042756e8ab55387.webp",
+      "digest": "8943af2372af679fd9762f3bc0915f55c55ea1e3b671f44d63765b4f73fee74c"
     },
     {
       "songid": "31e4ac4748f50c7e82187896",
       "title": "Last",
-      "image": "images/31e4ac4748f50c7e82187896.webp"
+      "image": "images/31e4ac4748f50c7e82187896.webp",
+      "digest": "fe482dfc096e22666333ba11dfaebbe7ad856c78bea52de2e9a5032a2b325a90"
     },
     {
       "songid": "7375daef6ea60808df497cd0",
       "title": "Last Celebration",
-      "image": "images/7375daef6ea60808df497cd0.webp"
+      "image": "images/7375daef6ea60808df497cd0.webp",
+      "digest": "24e4936e47be5a8b354b44719a6f08f4c0bd9d7a648985bc67c3acf230973556"
     },
     {
       "songid": "41e1bd82877b404512e23ebc",
       "title": "lastendconductor",
-      "image": "images/41e1bd82877b404512e23ebc.webp"
+      "image": "images/41e1bd82877b404512e23ebc.webp",
+      "digest": "e6df4f0be2edfa6fe123971912ceda8cfe8d50625c43aef4678cddc56085c3bf"
     },
     {
       "songid": "9170cc44d4d15390a5016f7a",
       "title": "Lazy Addiction",
-      "image": "images/9170cc44d4d15390a5016f7a.webp"
+      "image": "images/9170cc44d4d15390a5016f7a.webp",
+      "digest": "51e04f7c54833575ea90477b0b12567b6ba75deb39b63b057173b7df889a4878"
     },
     {
       "songid": "5b3164e7ef7655885e26ba47",
       "title": "Leave All Behind",
-      "image": "images/5b3164e7ef7655885e26ba47.webp"
+      "image": "images/5b3164e7ef7655885e26ba47.webp",
+      "digest": "ced7c5d9b955b231ddf5476c0bbcc951cb1a86bee61828a2c47f2e88f33aec39"
     },
     {
       "songid": "aad1055d51e1a00d77c55308",
       "title": "Let you DIVE! (nitro rmx)",
-      "image": "images/aad1055d51e1a00d77c55308.webp"
+      "image": "images/aad1055d51e1a00d77c55308.webp",
+      "digest": "ab1ed37e1aac1bf0466886b4af731da531bddcbfe7b4646ace5ac1b79fd5e8e6"
     },
     {
       "songid": "b7d8cfa2fb8057a971f48a8c",
       "title": "Let's Rock (Arcaea mix)",
-      "image": "images/b7d8cfa2fb8057a971f48a8c.webp"
+      "image": "images/b7d8cfa2fb8057a971f48a8c.webp",
+      "digest": "398758011c5264a9cb255d1a3dd48fe21d597a628998cb24e3ad53ddfae7bc6c"
     },
     {
       "songid": "bc789560993c3c68cf721faf",
       "title": "Lethaeus",
-      "image": "images/bc789560993c3c68cf721faf.webp"
+      "image": "images/bc789560993c3c68cf721faf.webp",
+      "digest": "f5d057b23f5bd15084f8d33dd96dd7f4306c7c8c98223d6b81b944509bbe4ad7"
     },
     {
       "songid": "e353c67213d9709d71e67e48",
       "title": "Lethal Voltage",
-      "image": "images/e353c67213d9709d71e67e48.webp"
+      "image": "images/e353c67213d9709d71e67e48.webp",
+      "digest": "7e86bcdffcaab09f9399c49143a2f450579a134cda823f4e8498ef9372e22b94"
     },
     {
       "songid": "b6e4f270c6fc6761bce780b8",
       "title": "Liar",
-      "image": "images/b6e4f270c6fc6761bce780b8.webp"
+      "image": "images/b6e4f270c6fc6761bce780b8.webp",
+      "digest": "e2aeb3ce6ea90b7590dc61c7287dc80173311b6c8d007d16de65aafb937cdebb"
     },
     {
       "songid": "43ded4dfa3f282fdd6240a4e",
       "title": "Libertas",
-      "image": "images/43ded4dfa3f282fdd6240a4e.webp"
+      "image": "images/43ded4dfa3f282fdd6240a4e.webp",
+      "digest": "fb332fa207f66e7bb6cc13a0d0e68ec9d8503716d641070e72037d96668ce7cd"
     },
     {
       "songid": "5e53721450aef261e8aec96a",
       "title": "Life is PIANO",
-      "image": "images/5e53721450aef261e8aec96a.webp"
+      "image": "images/5e53721450aef261e8aec96a.webp",
+      "digest": "19e85e8fe8eaafc4d0cf2096f61c6883276bd1b14d26050bf5a1fda876c413ea"
     },
     {
       "songid": "709930ec56d566507b6ad9c8",
       "title": "LiftOff",
-      "image": "images/709930ec56d566507b6ad9c8.webp"
+      "image": "images/709930ec56d566507b6ad9c8.webp",
+      "digest": "90284894d8bd397e6e7ff0accebc80a60be2b66fdd505a92dda9908ceab48d35"
     },
     {
       "songid": "5c16e3afecc1559b0862eb71",
       "title": "Lightning Screw",
-      "image": "images/5c16e3afecc1559b0862eb71.webp"
+      "image": "images/5c16e3afecc1559b0862eb71.webp",
+      "digest": "8f969f0e0a7b3ebb431b8ee077ba79665daf37db5091898101b449a44f85a6bd"
     },
     {
       "songid": "878260a4a62d50148d89b115",
       "title": "Lights of Muse",
-      "image": "images/878260a4a62d50148d89b115.webp"
+      "image": "images/878260a4a62d50148d89b115.webp",
+      "digest": "e676c8fdb8a80e6d2d8ba28ef117f50f903c57c2f58e5f988b3a4a47b52057ae"
     },
     {
       "songid": "3dbae8f26bc1d808fde0d144",
       "title": "Lilly",
-      "image": "images/3dbae8f26bc1d808fde0d144.webp"
+      "image": "images/3dbae8f26bc1d808fde0d144.webp",
+      "digest": "8c9180140d852e92c3b952542ab278bc7243226163ccfb851b4dd346b3a64e99"
     },
     {
       "songid": "ddc13ec089e9fd3a5ac9df36",
       "title": "Linear Accelerator",
-      "image": "images/ddc13ec089e9fd3a5ac9df36.webp"
+      "image": "images/ddc13ec089e9fd3a5ac9df36.webp",
+      "digest": "9658ce81882ea30f8d438e3837af173c07e86039ef691b3c8e02523c6acb9035"
     },
     {
       "songid": "76c86ab0beef34e63a7c037c",
       "title": "Live Fast Die Young",
-      "image": "images/76c86ab0beef34e63a7c037c.webp"
+      "image": "images/76c86ab0beef34e63a7c037c.webp",
+      "digest": "b9ca729a05ce0916094e91675a18175c2236debab604b5cbfa6b6e225ff853ec"
     },
     {
       "songid": "29ebea81fb15eab83ae7d2df",
       "title": "Live Faster Die Younger",
-      "image": "images/29ebea81fb15eab83ae7d2df.webp"
+      "image": "images/29ebea81fb15eab83ae7d2df.webp",
+      "digest": "bdb4dad7e46b7500e2899a14eee8d147f415398ebae605a422054635acccfa6b"
     },
     {
       "songid": "ad6bea253b766e780eaded24",
       "title": "LIVHT MY WΔY",
-      "image": "images/ad6bea253b766e780eaded24.webp"
+      "image": "images/ad6bea253b766e780eaded24.webp",
+      "digest": "2239078d7b7e24863980860c99f52f24c7ebe05f902045abedb0a7661e2eab51"
     },
     {
       "songid": "96893e6dbe0cab743348b0fa",
       "title": "Logos",
-      "image": "images/96893e6dbe0cab743348b0fa.webp"
+      "image": "images/96893e6dbe0cab743348b0fa.webp",
+      "digest": "bd9867939b54530dc98b47ff7be8bab51798244830e637216baf9b74e8bcdd13"
     },
     {
       "songid": "ee1184446a03deeff72b75b1",
       "title": "Lost Civilization",
-      "image": "images/ee1184446a03deeff72b75b1.webp"
+      "image": "images/ee1184446a03deeff72b75b1.webp",
+      "digest": "e62a882f33513d7f5d818e4f0a744ae30bd614243d8259363b51ce320afbcbd6"
     },
     {
       "songid": "9514a33283c34bede35c072b",
       "title": "Lost Desire",
-      "image": "images/9514a33283c34bede35c072b.webp"
+      "image": "images/9514a33283c34bede35c072b.webp",
+      "digest": "5494db349f1ef937bfea7f78176e5b5230a7484d610341a83705b12d188acf6b"
     },
     {
       "songid": "70f922a728589676cfe6b392",
       "title": "Lost Emotion feat. nomico",
-      "image": "images/70f922a728589676cfe6b392.webp"
+      "image": "images/70f922a728589676cfe6b392.webp",
+      "digest": "85ff164ad2d52fca32fb84a4253549b6e3c668887f8de88aa32812da67ca7653"
     },
     {
       "songid": "c127058b7dd52efce1956b26",
       "title": "Lost in the Abyss",
-      "image": "images/c127058b7dd52efce1956b26.webp"
+      "image": "images/c127058b7dd52efce1956b26.webp",
+      "digest": "1bcf8c001dfa8b76ceed99c0ffea8fa4e04fece1f854a0dd9c63875e8d335a6c"
     },
     {
       "songid": "f94d575dd751c835d3a48816",
       "title": "Loveless Dress",
-      "image": "images/f94d575dd751c835d3a48816.webp"
+      "image": "images/f94d575dd751c835d3a48816.webp",
+      "digest": "370ab01d70cd090bdc3897224345a875a74e4493cb4fe28f39ffbd3fc4e1a190"
     },
     {
       "songid": "3de902499068d55057fdf635",
       "title": "Lucid Traveler",
-      "image": "images/3de902499068d55057fdf635.webp"
+      "image": "images/3de902499068d55057fdf635.webp",
+      "digest": "87a9a909744c6d69ceb4e67d8712b58ba78d67cbd95af6df7ddd3654dcec6ab5"
     },
     {
       "songid": "ef2bf6559dde6fa46998317d",
       "title": "Lucifer",
-      "image": "images/ef2bf6559dde6fa46998317d.webp"
+      "image": "images/ef2bf6559dde6fa46998317d.webp",
+      "digest": "1223024faba920de99e0c11974ad348b21264ac31b43fed2aab97631f5c3a19f"
     },
     {
       "songid": "c8e953eaf209fcc6feecaf49",
       "title": "Lumia",
-      "image": "images/c8e953eaf209fcc6feecaf49.webp"
+      "image": "images/c8e953eaf209fcc6feecaf49.webp",
+      "digest": "36b4700b83d29d53d97b1a8f2154e115f61a0b2d29aa66a154c7e70eab1d179b"
     },
     {
       "songid": "660e15ab3dbbb6471caae3ec",
       "title": "Luna Rossa",
-      "image": "images/660e15ab3dbbb6471caae3ec.webp"
+      "image": "images/660e15ab3dbbb6471caae3ec.webp",
+      "digest": "1a72617a3af7e1d6245be397bcaa54054a31e758b7c0bea60ea9151d51ea5408"
     },
     {
       "songid": "03e8d35a1120333049a1d445",
       "title": "Löschen",
-      "image": "images/03e8d35a1120333049a1d445.webp"
+      "image": "images/03e8d35a1120333049a1d445.webp",
+      "digest": "b4bf17f4b5d42a958ae078ebc5b056d2310e9a1e9ec6b1274dd6ed8de59d42fb"
     },
     {
       "songid": "617f9e64de7da4b7b0a10310",
       "title": "Macrocosmic Modulation",
-      "image": "images/617f9e64de7da4b7b0a10310.webp"
+      "image": "images/617f9e64de7da4b7b0a10310.webp",
+      "digest": "0043584e9cfd3dcf3ed025c6377ba6ceb9981c80281c448088e8ca6015dece30"
     },
     {
       "songid": "5be324d59ee285b6380f6715",
       "title": "Magnolia",
-      "image": "images/5be324d59ee285b6380f6715.webp"
+      "image": "images/5be324d59ee285b6380f6715.webp",
+      "digest": "7ac7418ad3bcb572347edba2259c8985d51d9f841a0cd8e34036d36bedb3d50e"
     },
     {
       "songid": "e040790951ba731198f828a2",
       "title": "MAHOROBA",
-      "image": "images/e040790951ba731198f828a2.webp"
+      "image": "images/e040790951ba731198f828a2.webp",
+      "digest": "0934388dbc44d488cd2f408f0e02410ebea4db6635779f913cc17d55092b4949"
     },
     {
       "songid": "c437b58d3ad96c78b0ca9e22",
       "title": "Malicious Mischance",
-      "image": "images/c437b58d3ad96c78b0ca9e22.webp"
+      "image": "images/c437b58d3ad96c78b0ca9e22.webp",
+      "digest": "09bfbf3d2302ae2f7192d86e4944588fded9134ff3789a6ac0e0e34ef77f9469"
     },
     {
       "songid": "a56d68979c7df6d2e9fe4d8d",
       "title": "Manic Jeer",
-      "image": "images/a56d68979c7df6d2e9fe4d8d.webp"
+      "image": "images/a56d68979c7df6d2e9fe4d8d.webp",
+      "digest": "6dd71d1f313690dac338ee240d1d99e8cca01b835d5c35f383c5c210da0c18a6"
     },
     {
       "songid": "83a3b6f70536be227a93cd30",
       "title": "MANTIS (Arcaea Ultra-Bloodrush VIP)",
-      "image": "images/83a3b6f70536be227a93cd30.webp"
+      "image": "images/83a3b6f70536be227a93cd30.webp",
+      "digest": "eec442527628b012d9e2b6f117eb445071754b1e1cb82b136e3183124169274e"
     },
     {
       "songid": "89fb6804664ecf833ee3affe",
       "title": "MARENYX",
-      "image": "images/89fb6804664ecf833ee3affe.webp"
+      "image": "images/89fb6804664ecf833ee3affe.webp",
+      "digest": "6ce618d5984dd14b24f8736296d2e094d40564d0c9c0b492fe314040dacf5dd5"
     },
     {
       "songid": "940f85553fd50453b67602aa",
       "title": "Masquerade Legion",
-      "image": "images/940f85553fd50453b67602aa.webp"
+      "image": "images/940f85553fd50453b67602aa.webp",
+      "digest": "6de47e6255787762c1d34d53f0f2a576096321b925c7d6a4092fb198aa5bcc4e"
     },
     {
       "songid": "aa1752d419e303321f4216d1",
       "title": "MAXRAGE",
-      "image": "images/aa1752d419e303321f4216d1.webp"
+      "image": "images/aa1752d419e303321f4216d1.webp",
+      "digest": "225c0b4005df84d132ac25ceccb272fcc37ddb6227fda16a3ddfed9ad07149c0"
     },
     {
       "songid": "2031f13145d68414e89f5c73",
       "title": "Mazy Metroplex",
-      "image": "images/2031f13145d68414e89f5c73.webp"
+      "image": "images/2031f13145d68414e89f5c73.webp",
+      "digest": "1ad09f5314ea7d0d060b0d2c615f77d17e74b54cba3a0694cb45e6647ac0d2a9"
     },
     {
       "songid": "cdcb24cbc3a5ca62ba3cd325",
       "title": "Medusa",
-      "image": "images/cdcb24cbc3a5ca62ba3cd325.webp"
+      "image": "images/cdcb24cbc3a5ca62ba3cd325.webp",
+      "digest": "524b48d52baee8ee06b366bc9576978f528b58359d4d30768b806deac60056d8"
     },
     {
       "songid": "76abbee85769e46d01211834",
       "title": "MEGALOVANIA",
-      "image": "images/76abbee85769e46d01211834.jpg"
+      "image": "images/76abbee85769e46d01211834.jpg",
+      "digest": "23260e6e6ea58351d6fbb967018e99dd265d9434774ab737613091d861488a24"
     },
     {
       "songid": "63823122a59dad19f438a19c",
       "title": "MEGALOVANIA (Camellia Remix)",
-      "image": "images/63823122a59dad19f438a19c.webp"
+      "image": "images/63823122a59dad19f438a19c.webp",
+      "digest": "5adf23e047ab68af74492a470e706f66a5c21755958c075033850798dcac6724"
     },
     {
       "songid": "0c97540e251d395c13b7c84d",
       "title": "Memory Forest",
-      "image": "images/0c97540e251d395c13b7c84d.webp"
+      "image": "images/0c97540e251d395c13b7c84d.webp",
+      "digest": "6da66c2f136b7dd1bde45aad042b01d9ce6f34a5ee2f51dd379112988c7a0905"
     },
     {
       "songid": "ea29ec33374bb3172ab2af13",
       "title": "memoryfactory.lzh",
-      "image": "images/ea29ec33374bb3172ab2af13.jpg"
+      "image": "images/ea29ec33374bb3172ab2af13.jpg",
+      "digest": "a2e7d22cbabd6fdb153199ba3bb46f435826c72a8f22acd91d498d423ce3ecaa"
     },
     {
       "songid": "bcaafab9d23e9573226a236a",
       "title": "MERLIN",
-      "image": "images/bcaafab9d23e9573226a236a.webp"
+      "image": "images/bcaafab9d23e9573226a236a.webp",
+      "digest": "c0bfd4a03743c691d2276228a713f355c7036d42ab7e376d678e5ea0223beddc"
     },
     {
       "songid": "d7a0763de1aab436c166fd51",
       "title": "Meta-Mysteria",
-      "image": "images/d7a0763de1aab436c166fd51.webp"
+      "image": "images/d7a0763de1aab436c166fd51.webp",
+      "digest": "14d80c4743095b8a53ed1215f78ec967110455bbdbb52ee120eb3b0820bf4b22"
     },
     {
       "songid": "c444504df5302759d8e01907",
       "title": "Metallic Punisher",
-      "image": "images/c444504df5302759d8e01907.webp"
+      "image": "images/c444504df5302759d8e01907.webp",
+      "digest": "d2fe584107c3ecc20d9d32d2297368dc0ff194ed560c0cd57458860aa04e3131"
     },
     {
       "songid": "3a5412e9549efb145273d579",
       "title": "Miles",
-      "image": "images/3a5412e9549efb145273d579.webp"
+      "image": "images/3a5412e9549efb145273d579.webp",
+      "digest": "6a23494415a074b8b877902f7027513700e2e77a21c2ddcb3055e7635677727b"
     },
     {
       "songid": "589246191b2d6a0d4321fb25",
       "title": "MIRINAE",
-      "image": "images/589246191b2d6a0d4321fb25.webp"
+      "image": "images/589246191b2d6a0d4321fb25.webp",
+      "digest": "a37acf3fd3384b407a69ab49a58767f2109eabf45f7eb8cc77e3d4b054109015"
     },
     {
       "songid": "c4897c9c8de32b08cf2a621e",
       "title": "MIRROR - kamome sano remix",
-      "image": "images/c4897c9c8de32b08cf2a621e.webp"
+      "image": "images/c4897c9c8de32b08cf2a621e.webp",
+      "digest": "1176da8c55607487c381311dc0740e79a63999731b4d664253152da855d988a3"
     },
     {
       "songid": "ce44353d32b3ad238817ee6d",
       "title": "Mirzam",
-      "image": "images/ce44353d32b3ad238817ee6d.webp"
+      "image": "images/ce44353d32b3ad238817ee6d.webp",
+      "digest": "e3a639bf04ffcfa6a92167133b6307d00a5c5920bb867ebf0259f97b5f89e729"
     },
     {
       "songid": "316aefa18ad05696d2e9dc51",
       "title": "Mistempered Malignance",
-      "image": "images/316aefa18ad05696d2e9dc51.webp"
+      "image": "images/316aefa18ad05696d2e9dc51.webp",
+      "digest": "5fec5a7b035e5658762ad5760f099ae3bd2d3a865be9fcf869816a5afe60e812"
     },
     {
       "songid": "2ae1b86442cbde5c774d16c7",
       "title": "mod",
-      "image": "images/2ae1b86442cbde5c774d16c7.webp"
+      "image": "images/2ae1b86442cbde5c774d16c7.webp",
+      "digest": "f8cbf0d8f698e190990bdb55f2f160f42471b6e34f8f4b3ee5fc4dd94d0b04cc"
     },
     {
       "songid": "91c1b3ec87ec0a71eddbf3d7",
       "title": "Modelista",
-      "image": "images/91c1b3ec87ec0a71eddbf3d7.webp"
+      "image": "images/91c1b3ec87ec0a71eddbf3d7.webp",
+      "digest": "eda7d7bb99d23c2622f48eebf02bdd8071e26feaf6f3ba07696294a1b98c66b3"
     },
     {
       "songid": "00f826499a773a3ad8e03887",
       "title": "Monochrome Princess",
-      "image": "images/00f826499a773a3ad8e03887.webp"
+      "image": "images/00f826499a773a3ad8e03887.webp",
+      "digest": "5b935318c0e9c21298f5154a205fba4033c6629776e29e974cec7cf1441ac0e8"
     },
     {
       "songid": "7a0acb19d66e0bdd463f8f20",
       "title": "Moonheart",
-      "image": "images/7a0acb19d66e0bdd463f8f20.webp"
+      "image": "images/7a0acb19d66e0bdd463f8f20.webp",
+      "digest": "9c3806893eb3759e5c6f205895a7ad6576913be6859e129e1e5b1c830e218ad4"
     },
     {
       "songid": "9241eb6ee3619a5ceabb90cd",
       "title": "Moonlight of Sand Castle",
-      "image": "images/9241eb6ee3619a5ceabb90cd.webp"
+      "image": "images/9241eb6ee3619a5ceabb90cd.webp",
+      "digest": "b9bc7f4b6a37e980063517dd756a546753a07e7820207a89c9e77f300b555e48"
     },
     {
       "songid": "f8a35ea9b53216e0c3438633",
       "title": "MORNINGLOOM",
-      "image": "images/f8a35ea9b53216e0c3438633.webp"
+      "image": "images/f8a35ea9b53216e0c3438633.webp",
+      "digest": "fac920b41b0db6b80b44ff45a7d4ccef738804398af76992480a675ddc4deef1"
     },
     {
       "songid": "9d4c28e14ac89515919d7795",
       "title": "MVURBD",
-      "image": "images/9d4c28e14ac89515919d7795.webp"
+      "image": "images/9d4c28e14ac89515919d7795.webp",
+      "digest": "eca00a17e5b9a3df4f5bb2251c45253095641a8c0970b6377be0b094be9cf56a"
     },
     {
       "songid": "a3c83fdac5a20cf6bdb58a7d",
       "title": "My life is mine alone!",
-      "image": "images/a3c83fdac5a20cf6bdb58a7d.webp"
+      "image": "images/a3c83fdac5a20cf6bdb58a7d.webp",
+      "digest": "c182f388f3d964f4410ed7e4d992d272407a41cd234fec2eb1431c60a070661b"
     },
     {
       "songid": "f677e6ae176c50ac342fde89",
       "title": "Nameless Passion",
-      "image": "images/f677e6ae176c50ac342fde89.webp"
+      "image": "images/f677e6ae176c50ac342fde89.webp",
+      "digest": "59c9b0a40d46e349d099f562dcf373337952a33de1359c2f54d4a0c94f8c480b"
     },
     {
       "songid": "2d9b106ab205ecf74a1e005c",
       "title": "NEO WINGS",
-      "image": "images/2d9b106ab205ecf74a1e005c.webp"
+      "image": "images/2d9b106ab205ecf74a1e005c.webp",
+      "digest": "fb1c237ad2e9ba456cfba26fb955ee89b12d5754d51e30877363355e6e9c2f1e"
     },
     {
       "songid": "17f3a87d3800f9c7d608338e",
       "title": "New York Back Raise",
-      "image": "images/17f3a87d3800f9c7d608338e.webp"
+      "image": "images/17f3a87d3800f9c7d608338e.webp",
+      "digest": "a4dbac43516341690d2118003ce3d708f3b53298bb4257c9825fd105b84a1a95"
     },
     {
       "songid": "78a2d0ca8d6a22a07efd48f7",
       "title": "next to you",
-      "image": "images/78a2d0ca8d6a22a07efd48f7.webp"
+      "image": "images/78a2d0ca8d6a22a07efd48f7.webp",
+      "digest": "4f2458d64c61bc16e28f1a439b2b85f712c6ee4532aa67a9f08a4d1cf75942cc"
     },
     {
       "songid": "c9a3a443a23a63727a26f406",
       "title": "Nhelv",
-      "image": "images/c9a3a443a23a63727a26f406.webp"
+      "image": "images/c9a3a443a23a63727a26f406.webp",
+      "digest": "197555bb27d569cc677006e4c2b0d69e284f76fdd0c1c0a03505ed9a37e6ceaa"
     },
     {
       "songid": "0ec6bb10c67834c8e795644b",
       "title": "Nightmare",
-      "image": "images/0ec6bb10c67834c8e795644b.webp"
+      "image": "images/0ec6bb10c67834c8e795644b.webp",
+      "digest": "2d0ed0b6c927a650dc7c9bc88143f89b5e52561a0712db8f132046017205efcb"
     },
     {
       "songid": "0bdaea3890cfa2c4c6d90bfe",
       "title": "Nirv lucE",
-      "image": "images/0bdaea3890cfa2c4c6d90bfe.webp"
+      "image": "images/0bdaea3890cfa2c4c6d90bfe.webp",
+      "digest": "a69b6d5b5273de8648b45377be401e56168475401da964b7fa1ffd89a846166f"
     },
     {
       "songid": "178715fad955e707154be224",
       "title": "No Way Back",
-      "image": "images/178715fad955e707154be224.webp"
+      "image": "images/178715fad955e707154be224.webp",
+      "digest": "26e78ec0f49666acbc8593d9a1da96cf987f996dc8d9161681d995dd60e84369"
     },
     {
       "songid": "6d2b2291e041162de7e69c1d",
       "title": "NULCTRL",
-      "image": "images/6d2b2291e041162de7e69c1d.webp"
+      "image": "images/6d2b2291e041162de7e69c1d.webp",
+      "digest": "df1ba1d516ae07da5c10efc71b231593e5de9cd964de16ebdc61c9605273380e"
     },
     {
       "songid": "83225ed9fedb4f1e57a8f3d1",
       "title": "NULL APOPHENIA",
-      "image": "images/83225ed9fedb4f1e57a8f3d1.webp"
+      "image": "images/83225ed9fedb4f1e57a8f3d1.webp",
+      "digest": "4475f222d631b88deca8174d7e7bcb8d07231b52c619901f42f5b3fc59c1cc61"
     },
     {
       "songid": "71870824a7e727da1c0d8757",
       "title": "nέο κόsmo",
-      "image": "images/71870824a7e727da1c0d8757.webp"
+      "image": "images/71870824a7e727da1c0d8757.webp",
+      "digest": "2624e0b5f34aa89ad78f20e4ca7717f6586312da2c9335dd8ea5ef7008f99550"
     },
     {
       "songid": "8465f24e01af64037b329b0f",
       "title": "Oblivia",
-      "image": "images/8465f24e01af64037b329b0f.webp"
+      "image": "images/8465f24e01af64037b329b0f.webp",
+      "digest": "e3f2d9e94ff6b4e29718a79ed7a3f5c89f738913b678bb0ada8ba5b9e2b16e84"
     },
     {
       "songid": "099842b1e499e0778d3e20e7",
       "title": "OBLIVION",
-      "image": "images/099842b1e499e0778d3e20e7.webp"
+      "image": "images/099842b1e499e0778d3e20e7.webp",
+      "digest": "2eca02d8609091d54ed1e78efb849d91e87b294f2a73d4505e0831b4a03457fb"
     },
     {
       "songid": "ec9a2bb54354e84e936e2872",
       "title": "Old School Salvage",
-      "image": "images/ec9a2bb54354e84e936e2872.webp"
+      "image": "images/ec9a2bb54354e84e936e2872.webp",
+      "digest": "9c882bd95406aa12a52f0fa3c5290fe54139ce8a3c461b1f2eb8382e1c7e7ecf"
     },
     {
       "songid": "6e27816f6ab7e06c6f48a1ef",
       "title": "OMAKENO Stroke",
-      "image": "images/6e27816f6ab7e06c6f48a1ef.webp"
+      "image": "images/6e27816f6ab7e06c6f48a1ef.webp",
+      "digest": "ce0d0af4066e3587a459db5035132d4dbbe6475bfd753de661696bb6fcbc6fc1"
     },
     {
       "songid": "c010420bc29977a6af21c69f",
       "title": "On And On!! feat. Jenga",
-      "image": "images/c010420bc29977a6af21c69f.webp"
+      "image": "images/c010420bc29977a6af21c69f.webp",
+      "digest": "8fae603bd8d8c887fb2254098085c10e91bc271af8c10ca91f1a36ada6ec82b2"
     },
     {
       "songid": "5958c95165f50045e2c63231",
       "title": "One Last Drive",
-      "image": "images/5958c95165f50045e2c63231.webp"
+      "image": "images/5958c95165f50045e2c63231.webp",
+      "digest": "a19f7bfe63f6804264ec7eb11c41e6c25ebccafcf2d42ce58d6903bb04e63e99"
     },
     {
       "songid": "859a28ac3d94f40ea5223045",
       "title": "One Step Closer",
-      "image": "images/859a28ac3d94f40ea5223045.webp"
+      "image": "images/859a28ac3d94f40ea5223045.webp",
+      "digest": "47df6005feedd1d3af077887e3cad188873e5ccdfab00a092e56db81b8704ee3"
     },
     {
       "songid": "1321a70999ba15fa0b46fad1",
       "title": "Oracle",
-      "image": "images/1321a70999ba15fa0b46fad1.webp"
+      "image": "images/1321a70999ba15fa0b46fad1.webp",
+      "digest": "81f271d6739dceb5657e5836b7a587090f65bdbe9cb769ff462f37252e12e55e"
     },
     {
       "songid": "cb9278e78f8a88f390995a8a",
       "title": "Oshama Scramble!",
-      "image": "images/cb9278e78f8a88f390995a8a.jpg"
+      "image": "images/cb9278e78f8a88f390995a8a.jpg",
+      "digest": "f2701cbd061cd88ae6f99fd34f70f9e91280ec838bc077bab73b178a5335a8ae"
     },
     {
       "songid": "981f6722d8c8f84e04847e86",
       "title": "ouroboros -twin stroke of the end-",
-      "image": "images/981f6722d8c8f84e04847e86.webp"
+      "image": "images/981f6722d8c8f84e04847e86.webp",
+      "digest": "e5a6d324641ee7bf0530416d211837fcb79369bc099251171879b10cfdb289aa"
     },
     {
       "songid": "f913e55162df2d5268c74951",
       "title": "Ouvertüre",
-      "image": "images/f913e55162df2d5268c74951.webp"
+      "image": "images/f913e55162df2d5268c74951.webp",
+      "digest": "b8c270ce05a159ec164ee1a972920a73ed266a59874f2d974fa83f07c01bf96d"
     },
     {
       "songid": "41cd8206edb545ef30f88ee5",
       "title": "overdead.",
-      "image": "images/41cd8206edb545ef30f88ee5.webp"
+      "image": "images/41cd8206edb545ef30f88ee5.webp",
+      "digest": "5aca914693efcc04649904859aa36fdb6060752be054d3be45d5f38b10423340"
     },
     {
       "songid": "8e2c3416f6bdf2f58a803ad8",
       "title": "Overwhelm",
-      "image": "images/8e2c3416f6bdf2f58a803ad8.webp"
+      "image": "images/8e2c3416f6bdf2f58a803ad8.webp",
+      "digest": "e101d74565c43476a2f90c5e000b101509934802a3da342fd98888b487cf2f6a"
     },
     {
       "songid": "204de3723e560075abc7da3d",
       "title": "Paper Witch",
-      "image": "images/204de3723e560075abc7da3d.webp"
+      "image": "images/204de3723e560075abc7da3d.webp",
+      "digest": "773b456d60ae7e5df8d5cf0d246a94491d3d55dbe29c6d2064e216316b536116"
     },
     {
       "songid": "c2aacc1d546ec0206e00c21f",
       "title": "Paradise",
-      "image": "images/c2aacc1d546ec0206e00c21f.webp"
+      "image": "images/c2aacc1d546ec0206e00c21f.webp",
+      "digest": "9c1642ea37e6b4fd04febcc78771884873a8c137f4bb5230b61ce5cd62a3aa13"
     },
     {
       "songid": "0d1cce4df928a19ae22964a2",
       "title": "Paradox Palette",
-      "image": "images/0d1cce4df928a19ae22964a2.webp"
+      "image": "images/0d1cce4df928a19ae22964a2.webp",
+      "digest": "47bdab8eb624fd8e86b2f1ccacc73f2a31ec1e4b5656838bb3421dbeed29f558"
     },
     {
       "songid": "04416c2da91f0a4689421242",
       "title": "Paranoid Arc",
-      "image": "images/04416c2da91f0a4689421242.webp"
+      "image": "images/04416c2da91f0a4689421242.webp",
+      "digest": "fbfbad69060828ee63082b9f884fe18aa76ebb096580343643e7c5fd283429ab"
     },
     {
       "songid": "4625ba88187bb69a98b0e4c1",
       "title": "Particle",
-      "image": "images/4625ba88187bb69a98b0e4c1.webp"
+      "image": "images/4625ba88187bb69a98b0e4c1.webp",
+      "digest": "da2754e5c3d3bcdd366d9f7be0a052be87737c5a5b84327e2376d1a0785eee4f"
     },
     {
       "songid": "da30fcf8df0db3cec1306555",
       "title": "Party Vinyl",
-      "image": "images/da30fcf8df0db3cec1306555.webp"
+      "image": "images/da30fcf8df0db3cec1306555.webp",
+      "digest": "79c3e3ee368bdf26a9658ab84744d0eda04d55fbe2943f3f17cde7cc567c0360"
     },
     {
       "songid": "d178af195cdc6517b1a04786",
       "title": "Pentiment",
-      "image": "images/d178af195cdc6517b1a04786.webp"
+      "image": "images/d178af195cdc6517b1a04786.webp",
+      "digest": "1d77c8e45085af836c16eb7a35a43f507393eb1de007cd7b0f5d46771f927a81"
     },
     {
       "songid": "82f1763e02c490f1b23a00b6",
       "title": "Phantasia",
-      "image": "images/82f1763e02c490f1b23a00b6.webp"
+      "image": "images/82f1763e02c490f1b23a00b6.webp",
+      "digest": "0ea4583766379972ab59e3f41f3383f744674d6e38fb595b1f7d34dbe4ced670"
     },
     {
       "songid": "d63f53f6db3b36a89d483713",
       "title": "PRAGMATISM",
-      "image": "images/d63f53f6db3b36a89d483713.webp"
+      "image": "images/d63f53f6db3b36a89d483713.webp",
+      "digest": "05cf556ae1e2211183beeccc975b809a0469836ea1398db6ef1f455901b47233"
     },
     {
       "songid": "b76e11c5ea57f0ca2a464269",
       "title": "Primeval Texture",
-      "image": "images/b76e11c5ea57f0ca2a464269.webp"
+      "image": "images/b76e11c5ea57f0ca2a464269.webp",
+      "digest": "7bb30caf1d4e4618769f8cd3285255e6496438e24905cc0476965c640e0b01df"
     },
     {
       "songid": "44a67a9e48c8336039d3ef60",
       "title": "PRIMITIVE LIGHTS",
-      "image": "images/44a67a9e48c8336039d3ef60.webp"
+      "image": "images/44a67a9e48c8336039d3ef60.webp",
+      "digest": "f9369de71dd066c9db1a0e43cdf672f7a8307da5c92243ddffa3631be65e6588"
     },
     {
       "songid": "8c24ca923ecd56527f6078c4",
       "title": "Prism",
-      "image": "images/8c24ca923ecd56527f6078c4.webp"
+      "image": "images/8c24ca923ecd56527f6078c4.webp",
+      "digest": "a0e870e0f0d6f67459b0a2622e43d59c8600549161af6166033599430a113bd7"
     },
     {
       "songid": "ab8d262798210c859528d576",
       "title": "Protoflicker",
-      "image": "images/ab8d262798210c859528d576.webp"
+      "image": "images/ab8d262798210c859528d576.webp",
+      "digest": "8562dd583cd4fb1cdcacd3b3e0d4bef47c000b5b600b8da00f5e228e8d1fc6d9"
     },
     {
       "songid": "4d3171f25cb4de2bd1cc4cba",
       "title": "PUPA",
-      "image": "images/4d3171f25cb4de2bd1cc4cba.webp"
+      "image": "images/4d3171f25cb4de2bd1cc4cba.webp",
+      "digest": "970b27acea73c555ef267dafda4a8b9cbebfc263b79848d3bb8e3993f658fb82"
     },
     {
       "songid": "1dbdecd5fc66f571564f1d04",
       "title": "Purgatorium",
-      "image": "images/1dbdecd5fc66f571564f1d04.webp"
+      "image": "images/1dbdecd5fc66f571564f1d04.webp",
+      "digest": "826147bc23e614c69a594c049bed88f9fbd88f7f7e297647ed48d8e9564f1238"
     },
     {
       "songid": "7e92d2831d9cd0fcb6b80c3e",
       "title": "Purple Verse",
-      "image": "images/7e92d2831d9cd0fcb6b80c3e.webp"
+      "image": "images/7e92d2831d9cd0fcb6b80c3e.webp",
+      "digest": "7de18040a109c1bd8d577d720dcd9b8022fab45521068b972420b268d31b0f58"
     },
     {
       "songid": "3d98097984b29435e93f7dbe",
       "title": "Particle Arts",
-      "image": "images/3d98097984b29435e93f7dbe.webp"
+      "image": "images/3d98097984b29435e93f7dbe.webp",
+      "digest": "134b79e72e1b4f5d93c01912b227529418fe445526ce78e4271f00515f14d9ce"
     },
     {
       "songid": "1bdf555fde22a24253ab91f5",
       "title": "Qovat",
-      "image": "images/1bdf555fde22a24253ab91f5.webp"
+      "image": "images/1bdf555fde22a24253ab91f5.webp",
+      "digest": "82cff324f0cc05a39faaaf5866b8f1a1e912d8b8e0789eed5772e809c985e6a1"
     },
     {
       "songid": "b7c57d0dc7253a80cb497c7f",
       "title": "qualia -ideaesthesia-",
-      "image": "images/b7c57d0dc7253a80cb497c7f.jpg"
+      "image": "images/b7c57d0dc7253a80cb497c7f.jpg",
+      "digest": "95e693c679a8bb93f96e72632a000e87e0246c0143e0844a9ac916d6454fed5e"
     },
     {
       "songid": "adb733890f4aa2142080c9ff",
       "title": "Quon",
-      "image": "images/adb733890f4aa2142080c9ff.webp"
+      "image": "images/adb733890f4aa2142080c9ff.webp",
+      "digest": "142163b57bfc833fc3e6a2c046ea5bd82be06fb9e645e2e93ad2460b92484452"
     },
     {
       "songid": "6e8d55054e73dcf505d282f4",
       "title": "Quon",
-      "image": "images/6e8d55054e73dcf505d282f4.webp"
+      "image": "images/6e8d55054e73dcf505d282f4.webp",
+      "digest": "9550f0536ff92d0b323febfe4b20087b49152d1e01516998fd996aeef732e4bb"
     },
     {
       "songid": "6881868db29d7e5a4aa19b9f",
       "title": "Rabbit In The Black Room",
-      "image": "images/6881868db29d7e5a4aa19b9f.webp"
+      "image": "images/6881868db29d7e5a4aa19b9f.webp",
+      "digest": "5b741b142eb0daa48ed0168a4f0ba24ea902694fbafbba974d5e518c81859b91"
     },
     {
       "songid": "8b0c110d601ac2584af8326f",
       "title": "Rain of Conflict in a Radiant Abyss",
-      "image": "images/8b0c110d601ac2584af8326f.webp"
+      "image": "images/8b0c110d601ac2584af8326f.webp",
+      "digest": "a7dcc30711db2e037997443ad95edb307f6286a9d1afb2c7b085e9cd3f94a833"
     },
     {
       "songid": "ca2ea26660b656be30407ca0",
       "title": "Rays of Remnant",
-      "image": "images/ca2ea26660b656be30407ca0.webp"
+      "image": "images/ca2ea26660b656be30407ca0.webp",
+      "digest": "ca771a9edcd20762e1a4cdd2895ae42d4648938f746c6d212d8a17e14e69372e"
     },
     {
       "songid": "99dc9b25cc26a9771cbb1ff4",
       "title": "REconstruction",
-      "image": "images/99dc9b25cc26a9771cbb1ff4.webp"
+      "image": "images/99dc9b25cc26a9771cbb1ff4.webp",
+      "digest": "eeb15aa46cce633160731b1441b4e2e2b02b2bb017edcd059802d697eee7577b"
     },
     {
       "songid": "e0dbefc9756d537a3d3ac4fc",
       "title": "Red and Blue",
-      "image": "images/e0dbefc9756d537a3d3ac4fc.webp"
+      "image": "images/e0dbefc9756d537a3d3ac4fc.webp",
+      "digest": "14ecfd186fcf806044bba8bd2fbc38dc2f906a17a537b661db74d718ef7b9aab"
     },
     {
       "songid": "12ffc3846facfb9a517e8b4a",
       "title": "Red and Blue and Green",
-      "image": "images/12ffc3846facfb9a517e8b4a.webp"
+      "image": "images/12ffc3846facfb9a517e8b4a.webp",
+      "digest": "9b21e9509cec85ccc929c29af56c989fe841c763dfd7f16e57789bcbb78c4674"
     },
     {
       "songid": "b2f69490f8b2a09f4fb2daf0",
       "title": "Redolent Shape",
-      "image": "images/b2f69490f8b2a09f4fb2daf0.webp"
+      "image": "images/b2f69490f8b2a09f4fb2daf0.webp",
+      "digest": "16d4536d9863cafc3666ec91825f5db2dc0abbe48eb367a81759dc8ca5f6a5d1"
     },
     {
       "songid": "21c5aef2ee99d1d7e473fc51",
       "title": "Reinvent",
-      "image": "images/21c5aef2ee99d1d7e473fc51.webp"
+      "image": "images/21c5aef2ee99d1d7e473fc51.webp",
+      "digest": "b4a8f0d761e77900f37570cd8fdbba6180f5f6b2a8b7c76bf34e82e73c187b69"
     },
     {
       "songid": "70d19955df668d40b4c46934",
       "title": "Relentless",
-      "image": "images/70d19955df668d40b4c46934.webp"
+      "image": "images/70d19955df668d40b4c46934.webp",
+      "digest": "f1adce1861535c84930045d11cdbeff3963362c276c4ad6ab9a6f1a03e7151b1"
     },
     {
       "songid": "768465f86e02a19fa30ca1b5",
       "title": "Remind the Souls (Short Version)",
-      "image": "images/768465f86e02a19fa30ca1b5.webp"
+      "image": "images/768465f86e02a19fa30ca1b5.webp",
+      "digest": "48ec991c52fc02bd86d742e2a83a4621646d51b34ed6f6592d6db9b6fbc63bea"
     },
     {
       "songid": "bfb03872572ccfb329bbe91f",
       "title": "Renegade",
-      "image": "images/bfb03872572ccfb329bbe91f.webp"
+      "image": "images/bfb03872572ccfb329bbe91f.webp",
+      "digest": "7c492ebfef0c362ce1e0a1848e024f33d010d5d0ef18aca7ec2da6e9460157ae"
     },
     {
       "songid": "dbaa354e9a8b2b71e598e26e",
       "title": "ReviXy",
-      "image": "images/dbaa354e9a8b2b71e598e26e.webp"
+      "image": "images/dbaa354e9a8b2b71e598e26e.webp",
+      "digest": "565790b6e22507461fde0c6fbd03327d500a40403b257679b7fd464079da4b6e"
     },
     {
       "songid": "a74b0174caa28e007089908b",
       "title": "RGB",
-      "image": "images/a74b0174caa28e007089908b.webp"
+      "image": "images/a74b0174caa28e007089908b.webp",
+      "digest": "02f32ce341c83943c642bf6f1d048e7f6ffbe42d2ca0f359ddc3b09ed9116d66"
     },
     {
       "songid": "a6b621776a23c918e9ad94c3",
       "title": "Ringed Genesis",
-      "image": "images/a6b621776a23c918e9ad94c3.webp"
+      "image": "images/a6b621776a23c918e9ad94c3.webp",
+      "digest": "d26863e85e13550dc14f91ad76a04070b5092965b2e8743905e247afc9c7dd0b"
     },
     {
       "songid": "26fc45348dec56fd8c368dac",
       "title": "Riot in the System",
-      "image": "images/26fc45348dec56fd8c368dac.webp"
+      "image": "images/26fc45348dec56fd8c368dac.webp",
+      "digest": "b0c0bd637aa10bb5115c1cbe888a41fff4388640f6793afa98178d57c7d83447"
     },
     {
       "songid": "68976a4d215d20182654716f",
       "title": "Rise",
-      "image": "images/68976a4d215d20182654716f.webp"
+      "image": "images/68976a4d215d20182654716f.webp",
+      "digest": "26724ed2a36e2bd577053a7e4ab22589048ca9bc7fe887c79d4b918e0f71e091"
     },
     {
       "songid": "625e3126344dbf3809ce127e",
       "title": "Rise of the World",
-      "image": "images/625e3126344dbf3809ce127e.webp"
+      "image": "images/625e3126344dbf3809ce127e.webp",
+      "digest": "640462c6e6277e5194d71100def847c1b1a62c9b3acb9f46dd8bf53311b8c606"
     },
     {
       "songid": "e3926bf096bcbf820a7c9470",
       "title": "ROST PAGE GENE",
-      "image": "images/e3926bf096bcbf820a7c9470.webp"
+      "image": "images/e3926bf096bcbf820a7c9470.webp",
+      "digest": "48afca422bbff0984e153f5a7cce83cdd2f9b29044edca63fa358f7df756d993"
     },
     {
       "songid": "53189b68d43a5039a0d32bf7",
       "title": "Rugie",
-      "image": "images/53189b68d43a5039a0d32bf7.webp"
+      "image": "images/53189b68d43a5039a0d32bf7.webp",
+      "digest": "ffeac96cbc24382e528edcf1b50d656c73249576ece00ddb790b736fcceba1f4"
     },
     {
       "songid": "26ee60c1b7b73f679bd64ffa",
       "title": "SACRIFICE feat. ayame",
-      "image": "images/26ee60c1b7b73f679bd64ffa.webp"
+      "image": "images/26ee60c1b7b73f679bd64ffa.webp",
+      "digest": "9506efefc5b4c501569cc28e921ca7325c1ba258693d28eb50d1859641c9fb7f"
     },
     {
       "songid": "38676fefdf05e88e92f9d391",
       "title": "Saint or Sinner",
-      "image": "images/38676fefdf05e88e92f9d391.webp"
+      "image": "images/38676fefdf05e88e92f9d391.webp",
+      "digest": "ed73231d0be27daffd9c7be702cb45f64bbc7b1926d2b94730a39e3a99cc07a7"
     },
     {
       "songid": "7148d4b9d6c6795099967258",
       "title": "Sakura Fubuki",
-      "image": "images/7148d4b9d6c6795099967258.webp"
+      "image": "images/7148d4b9d6c6795099967258.webp",
+      "digest": "09e5dc37f1448acd977d851b8e7b865c97fa4e488280b4ff7d680b1a52fa7875"
     },
     {
       "songid": "7050cd8cadac4425f89b2a9c",
       "title": "san skia",
-      "image": "images/7050cd8cadac4425f89b2a9c.webp"
+      "image": "images/7050cd8cadac4425f89b2a9c.webp",
+      "digest": "860311dd58e717ba0c2ac1b70d09a2241d4ccdba941dd0f11fd3d67dd2a63bfd"
     },
     {
       "songid": "56bb83439e8be6c1b636d6ca",
       "title": "SATISFACTION",
-      "image": "images/56bb83439e8be6c1b636d6ca.webp"
+      "image": "images/56bb83439e8be6c1b636d6ca.webp",
+      "digest": "5a8e28e4cd6c921bf0a4c01c7ff36912c1b3a1b0fca4c5f370ac4ca507594f3a"
     },
     {
       "songid": "52a4ada6c7ceea3caad0abe2",
       "title": "Sayonara Hatsukoi",
-      "image": "images/52a4ada6c7ceea3caad0abe2.webp"
+      "image": "images/52a4ada6c7ceea3caad0abe2.webp",
+      "digest": "ae3ebaf88ecde6a0380521afc5e5d186ee27f7a20ca6732f783bac9f01695f19"
     },
     {
       "songid": "e861256d2fb99844e7221950",
       "title": "Scarlet Cage",
-      "image": "images/e861256d2fb99844e7221950.webp"
+      "image": "images/e861256d2fb99844e7221950.webp",
+      "digest": "7ce0d70f077c7efeb6b5e48787fbb507834fc25488069689a842415d3c22bafe"
     },
     {
       "songid": "cf9a6ed7a5161ecb1bc27962",
       "title": "Scarlet Lance",
-      "image": "images/cf9a6ed7a5161ecb1bc27962.webp"
+      "image": "images/cf9a6ed7a5161ecb1bc27962.webp",
+      "digest": "99ae957d936d23e2183a576bba17bde57edb423a251a718a27ac443a60703024"
     },
     {
       "songid": "ccc2e44034b73fb0cfc3d0c9",
       "title": "Seclusion",
-      "image": "images/ccc2e44034b73fb0cfc3d0c9.webp"
+      "image": "images/ccc2e44034b73fb0cfc3d0c9.webp",
+      "digest": "1c2bb68d408416518742c6e19f1fd0ee9163ba1a424d66cc4eb7b170c253e82e"
     },
     {
       "songid": "93aa437b6b3bc62ef893527d",
       "title": "See the Lights!",
-      "image": "images/93aa437b6b3bc62ef893527d.webp"
+      "image": "images/93aa437b6b3bc62ef893527d.webp",
+      "digest": "76ad7bca4e84ec4f1896ca61122fb3156c91ecfb470c4e2ddfbe93696da66a99"
     },
     {
       "songid": "b91c64823b42756605dac4f7",
       "title": "Senkyou",
-      "image": "images/b91c64823b42756605dac4f7.webp"
+      "image": "images/b91c64823b42756605dac4f7.webp",
+      "digest": "001e99a025a761869204d51067039bdd3bbaa8a9c50766c6cbece61cd0f635b8"
     },
     {
       "songid": "439122b4e2177855791b8d7c",
       "title": "Shades of Light in a Transcendent Realm",
-      "image": "images/439122b4e2177855791b8d7c.webp"
+      "image": "images/439122b4e2177855791b8d7c.webp",
+      "digest": "d32fe15838d3dccecb7f8427753d7138b57676f69b7d7919bf2053ce525bcead"
     },
     {
       "songid": "177f69c0a741e288a181fd22",
       "title": "Sheriruth",
-      "image": "images/177f69c0a741e288a181fd22.webp"
+      "image": "images/177f69c0a741e288a181fd22.webp",
+      "digest": "8a742a0af28fce98a4147322e00b8fca242044b7f95d8b4f308cbe556e60e833"
     },
     {
       "songid": "bbda26b0a10ea199af68b699",
       "title": "Sheriruth (Laur Remix)",
-      "image": "images/bbda26b0a10ea199af68b699.jpg"
+      "image": "images/bbda26b0a10ea199af68b699.jpg",
+      "digest": "3dda31922f6f8a99e9b77736ad73f280d7b03b213ff79ee8218d44d25278c3c2"
     },
     {
       "songid": "a3fc1a53cbfb0389899b6d86",
       "title": "shrink",
-      "image": "images/a3fc1a53cbfb0389899b6d86.webp"
+      "image": "images/a3fc1a53cbfb0389899b6d86.webp",
+      "digest": "1b72ac52db3ed122375975fe4160edbbcb62e757d56053157eae1945833e7910"
     },
     {
       "songid": "91c56a08f8efdf15860117b8",
       "title": "Sign of \"10.5km\"",
-      "image": "images/91c56a08f8efdf15860117b8.webp"
+      "image": "images/91c56a08f8efdf15860117b8.webp",
+      "digest": "b0ef9d36cb0f7a086a13eb395b108723ff23c6985458684bd5e6aab4ed30736a"
     },
     {
       "songid": "f4ef3a7ca43cc2c2aad64a88",
       "title": "Signal",
-      "image": "images/f4ef3a7ca43cc2c2aad64a88.webp"
+      "image": "images/f4ef3a7ca43cc2c2aad64a88.webp",
+      "digest": "f54642f14b0a219dfa8b865f16c4516ccfafdc45dd7ab2b929fa5743c7278302"
     },
     {
       "songid": "0e32f24bab9c362b7091a16e",
       "title": "Silent Rush",
-      "image": "images/0e32f24bab9c362b7091a16e.webp"
+      "image": "images/0e32f24bab9c362b7091a16e.webp",
+      "digest": "6fcd7da31ff444e7ff621eec8bd2dc32df549733ee8dcc514382d28763317643"
     },
     {
       "songid": "22396903e79bf114329516aa",
       "title": "Singularity",
-      "image": "images/22396903e79bf114329516aa.webp"
+      "image": "images/22396903e79bf114329516aa.webp",
+      "digest": "b2f9368deb5ccd206de0555f27408ebaccf59e6ec56e40feb75cffe771ffc025"
     },
     {
       "songid": "84eed7f20ef44ed3a325d8eb",
       "title": "Singularity VVVIP",
-      "image": "images/84eed7f20ef44ed3a325d8eb.webp"
+      "image": "images/84eed7f20ef44ed3a325d8eb.webp",
+      "digest": "1e240c3c0630b3a7c53ecc9029789aeb57dbeab00457a0d55411a5d926f03f94"
     },
     {
       "songid": "06af9b18e31e505ba6d6c876",
       "title": "Small Cloud Sugar Candy",
-      "image": "images/06af9b18e31e505ba6d6c876.webp"
+      "image": "images/06af9b18e31e505ba6d6c876.webp",
+      "digest": "530703c23b6fd538b387784ed5a824e024ddf7b31fd54beca571221430117880"
     },
     {
       "songid": "a64228c328d68640060e7992",
       "title": "Snow White",
-      "image": "images/a64228c328d68640060e7992.webp"
+      "image": "images/a64228c328d68640060e7992.webp",
+      "digest": "f2e9d112c9a963e5020de7e14331f92a3c441a3c49f91c4a6bb7e3fd1444ffbf"
     },
     {
       "songid": "b99f7edcd8fbac983d1f08ad",
       "title": "Someday",
-      "image": "images/b99f7edcd8fbac983d1f08ad.webp"
+      "image": "images/b99f7edcd8fbac983d1f08ad.webp",
+      "digest": "020e8d2e22e206fe937f8fa511c4e5346c0467b8c45b61b02ab03324c8809dec"
     },
     {
       "songid": "d697afa98bb435e1db2c56ad",
       "title": "SOUNDWiTCH",
-      "image": "images/d697afa98bb435e1db2c56ad.webp"
+      "image": "images/d697afa98bb435e1db2c56ad.webp",
+      "digest": "4541b8c53176c8f5422b33fc69fb1f20114403616364adc74a38a8db15b2bd2a"
     },
     {
       "songid": "765c7689bac5ae552c83512c",
       "title": "Specta",
-      "image": "images/765c7689bac5ae552c83512c.webp"
+      "image": "images/765c7689bac5ae552c83512c.webp",
+      "digest": "b89ba6910be4b39fa8904711257a7c8e96973b9269aac58a99f601ea3fb29f05"
     },
     {
       "songid": "6803c34b2059ab572107dd38",
       "title": "Spirit of the Dauntless",
-      "image": "images/6803c34b2059ab572107dd38.webp"
+      "image": "images/6803c34b2059ab572107dd38.webp",
+      "digest": "c330b931fcfeaae4406d180c421c47dc6e7c8e9fdba221de1cbfc999511767bb"
     },
     {
       "songid": "93c2995e69cee89420f3c506",
       "title": "STAGER (ALL STAGE CLEAR)",
-      "image": "images/93c2995e69cee89420f3c506.webp"
+      "image": "images/93c2995e69cee89420f3c506.webp",
+      "digest": "7de1e3f0640d7ea8d4aebeb5fc1c456ba75a7fef0e4522ce6b870e4cac3a7ae4"
     },
     {
       "songid": "320509cab8b0fcd60e88c871",
       "title": "STARGATE EXTREME",
-      "image": "images/320509cab8b0fcd60e88c871.webp"
+      "image": "images/320509cab8b0fcd60e88c871.webp",
+      "digest": "cfb4325a2fdc670e3d7c78d1f5b36a0007b93bba9be9c8ff0babb74830d0c6f5"
     },
     {
       "songid": "db04f942627367279b2e1f47",
       "title": "Stasis",
-      "image": "images/db04f942627367279b2e1f47.webp"
+      "image": "images/db04f942627367279b2e1f47.webp",
+      "digest": "c60c2503b3ab0a44fc1c7b350bbf3c19a42aaa89914e69d0424ddb317963fdc9"
     },
     {
       "songid": "022eca6a743ceefcda960d85",
       "title": "Straight into the lights",
-      "image": "images/022eca6a743ceefcda960d85.webp"
+      "image": "images/022eca6a743ceefcda960d85.webp",
+      "digest": "3916ffcfc367b4754db703b89222bd12946ce7bf72879d693734198fbf9007e4"
     },
     {
       "songid": "90f4070216d9fe94820a6f56",
       "title": "Stratoliner",
-      "image": "images/90f4070216d9fe94820a6f56.webp"
+      "image": "images/90f4070216d9fe94820a6f56.webp",
+      "digest": "a5b15b53ef54537c73c3dbe16726f9b2fa3cdea098a3b4a7321ca9b7de72a8b1"
     },
     {
       "songid": "dd5d4ece8b02c1275d15bf77",
       "title": "Strongholds",
-      "image": "images/dd5d4ece8b02c1275d15bf77.webp"
+      "image": "images/dd5d4ece8b02c1275d15bf77.webp",
+      "digest": "2b924676f8caff3f452d44ec1e4b11a28f7b6805acbb27814922e6321793ec45"
     },
     {
       "songid": "c7f893644af55c9df3ebdbb4",
       "title": "Sulfur",
-      "image": "images/c7f893644af55c9df3ebdbb4.webp"
+      "image": "images/c7f893644af55c9df3ebdbb4.webp",
+      "digest": "71a396889704ce6d8f692c5e0c097521e6c4814bcf921570cf515fdecfe318f4"
     },
     {
       "songid": "782edbc1d4280ada7c0d331c",
       "title": "Suomi",
-      "image": "images/782edbc1d4280ada7c0d331c.webp"
+      "image": "images/782edbc1d4280ada7c0d331c.webp",
+      "digest": "20405684c7b39ba02b5fb075e1d7fed979fd7eabd2ef68cd7bf8b7eed9071cb4"
     },
     {
       "songid": "02a8ff29fcc73db2f669f433",
       "title": "SUPER AMBULANCE",
-      "image": "images/02a8ff29fcc73db2f669f433.webp"
+      "image": "images/02a8ff29fcc73db2f669f433.webp",
+      "digest": "a9fd10cf2d36aed9be653f7ad7a9ab95bc007b272f7240d7c6639d589d08860a"
     },
     {
       "songid": "585b7ba6892b4a3be919d468",
       "title": "SUPERNOVA",
-      "image": "images/585b7ba6892b4a3be919d468.webp"
+      "image": "images/585b7ba6892b4a3be919d468.webp",
+      "digest": "e67dac986dd5bf76d9b10eabb34410c902a3357eb4668d84e550b2dae96af670"
     },
     {
       "songid": "0154782d505e759b26b4b177",
       "title": "Surrender",
-      "image": "images/0154782d505e759b26b4b177.webp"
+      "image": "images/0154782d505e759b26b4b177.webp",
+      "digest": "2ef8324639ecd2d483fc867f196866f544504d774a19a587f627deb977b7efb6"
     },
     {
       "songid": "0585acf289b974426849f497",
       "title": "Swan Song",
-      "image": "images/0585acf289b974426849f497.webp"
+      "image": "images/0585acf289b974426849f497.webp",
+      "digest": "d11e4128dbdf3dd3b548cf4340c60168c62d1287d5789ab0668c1c3caebe4bfb"
     },
     {
       "songid": "dfbb20ed5f40ccaaee4d7e64",
       "title": "Synthesis.",
-      "image": "images/dfbb20ed5f40ccaaee4d7e64.webp"
+      "image": "images/dfbb20ed5f40ccaaee4d7e64.webp",
+      "digest": "88cdfd2ad0852a77d475050fd3f8e82b927bc50d6cc7f17be842b6e7ad0372bb"
     },
     {
       "songid": "e9ecdb8856c565aed34b5919",
       "title": "Syriana",
-      "image": "images/e9ecdb8856c565aed34b5919.webp"
+      "image": "images/e9ecdb8856c565aed34b5919.webp",
+      "digest": "1b6df4e644532dd6ac6472b6d59b2fdef14dc7558d0b7366564342250a2b0479"
     },
     {
       "songid": "76630de5fdfcaca317d50755",
       "title": "Syro",
-      "image": "images/76630de5fdfcaca317d50755.webp"
+      "image": "images/76630de5fdfcaca317d50755.webp",
+      "digest": "34d1b4678910c3b32110f8d98b865657c99f99ea7e60b1358ed53b5c4eb2e2c5"
     },
     {
       "songid": "c5995cd17b31d7a232f21b6f",
       "title": "syūten",
-      "image": "images/c5995cd17b31d7a232f21b6f.webp"
+      "image": "images/c5995cd17b31d7a232f21b6f.webp",
+      "digest": "1d71ad94b096d6d913ccc33a205f6a12734beb7f2adda4c3ed5dce5720077f1e"
     },
     {
       "songid": "21ee2adda3d577b27db5aeda",
       "title": "taboo tears you up 2017",
-      "image": "images/21ee2adda3d577b27db5aeda.webp"
+      "image": "images/21ee2adda3d577b27db5aeda.webp",
+      "digest": "72444cd1ec56578f2791805525927d125426d8d10dcd6a0cd06c52b306ae8fdf"
     },
     {
       "songid": "16c1013a5edb7cb8e261f88e",
       "title": "Technicolour",
-      "image": "images/16c1013a5edb7cb8e261f88e.webp"
+      "image": "images/16c1013a5edb7cb8e261f88e.webp",
+      "digest": "5127ca448375432f24ade3b75d668ef23e0854fcee6050374f330926390b1fd5"
     },
     {
       "songid": "bee375876e5315a5821c3bcb",
       "title": "Tempestissimo",
-      "image": "images/bee375876e5315a5821c3bcb.webp"
+      "image": "images/bee375876e5315a5821c3bcb.webp",
+      "digest": "2098e5b3843e9b66f28e00aab40f7c7ef4283e4896b0e3927f9f1494d744258e"
     },
     {
       "songid": "0595968db0dcb710090e5236",
       "title": "TEmPTaTiON",
-      "image": "images/0595968db0dcb710090e5236.webp"
+      "image": "images/0595968db0dcb710090e5236.webp",
+      "digest": "d61a4257585d9f611fc32e3e4b2ceb074493d5872f14da14ef3685efed83b1d4"
     },
     {
       "songid": "853faa772b1e7b6f8f7386bb",
       "title": "TeraVolt",
-      "image": "images/853faa772b1e7b6f8f7386bb.webp"
+      "image": "images/853faa772b1e7b6f8f7386bb.webp",
+      "digest": "a3cb6825a85ee9465338807fd91ab2282e7c52d3174107ef1c24c0466bffc3aa"
     },
     {
       "songid": "b26a5d3cdbcd81e0647c1abe",
       "title": "Teriqma",
-      "image": "images/b26a5d3cdbcd81e0647c1abe.webp"
+      "image": "images/b26a5d3cdbcd81e0647c1abe.webp",
+      "digest": "acc8889df439cd5689452361530adc7768dc476ea188860bc0781e8a9cf1b112"
     },
     {
       "songid": "50acbf405b54fb301cf0d9f7",
       "title": "Testify",
-      "image": "images/50acbf405b54fb301cf0d9f7.webp"
+      "image": "images/50acbf405b54fb301cf0d9f7.webp",
+      "digest": "9008e9857b6216daa1d389efd481133a24d319fe86a707c203af688b157d53e4"
     },
     {
       "songid": "eb66c7059ffa94d68ba16cbb",
       "title": "The Formula",
-      "image": "images/eb66c7059ffa94d68ba16cbb.webp"
+      "image": "images/eb66c7059ffa94d68ba16cbb.webp",
+      "digest": "f81b1e790dac7c3fe1dfbfabb41349d1ffb26007d6023b1fd457152882acb376"
     },
     {
       "songid": "c66658dd547f7394f5468460",
       "title": "The Message",
-      "image": "images/c66658dd547f7394f5468460.webp"
+      "image": "images/c66658dd547f7394f5468460.webp",
+      "digest": "d33c4a98cf2c9ba71d8a8e6acbace1552276a7bdc52b647fefa6c2e31fbe3189"
     },
     {
       "songid": "4a9d93404a43e6898837e92e",
       "title": "The Survivor (Game Edit)",
-      "image": "images/4a9d93404a43e6898837e92e.webp"
+      "image": "images/4a9d93404a43e6898837e92e.webp",
+      "digest": "2692b7737c2791da172d6d23aac67aa4f75c685e3f67cf37ea1fc89eb33be520"
     },
     {
       "songid": "6994ee2a98bd0c9426702ec4",
       "title": "THE ULTIMACY",
-      "image": "images/6994ee2a98bd0c9426702ec4.webp"
+      "image": "images/6994ee2a98bd0c9426702ec4.webp",
+      "digest": "b3780bfd7fd57c14336e69a3602e9e593e31c7d6aff52c045124211a5d59fd01"
     },
     {
       "songid": "2fd4c03ef4919b1c900bd9c9",
       "title": "Third Sun",
-      "image": "images/2fd4c03ef4919b1c900bd9c9.webp"
+      "image": "images/2fd4c03ef4919b1c900bd9c9.webp",
+      "digest": "7a9f908292c7e26ac9ba4259efee20e8d9f0093f66b9d5b778d40e4d8342990e"
     },
     {
       "songid": "b5eae7ddec0dc85daf2c07ad",
       "title": "Tic! Tac! Toe!",
-      "image": "images/b5eae7ddec0dc85daf2c07ad.webp"
+      "image": "images/b5eae7ddec0dc85daf2c07ad.webp",
+      "digest": "54fadb34f5730213c580df39810ecfa525ac5c3c22109f0e4cd0006d537b1363"
     },
     {
       "songid": "b2822bde31479670f894ca9a",
       "title": "Tie me down gently",
-      "image": "images/b2822bde31479670f894ca9a.webp"
+      "image": "images/b2822bde31479670f894ca9a.webp",
+      "digest": "8594707848e454a3b4610599c02b3f76cf9015e17981276619b6ee33775592b7"
     },
     {
       "songid": "629816d85cd875f6d79485e7",
       "title": "Tiferet",
-      "image": "images/629816d85cd875f6d79485e7.webp"
+      "image": "images/629816d85cd875f6d79485e7.webp",
+      "digest": "4f42544a932b155c32a3f8e8647468a44db21a71bf1d24019b340357aeea1e7e"
     },
     {
       "songid": "e02023b079d104f4f71ca40d",
       "title": "To the Milky Way",
-      "image": "images/e02023b079d104f4f71ca40d.webp"
+      "image": "images/e02023b079d104f4f71ca40d.webp",
+      "digest": "03ad45e5b07b8e9810d8af01a569b001f826f121f785bb3d596a42de4a78f00e"
     },
     {
       "songid": "e0657bf6a2f0f99f287e09cc",
       "title": "Transient Space",
-      "image": "images/e0657bf6a2f0f99f287e09cc.webp"
+      "image": "images/e0657bf6a2f0f99f287e09cc.webp",
+      "digest": "8f01a4d3c2dbe6698bf4196511a427b478b6d56bc6a1a60c2f38ee3383df3a47"
     },
     {
       "songid": "43adfc337274dda6a0256c1a",
       "title": "Trap Crow",
-      "image": "images/43adfc337274dda6a0256c1a.webp"
+      "image": "images/43adfc337274dda6a0256c1a.webp",
+      "digest": "dd03c89d3ba3e976fff0e0e85663bebeb1a843e5bd01d99fc7d80fbd69285293"
     },
     {
       "songid": "0b46bc6651620f17f8b8850d",
       "title": "TRPNO",
-      "image": "images/0b46bc6651620f17f8b8850d.webp"
+      "image": "images/0b46bc6651620f17f8b8850d.webp",
+      "digest": "8074b17fd8e44882458734f294083be307ef14e5a980e615b70aa6d111778291"
     },
     {
       "songid": "d6b16320c7791ccb5571fdba",
       "title": "Trrricksters!!",
-      "image": "images/d6b16320c7791ccb5571fdba.webp"
+      "image": "images/d6b16320c7791ccb5571fdba.webp",
+      "digest": "5859a5b0086dc354eae2e78185afde08d78208b460ec92eae81d99b011e10cfc"
     },
     {
       "songid": "3867ae86a52b7f712d4023b0",
       "title": "Turbocharger",
-      "image": "images/3867ae86a52b7f712d4023b0.webp"
+      "image": "images/3867ae86a52b7f712d4023b0.webp",
+      "digest": "6ecd5521105b2025025a9581dea263f7e1d9e081143827b8ee3c281e6a0ac19e"
     },
     {
       "songid": "a7d994a5d3134236cdebe12b",
       "title": "Tutorial",
-      "image": "images/a7d994a5d3134236cdebe12b.webp"
+      "image": "images/a7d994a5d3134236cdebe12b.webp",
+      "digest": "11fe54ddf028731f3cef0d5cc73fd9bb01a486a12afb9b1ee18c966a0aa01708"
     },
     {
       "songid": "69f29111fc53267b415b83b6",
       "title": "U.A.D",
-      "image": "images/69f29111fc53267b415b83b6.jpg"
+      "image": "images/69f29111fc53267b415b83b6.jpg",
+      "digest": "f97603ba85d5783c88debd672eada8df58be0f6136a0b404b96c86c83fb677b5"
     },
     {
       "songid": "df2e3594c6fe9d34d3431fd3",
       "title": "Ultimate taste",
-      "image": "images/df2e3594c6fe9d34d3431fd3.webp"
+      "image": "images/df2e3594c6fe9d34d3431fd3.webp",
+      "digest": "684f5069c32a64339cf7a925c3c08a24acb7dcb4c6be5bfdff0733523362ccd0"
     },
     {
       "songid": "a56e1f05ba23bb9e6712c697",
       "title": "ultradiaxon-N3",
-      "image": "images/a56e1f05ba23bb9e6712c697.webp"
+      "image": "images/a56e1f05ba23bb9e6712c697.webp",
+      "digest": "83c17bc4686e76d2baef636649a29c87192e80002e727000ef22521c51271e48"
     },
     {
       "songid": "4f86d43ed9df21e943081012",
       "title": "undefined",
-      "image": "images/4f86d43ed9df21e943081012.webp"
+      "image": "images/4f86d43ed9df21e943081012.webp",
+      "digest": "e88cc6f606b94c46784ddc6380de64a7a575b0f3b60a3715f85231996f429453"
     },
     {
       "songid": "ae4c1f5e058135e669839478",
       "title": "Undying Macula",
-      "image": "images/ae4c1f5e058135e669839478.webp"
+      "image": "images/ae4c1f5e058135e669839478.webp",
+      "digest": "095a4ba217b8aef4be9c54244467d4e5a1c286bce8b263de676eb6097f507a56"
     },
     {
       "songid": "d984dca0fe57c6ccbb8d0564",
       "title": "UNKNOWN LEVELS",
-      "image": "images/d984dca0fe57c6ccbb8d0564.webp"
+      "image": "images/d984dca0fe57c6ccbb8d0564.webp",
+      "digest": "ccf06666fe64a6f087c314462bb1ec7753e57aa9420913de094e2b4e90fc2e9d"
     },
     {
       "songid": "f1f5d2f3ef1d40029ebb32f2",
       "title": "UNUSED LEVELS",
-      "image": "images/f1f5d2f3ef1d40029ebb32f2.webp"
+      "image": "images/f1f5d2f3ef1d40029ebb32f2.webp",
+      "digest": "125bb0d893c065206ae87e92bf708ed2ebfd8cd3d38f55f1b485524d48686974"
     },
     {
       "songid": "c9986ad1a8ebbc01492efeb0",
       "title": "Used to be",
-      "image": "images/c9986ad1a8ebbc01492efeb0.webp"
+      "image": "images/c9986ad1a8ebbc01492efeb0.webp",
+      "digest": "9ec8f297022cba8533d725469f6835c10ea974adb32be6ef74a443e8996dcc19"
     },
     {
       "songid": "f6cc9cb4d3f195881790a31d",
       "title": "Vainspire",
-      "image": "images/f6cc9cb4d3f195881790a31d.webp"
+      "image": "images/f6cc9cb4d3f195881790a31d.webp",
+      "digest": "745317072ef950f9f2081350a3862b54fc1a48783d6d0dc9b60b787206c150e5"
     },
     {
       "songid": "48a2e75e9dde1c217220e162",
       "title": "Valhalla:0",
-      "image": "images/48a2e75e9dde1c217220e162.webp"
+      "image": "images/48a2e75e9dde1c217220e162.webp",
+      "digest": "64d7f04cdbeda5b0c12c83bc2546db76b7e469a79c6cb9b742c432108c09fffa"
     },
     {
       "songid": "5bd0cea3ca8b72cb1e8b6c50",
       "title": "Vallista",
-      "image": "images/5bd0cea3ca8b72cb1e8b6c50.webp"
+      "image": "images/5bd0cea3ca8b72cb1e8b6c50.webp",
+      "digest": "167b4b616761989b278d71ffea0387cdd24cf960866ae746a3f1a7a9f52197a2"
     },
     {
       "songid": "496935139ff4398f47b283cc",
       "title": "Vandalism",
-      "image": "images/496935139ff4398f47b283cc.webp"
+      "image": "images/496935139ff4398f47b283cc.webp",
+      "digest": "4e67c36e5b5afd5ba535c7f2da4fce670cbc0dad3c943b5ac5065cc599ac6d50"
     },
     {
       "songid": "d4e8c78ea2eb537426e8714f",
       "title": "VECTOЯ",
-      "image": "images/d4e8c78ea2eb537426e8714f.webp"
+      "image": "images/d4e8c78ea2eb537426e8714f.webp",
+      "digest": "336159dbf4d323e92708e4f43d02e92ebbcd7c1cb39227ea32e997cdf4bda670"
     },
     {
       "songid": "f9db660bbd3c5448f2e65f81",
       "title": "Vexaria",
-      "image": "images/f9db660bbd3c5448f2e65f81.webp"
+      "image": "images/f9db660bbd3c5448f2e65f81.webp",
+      "digest": "9fa34af3b11e201aca33c92334287eb5d0e8c30dbfde922a5f856ed0a49b5018"
     },
     {
       "songid": "b40cd02050b529769434e9c4",
       "title": "Vicious Heroism",
-      "image": "images/b40cd02050b529769434e9c4.webp"
+      "image": "images/b40cd02050b529769434e9c4.webp",
+      "digest": "2f4b0bdfa8a402884d2389d3f40ff23f4ebffc35d9998ab0bd702882b3983366"
     },
     {
       "songid": "6343d24f6378b22e92f4db36",
       "title": "Vindication",
-      "image": "images/6343d24f6378b22e92f4db36.webp"
+      "image": "images/6343d24f6378b22e92f4db36.webp",
+      "digest": "841adc1f034a463e677be5f35a913c1dd5567a6998f33a8fab823bccb407c408"
     },
     {
       "songid": "81367acd27f639b388bc56dc",
       "title": "Viola Illyria",
-      "image": "images/81367acd27f639b388bc56dc.webp"
+      "image": "images/81367acd27f639b388bc56dc.webp",
+      "digest": "4e398c3d2d731377220c566c74b421a606ff4545b7c5f267b45d1f3209f40ce9"
     },
     {
       "songid": "2abfb936d304f21fedfa0f6d",
       "title": "ViRTUS",
-      "image": "images/2abfb936d304f21fedfa0f6d.webp"
+      "image": "images/2abfb936d304f21fedfa0f6d.webp",
+      "digest": "5150ef45c41c0a1e7b4274c0b61b754fad9cf1eda404e2276b8a4d20dfc94083"
     },
     {
       "songid": "3cba3769a33ac31f5817eb01",
       "title": "Vivid Theory",
-      "image": "images/3cba3769a33ac31f5817eb01.webp"
+      "image": "images/3cba3769a33ac31f5817eb01.webp",
+      "digest": "30231f9fecb79f834d27c94f7eab94592970599aa9621ee35131988f12247c48"
     },
     {
       "songid": "4ef43b3c351da35e90dc552a",
       "title": "Viyella's Tears",
-      "image": "images/4ef43b3c351da35e90dc552a.webp"
+      "image": "images/4ef43b3c351da35e90dc552a.webp",
+      "digest": "de8d3d6f2545cc1a42ef4365f1b213267728141397c6713d5025f366222597fb"
     },
     {
       "songid": "ac9d3915c8f6baa8875dcb29",
       "title": "Romance Wars",
-      "image": "images/ac9d3915c8f6baa8875dcb29.webp"
+      "image": "images/ac9d3915c8f6baa8875dcb29.webp",
+      "digest": "99531979b520fe0b918171145b75ae074c99fd3372b77da6c658b2ba594ff236"
     },
     {
       "songid": "a54b0dc654d085f11585bee8",
       "title": "Vulcānus",
-      "image": "images/a54b0dc654d085f11585bee8.webp"
+      "image": "images/a54b0dc654d085f11585bee8.webp",
+      "digest": "38b2349ae7906ce5f6d5f7a28b95c53542166a591bb3a72b18f684a2f5ef9871"
     },
     {
       "songid": "b5a530ed46debe5dfeab0687",
       "title": "WAIT FOR DAWN",
-      "image": "images/b5a530ed46debe5dfeab0687.webp"
+      "image": "images/b5a530ed46debe5dfeab0687.webp",
+      "digest": "0b25183f438546525200120785d63a8aff4351fc14ac40e814279880dbfdda14"
     },
     {
       "songid": "12455f0b02196e9caee06e2e",
       "title": "Waltz for Lorelei",
-      "image": "images/12455f0b02196e9caee06e2e.webp"
+      "image": "images/12455f0b02196e9caee06e2e.webp",
+      "digest": "17d4b7c55051b1b77b3e7a9315d0e8440532bedd4012f8760c9d23bfc9fcaae0"
     },
     {
       "songid": "fd1c09566de5c61ed06a7997",
       "title": "We're All Gonna Die",
-      "image": "images/fd1c09566de5c61ed06a7997.webp"
+      "image": "images/fd1c09566de5c61ed06a7997.webp",
+      "digest": "e1912141d9b32b9e98675ca01b1d4e082b4c5a2d58c1bcfc8a845ad697bbbc21"
     },
     {
       "songid": "535c1539468ee1e1be64b5ad",
       "title": "Welcome, Queen of Fiction.",
-      "image": "images/535c1539468ee1e1be64b5ad.webp"
+      "image": "images/535c1539468ee1e1be64b5ad.webp",
+      "digest": "299270a4961ec7491afe095856fda9f7a496c4bafa0c6c7a39134febd7e1077a"
     },
     {
       "songid": "468266ec2f27a043b20e5f32",
       "title": "Wish Upon a Snow",
-      "image": "images/468266ec2f27a043b20e5f32.webp"
+      "image": "images/468266ec2f27a043b20e5f32.webp",
+      "digest": "44389c40311ea8881368c1c9c3043ddd67392454701ebf2c4bed1e2122e82c55"
     },
     {
       "songid": "0d44eab873ab057041ca5044",
       "title": "with U",
-      "image": "images/0d44eab873ab057041ca5044.webp"
+      "image": "images/0d44eab873ab057041ca5044.webp",
+      "digest": "598fc62dd6814252d125723d7f859c882376e8d1dee661ddedae77e1fbaac94c"
     },
     {
       "songid": "219368a81fc3c54aab8be83b",
       "title": "Won't Back Down",
-      "image": "images/219368a81fc3c54aab8be83b.webp"
+      "image": "images/219368a81fc3c54aab8be83b.webp",
+      "digest": "4298e1113464e4558175612530e09f5b9b8090f1a28a262c65d72a8c26f1c20c"
     },
     {
       "songid": "41899ed613edb80e6aea3d2f",
       "title": "World Fragments III(radio edit)",
-      "image": "images/41899ed613edb80e6aea3d2f.webp"
+      "image": "images/41899ed613edb80e6aea3d2f.webp",
+      "digest": "5db0823b37053125dd6289e8a58366178153ac65fe30915a6973c0287160dba7"
     },
     {
       "songid": "5d5bd155576c83545f1c8e73",
       "title": "World Vanquisher",
-      "image": "images/5d5bd155576c83545f1c8e73.webp"
+      "image": "images/5d5bd155576c83545f1c8e73.webp",
+      "digest": "66117fe631ee2cc867e78de24104efc6426e3799d26edf76146478bd1ce4e2e0"
     },
     {
       "songid": "9ca61e643d26b3b98e87861b",
       "title": "world.execute(me);",
-      "image": "images/9ca61e643d26b3b98e87861b.webp"
+      "image": "images/9ca61e643d26b3b98e87861b.webp",
+      "digest": "ed75d774cd8f1ac325ed7173909febc5bbb5ee8b9c6c5e16eed7c1f9fcab3a5c"
     },
     {
       "songid": "309959788e04b0b607fa8cb1",
       "title": "Xanatos",
-      "image": "images/309959788e04b0b607fa8cb1.webp"
+      "image": "images/309959788e04b0b607fa8cb1.webp",
+      "digest": "51440e96c352e0f92923a4d7a8d9277c0e1bcbd8aac1e51491e6f28e615923c1"
     },
     {
       "songid": "35179c88b434f846b3ffb1e7",
       "title": "Xeraphinite",
-      "image": "images/35179c88b434f846b3ffb1e7.webp"
+      "image": "images/35179c88b434f846b3ffb1e7.webp",
+      "digest": "169d050f1fc9450b3eb481f54317af570a6d281ff5eca17c0d448e99831563a1"
     },
     {
       "songid": "60a212b530793d9852f1e18b",
       "title": "Xterfusion",
-      "image": "images/60a212b530793d9852f1e18b.webp"
+      "image": "images/60a212b530793d9852f1e18b.webp",
+      "digest": "2863997195eb4cf9e911b0d6c5e25e3f08cab14476b16f758ad0c304e5e3805c"
     },
     {
       "songid": "b3fce2bd3ccef89b8ffa2e52",
       "title": "XTREME",
-      "image": "images/b3fce2bd3ccef89b8ffa2e52.webp"
+      "image": "images/b3fce2bd3ccef89b8ffa2e52.webp",
+      "digest": "a349bb27a34b77bf38962032b515ac9450b4f13f8cd790a8140023ecfa21d724"
     },
     {
       "songid": "3ef245bcbf79a971f2917a09",
       "title": "Xxium and Purple haze",
-      "image": "images/3ef245bcbf79a971f2917a09.webp"
+      "image": "images/3ef245bcbf79a971f2917a09.webp",
+      "digest": "55ddd27c4b61180fcb0ab17cd48437d094d490df2e7123df0e8cb0f3ccaa2429"
     },
     {
       "songid": "e8658405f0e26db88395c623",
       "title": "Your voice so... feat. Such",
-      "image": "images/e8658405f0e26db88395c623.webp"
+      "image": "images/e8658405f0e26db88395c623.webp",
+      "digest": "8739498f602257410bd18971a5ee3b19689d02a18ad658f1aa97db8ff59a2f97"
     },
     {
       "songid": "1d4009e4c5ae839f9cef942d",
       "title": "zephyrlasting",
-      "image": "images/1d4009e4c5ae839f9cef942d.webp"
+      "image": "images/1d4009e4c5ae839f9cef942d.webp",
+      "digest": "9760b56e9659ae8fe382b079aed6aa5d511a494d04eb211f43ef87e2d88285b9"
     },
     {
       "songid": "866661ae2926e18001d0b55b",
       "title": "Love me, Love me, Love me",
-      "image": "images/866661ae2926e18001d0b55b.webp"
+      "image": "images/866661ae2926e18001d0b55b.webp",
+      "digest": "9aa283e38604b30a803afe72723afb4243bdb404c74bc1afdc5af4145d666745"
     },
     {
       "songid": "b17c58ac5a33800f451414c7",
       "title": "Scarlet Lunar Empress",
-      "image": "images/b17c58ac5a33800f451414c7.webp"
+      "image": "images/b17c58ac5a33800f451414c7.webp",
+      "digest": "c59dbc2d0b0201dec386ad90477884b5d602428b0b1d59b177920f36436fce74"
     },
     {
       "songid": "113b2c23c20ba075e3edfaba",
       "title": "Haze of Autumn",
-      "image": "images/113b2c23c20ba075e3edfaba.webp"
+      "image": "images/113b2c23c20ba075e3edfaba.webp",
+      "digest": "78042c0103fbfaa296510e258764aff47bd3eaef067c093ddb7d887be2517652"
     },
     {
       "songid": "2b506c55efca20ed5b180248",
       "title": "ASGORE",
-      "image": "images/2b506c55efca20ed5b180248.jpg"
+      "image": "images/2b506c55efca20ed5b180248.jpg",
+      "digest": "4d943735ac0d4ed19689f96ae2915c239366a529d0414b0954ee20e6b0ef08c8"
     },
     {
       "songid": "b4d3d09ae6c0ae13cfb80fe9",
       "title": "Amekagura",
-      "image": "images/b4d3d09ae6c0ae13cfb80fe9.webp"
+      "image": "images/b4d3d09ae6c0ae13cfb80fe9.webp",
+      "digest": "be2da3e0d111d327bda7da39266fbb52a83f5fe3936fe3ca80dc463e8bde1a5e"
     },
     {
       "songid": "ed33e8d847ecd9d0257e0cb1",
       "title": "To: Alice Liddell",
-      "image": "images/ed33e8d847ecd9d0257e0cb1.webp"
+      "image": "images/ed33e8d847ecd9d0257e0cb1.webp",
+      "digest": "b6f35aecc4465092b62b20e800c0c9e9d090166fbe58fd28be5d1c86a861fa97"
     },
     {
       "songid": "b96a0fbdddfe4864bafefe9a",
       "title": "Alone & Lorn",
-      "image": "images/b96a0fbdddfe4864bafefe9a.webp"
+      "image": "images/b96a0fbdddfe4864bafefe9a.webp",
+      "digest": "7b5e835bdeccd8d080b1fb9ec292f225b8d3b0165944dc7dc38100c0ba17f823"
     },
     {
       "songid": "3c4c3e66a10f2aee651c0c5a",
       "title": "Ikazuchi",
-      "image": "images/3c4c3e66a10f2aee651c0c5a.webp"
+      "image": "images/3c4c3e66a10f2aee651c0c5a.webp",
+      "digest": "d37324ee79604c160461090d761930c97c23145fca9a660c9610137389100c62"
     },
     {
       "songid": "48a1d99deb7ae346ffe3be46",
       "title": "Summer Fireworks of Love",
-      "image": "images/48a1d99deb7ae346ffe3be46.webp"
+      "image": "images/48a1d99deb7ae346ffe3be46.webp",
+      "digest": "aaff3259218c09d20c8757b89b1760c0c0529002f9c3724bf93d5f376413e6de"
     },
     {
       "songid": "6cd9dd4e7da5a4879bff712e",
       "title": "The 'Raft' taught me: your heart will always find a way.",
-      "image": "images/6cd9dd4e7da5a4879bff712e.webp"
+      "image": "images/6cd9dd4e7da5a4879bff712e.webp",
+      "digest": "5856f9806af30ad7c4252a614eb23f63afe10d1a1c49b6df6cb28ff32831dad3"
     },
     {
       "songid": "3752378d5922d751020fa94b",
       "title": "Subsphere in Eclosion",
-      "image": "images/3752378d5922d751020fa94b.webp"
+      "image": "images/3752378d5922d751020fa94b.webp",
+      "digest": "b089f7e6a3860f1e400b72e67d939b8905fb408a81c2e38e8da045787be3aaa6"
     },
     {
       "songid": "6bac0ffcf7125bf2ae609577",
       "title": "Hidden Rainbows of Epicurus",
-      "image": "images/6bac0ffcf7125bf2ae609577.webp"
+      "image": "images/6bac0ffcf7125bf2ae609577.webp",
+      "digest": "bbdfa163ca01fd850376959550aa70f6d1e0b101192b82b0236a3fa51d98bd8e"
     },
     {
       "songid": "8b0d6585c88a62898fe5fede",
       "title": "OMAJINAI",
-      "image": "images/8b0d6585c88a62898fe5fede.webp"
+      "image": "images/8b0d6585c88a62898fe5fede.webp",
+      "digest": "722b172964c9ae577cebeea6481222a74c646b6a8eb18283fcaadc0d8ef719f3"
     },
     {
       "songid": "af51655ec9786df290ab3a88",
       "title": "Override",
-      "image": "images/af51655ec9786df290ab3a88.webp"
+      "image": "images/af51655ec9786df290ab3a88.webp",
+      "digest": "fc6417d0dfe60fc0d4e967edfdb18b48b79d1e1e7ac95f8ea6bc52acf8c1fc28"
     },
     {
       "songid": "84b520b770509e9e0eb396e2",
       "title": "Kanagawa Cyber Culvert",
-      "image": "images/84b520b770509e9e0eb396e2.webp"
+      "image": "images/84b520b770509e9e0eb396e2.webp",
+      "digest": "144be6537cd6470a040e60aca57a3131873ff378cc6a447bf47f10a1087532d5"
     },
     {
       "songid": "abac6788c5cd692a42cffc56",
       "title": "To the Furthest Dream",
-      "image": "images/abac6788c5cd692a42cffc56.webp"
+      "image": "images/abac6788c5cd692a42cffc56.webp",
+      "digest": "7bb44e7c539a5c956072372b9383f74d0666ebf22015e3ec4adc6d275b6e7cde"
     },
     {
       "songid": "ea788754811ba33065b5c918",
       "title": "God-ish",
-      "image": "images/ea788754811ba33065b5c918.webp"
+      "image": "images/ea788754811ba33065b5c918.webp",
+      "digest": "3ad3659064e2c8ff10af9a20d8f126fcd5c3658c7487f8c230f92ccc1fe29b88"
     },
     {
       "songid": "969ad76afa7287c8026b1e40",
       "title": "Death By Glamour",
-      "image": "images/969ad76afa7287c8026b1e40.jpg"
+      "image": "images/969ad76afa7287c8026b1e40.jpg",
+      "digest": "360771d99014cfab5356add732e1cdd0782dcf0afe55b54021dde48724f823f9"
     },
     {
       "songid": "0a5cad07aef234d439e5285d",
       "title": "Kanjou no Matenrou ～Arr.Demetori",
-      "image": "images/0a5cad07aef234d439e5285d.webp"
+      "image": "images/0a5cad07aef234d439e5285d.webp",
+      "digest": "2894880fcf2c35b364fe3400565dec32f86ccbca8cbf24c776d57c39e95a7fe3"
     },
     {
       "songid": "981b040823ee2d86d38b4565",
       "title": "Kanbu de Tomatte Sugu Tokeru",
-      "image": "images/981b040823ee2d86d38b4565.webp"
+      "image": "images/981b040823ee2d86d38b4565.webp",
+      "digest": "09069ccde40284f9de37ffdaf199e097d0ee4e5b0c8a12ed673e40cd6075a9ed"
     },
     {
       "songid": "f5abfd14e678430f4a589c54",
       "title": "Gimme Caramel Popcorn!",
-      "image": "images/f5abfd14e678430f4a589c54.webp"
+      "image": "images/f5abfd14e678430f4a589c54.webp",
+      "digest": "eb822fb3b4f681ce9ce9f0258e388682c1bc626b709a16424f330a34e7bb86c8"
     },
     {
       "songid": "d1ff94619f138a4c74961b4b",
       "title": "Maze No.9",
-      "image": "images/d1ff94619f138a4c74961b4b.webp"
+      "image": "images/d1ff94619f138a4c74961b4b.webp",
+      "digest": "07f09f79b33371f566f5e7b536a581cd7f1aa61e5476cf163a53203079c9aa32"
     },
     {
       "songid": "7c694b819be6e68ad5bb3319",
       "title": "False Embellishment",
-      "image": "images/7c694b819be6e68ad5bb3319.webp"
+      "image": "images/7c694b819be6e68ad5bb3319.webp",
+      "digest": "c2a90055884991b3a098498e1ac00b69e275c1f90b275bd1b4b14375b377290d"
     },
     {
       "songid": "4f1d717d5db001c6aa9bd795",
       "title": "KYOREN ROMANCE",
-      "image": "images/4f1d717d5db001c6aa9bd795.webp"
+      "image": "images/4f1d717d5db001c6aa9bd795.webp",
+      "digest": "af743f81533e74f09260dc7c52fefea715e5e57c40646da4fcd833c093f40b7b"
     },
     {
       "songid": "049e73a4dabc18c18f04ca25",
       "title": "Spider's Thread",
-      "image": "images/049e73a4dabc18c18f04ca25.webp"
+      "image": "images/049e73a4dabc18c18f04ca25.webp",
+      "digest": "deda5e1446071de83e58d69d859fa981155b7cbc0d368c32f7a95cdf2bed895e"
     },
     {
       "songid": "6f02c87dd02ff5aa7890d26f",
       "title": "Clotho and the stargazer",
-      "image": "images/6f02c87dd02ff5aa7890d26f.webp"
+      "image": "images/6f02c87dd02ff5aa7890d26f.webp",
+      "digest": "021cdb985a23cd31fe7bcaa25a9bcb8f5e131206ad2d1274f3dfe07c0aee9f58"
     },
     {
       "songid": "f1ba0dee66fe3729975d7742",
       "title": "Gensou no Satellite",
-      "image": "images/f1ba0dee66fe3729975d7742.webp"
+      "image": "images/f1ba0dee66fe3729975d7742.webp",
+      "digest": "d3f8509fb4ca2d4ee1142343ebe56765dc70c2297890aeadf58d4da87cb7d6c3"
     },
     {
       "songid": "d6c392519bcb56db106934da",
       "title": "Misdeed -la bonté de Dieu et l'origine du mal-",
-      "image": "images/d6c392519bcb56db106934da.webp"
+      "image": "images/d6c392519bcb56db106934da.webp",
+      "digest": "f6e2c13d8cdf2e5858bba32dde177e24158db3d33d77be1340565966155bc3bf"
     },
     {
       "songid": "b58406086ef5dfad4c825427",
       "title": "Divine Light of Myriad",
-      "image": "images/b58406086ef5dfad4c825427.webp"
+      "image": "images/b58406086ef5dfad4c825427.webp",
+      "digest": "e85d8b9c1b986a60264cb1b5f2d75df78b0ea17947d0fa3cad87b58bb6ad68d8"
     },
     {
       "songid": "b794dc0b440f5d2670d8ae5b",
       "title": "Solitary Dream",
-      "image": "images/b794dc0b440f5d2670d8ae5b.webp"
+      "image": "images/b794dc0b440f5d2670d8ae5b.webp",
+      "digest": "7805e7cb680035a96d5f62e7473d7a12201691a49a43237f9bf2ef79566e2d1a"
     },
     {
       "songid": "610f778f412d9f26d29b01a8",
       "title": "Heart",
-      "image": "images/610f778f412d9f26d29b01a8.webp"
+      "image": "images/610f778f412d9f26d29b01a8.webp",
+      "digest": "a095d52aa409f3cc4bff95ae35cf6effd43e3ae55500745a47f9ad36bba3056d"
     },
     {
       "songid": "27985d327ea28501ef184653",
       "title": "Heartache",
-      "image": "images/27985d327ea28501ef184653.jpg"
+      "image": "images/27985d327ea28501ef184653.jpg",
+      "digest": "ef94741f0b8fd0e0552e0280fbe7c3fe5fa5ec42ccfeff6dafe6760547c10ca5"
     },
     {
       "songid": "005841bab7052377833c5ada",
       "title": "Cosmo Pop Funclub",
-      "image": "images/005841bab7052377833c5ada.webp"
+      "image": "images/005841bab7052377833c5ada.webp",
+      "digest": "2e7fdb2cc237b9181f20012d9dd26e5aa719d21f979394e5f6dab51243384cfa"
     },
     {
       "songid": "410f95a6accc655484e3a572",
       "title": "Last Goodbye",
-      "image": "images/410f95a6accc655484e3a572.jpg"
+      "image": "images/410f95a6accc655484e3a572.jpg",
+      "digest": "26b7880a0cbfcb00438a4dd806fdf6bf97e39560ffe558ff4ce8e1911ccac132"
     },
     {
       "songid": "8fe73acd945f79999f1ef74c",
       "title": "SAIKYO STRONGER",
-      "image": "images/8fe73acd945f79999f1ef74c.webp"
+      "image": "images/8fe73acd945f79999f1ef74c.webp",
+      "digest": "7ea4fddae6dccdd38e1b22c01fcf8fb2bdb4d61e674a4e146c2cef09e048172f"
     },
     {
       "songid": "43d07a5e5cf819698f2ad085",
       "title": "Your Best Nightmare",
-      "image": "images/43d07a5e5cf819698f2ad085.jpg"
+      "image": "images/43d07a5e5cf819698f2ad085.jpg",
+      "digest": "5a03d5ed685c99c6d2823039820973451d94b9c8de56ffe51ed203516fedff77"
     },
     {
       "songid": "1eb381e1e30d2e9190f7518b",
       "title": "Sucromania",
-      "image": "images/1eb381e1e30d2e9190f7518b.webp"
+      "image": "images/1eb381e1e30d2e9190f7518b.webp",
+      "digest": "5e519ed824c2244bf90e0d50a63455668d4d4baf79cb7f4bcabf0b9b841343df"
     },
     {
       "songid": "0202478cf2b687bf5555d989",
       "title": "April showers",
-      "image": "images/0202478cf2b687bf5555d989.webp"
+      "image": "images/0202478cf2b687bf5555d989.webp",
+      "digest": "6a918f87613197e7dd21d0c1160f396c2293f6d8ff17e62c7a09891c178d3d3f"
     },
     {
       "songid": "e77fa19d80d0473a0d67505c",
       "title": "The Forgotten Forest Haven",
-      "image": "images/e77fa19d80d0473a0d67505c.webp"
+      "image": "images/e77fa19d80d0473a0d67505c.webp",
+      "digest": "e32075bf76b1571ea9b08f3c994c10a0440b27c7760ef986ba024e0b37ed72b2"
     },
     {
       "songid": "1c61965ba5531ca7aa4c336a",
       "title": "Shinchoku Doudesuka?",
-      "image": "images/1c61965ba5531ca7aa4c336a.webp"
+      "image": "images/1c61965ba5531ca7aa4c336a.webp",
+      "digest": "dd4bfcc93963c3d39d29df74417d1f05ca5668530fa94ff67fbbbfb989e841f4"
     },
     {
       "songid": "1aea248c36bba95acc4d7e5a",
       "title": "Spider Dance",
-      "image": "images/1aea248c36bba95acc4d7e5a.jpg"
+      "image": "images/1aea248c36bba95acc4d7e5a.jpg",
+      "digest": "a144fe0be0355c7da4a7b5da48805fd5b8e8f23264151686d0346953a9e5ec2d"
     },
     {
       "songid": "37d19cb761555c09bcea455a",
       "title": "Spear of Justice",
-      "image": "images/37d19cb761555c09bcea455a.jpg"
+      "image": "images/37d19cb761555c09bcea455a.jpg",
+      "digest": "b348ded63bb376e5e0d1c39c8aebf743a51e5deaa1b7dd843d551a080e1c49fd"
     },
     {
       "songid": "5de1c7f4e767c2da69ec7203",
       "title": "Dialnote",
-      "image": "images/5de1c7f4e767c2da69ec7203.webp"
+      "image": "images/5de1c7f4e767c2da69ec7203.webp",
+      "digest": "f06a58a76f95fba5763c3bf1ed4cba65b0990c1c4f83f8686eea25a28c13cb8f"
     },
     {
       "songid": "c75727afade9a75822a33048",
       "title": "Bamboo",
-      "image": "images/c75727afade9a75822a33048.webp"
+      "image": "images/c75727afade9a75822a33048.webp",
+      "digest": "ebe5388a79358a487bd338a6057c3a53b142e5546f9a39cc9740073ce5a29ea1"
     },
     {
       "songid": "0553d35c5ef7dfbc7da1381a",
       "title": "Extradimensional Cosmic Phenomenon",
-      "image": "images/0553d35c5ef7dfbc7da1381a.webp"
+      "image": "images/0553d35c5ef7dfbc7da1381a.webp",
+      "digest": "708b4b49db4e1d507bbb708b6698925d2c24d36b81568253f44b6e714c484e7b"
     },
     {
       "songid": "fb84a3a6f5a84ec636e0ae57",
       "title": "Twilight Concerto",
-      "image": "images/fb84a3a6f5a84ec636e0ae57.webp"
+      "image": "images/fb84a3a6f5a84ec636e0ae57.webp",
+      "digest": "f9959a6738b0727619eda7ee344f633c062464eca0b2c902984dd72c112fc573"
     },
     {
       "songid": "6d711d6bfd1d35dc46bc79b8",
       "title": "Illegal Paradise",
-      "image": "images/6d711d6bfd1d35dc46bc79b8.webp"
+      "image": "images/6d711d6bfd1d35dc46bc79b8.webp",
+      "digest": "3f0e78e3125eadbbaa4959f0e8791546490f3cd69fcc0f85cc34f1c0dd6f01d6"
     },
     {
       "songid": "955da3c4c076b89daea3999b",
       "title": "Tsuki ni Murakumo, Hana ni Kaze",
-      "image": "images/955da3c4c076b89daea3999b.webp"
+      "image": "images/955da3c4c076b89daea3999b.webp",
+      "digest": "bd9da727816eb494c6768030517646fe965222541157f5c90eada49c6274c477"
     },
     {
       "songid": "956fbc70bb85ab68b95b0870",
       "title": "Telepathy",
-      "image": "images/956fbc70bb85ab68b95b0870.webp"
+      "image": "images/956fbc70bb85ab68b95b0870.webp",
+      "digest": "33bc9db677a1541dedb679fc2bfc5e21052dce97c06ab3c05d1133de6a747531"
     },
     {
       "songid": "132ff95c353a36a21dab88ae",
       "title": "Distortion Human",
-      "image": "images/132ff95c353a36a21dab88ae.webp"
+      "image": "images/132ff95c353a36a21dab88ae.webp",
+      "digest": "445e137804e4ad0efebf1b81d528b41ef69d1ed8e9d28a75b6256389effc0677"
     },
     {
       "songid": "00c65fcf179f153726b1f37e",
       "title": "Dancin' on a Cat's Paw",
-      "image": "images/00c65fcf179f153726b1f37e.webp"
+      "image": "images/00c65fcf179f153726b1f37e.webp",
+      "digest": "b71da9fe1e7c3f1e12d5682c43b04127ee1c8dc4a31d06c0b3118c2dd3b54367"
     },
     {
       "songid": "9680061233ff43e1a06b3634",
       "title": "Wake in Hour",
-      "image": "images/9680061233ff43e1a06b3634.webp"
+      "image": "images/9680061233ff43e1a06b3634.webp",
+      "digest": "76624b3955b5f1efce5f6041cf9f2e605c8da57ccdfac778a0b8fd189e1b05f9"
     },
     {
       "songid": "2640577659b92b9ae3159a23",
       "title": "Harutopia ~Utopia of Spring~",
-      "image": "images/2640577659b92b9ae3159a23.jpg"
+      "image": "images/2640577659b92b9ae3159a23.jpg",
+      "digest": "369ff3726be05301d2099968f9af1f292e90528e2a7186b5b623c081cc10e8a6"
     },
     {
       "songid": "cc0a606915703cefdba55a71",
       "title": "Hiiro Gekka, Kyoushou no Zetsu (nayuta 2017 ver.)",
-      "image": "images/cc0a606915703cefdba55a71.webp"
+      "image": "images/cc0a606915703cefdba55a71.webp",
+      "digest": "8ad977a5db62c88ad455c99538fea9fa632fc3e2869214a3ff1732d2712ce35d"
     },
     {
       "songid": "653d7c0f4c070268f27979cb",
       "title": "Hikari",
-      "image": "images/653d7c0f4c070268f27979cb.webp"
+      "image": "images/653d7c0f4c070268f27979cb.webp",
+      "digest": "727bcb742c28a58d32a36d84b288e3d8a5c50aaa6e37518eec893043f67708ae"
     },
     {
       "songid": "1a6fc07137e44c04c8015558",
       "title": "PICO-Pico-Translation!",
-      "image": "images/1a6fc07137e44c04c8015558.webp"
+      "image": "images/1a6fc07137e44c04c8015558.webp",
+      "digest": "81bbb5f24f4f8543d2c5610e0a51a7558a66f71996d4c03ea71590c43e21050a"
     },
     {
       "songid": "2c61b7a34c644418a3033764",
       "title": "Evening in Scarlet",
-      "image": "images/2c61b7a34c644418a3033764.webp"
+      "image": "images/2c61b7a34c644418a3033764.webp",
+      "digest": "6303a590eab502d29444466eb0124e253aba12f18e76dd9e3cbe119f7dac422f"
     },
     {
       "songid": "b3930728779e8e730f8c3e88",
       "title": "LunarOrbit -believe in the Espebranch road-",
-      "image": "images/b3930728779e8e730f8c3e88.webp"
+      "image": "images/b3930728779e8e730f8c3e88.webp",
+      "digest": "7fc22c2623f65cdaca0e8560f9056ed803e8b3981d3d6e3c600ab48862c2224f"
     },
     {
       "songid": "6446a4358a94d6884cae9f3c",
       "title": "Hybris (The one who shattered)",
-      "image": "images/6446a4358a94d6884cae9f3c.webp"
+      "image": "images/6446a4358a94d6884cae9f3c.webp",
+      "digest": "63937b6e41f3176092dc9ef69caac6e0bdc9e947423ba79c5f58aba394af8455"
     },
     {
       "songid": "885f9ebd477da4fa32af3443",
       "title": "Impure Bird",
-      "image": "images/885f9ebd477da4fa32af3443.webp"
+      "image": "images/885f9ebd477da4fa32af3443.webp",
+      "digest": "7db68358ed4478c804c358a9256ba8ebd9a50bff7766dd509014707c078e1ad6"
     },
     {
       "songid": "66b69ea0d5895707ea6dec39",
       "title": "Flyburg and Endroll",
-      "image": "images/66b69ea0d5895707ea6dec39.webp"
+      "image": "images/66b69ea0d5895707ea6dec39.webp",
+      "digest": "bbaa0880e59a2289f8978b190d3011cfccdb24c201f1e5e40daa08a3be84000d"
     },
     {
       "songid": "88c0fc2c17c33a3d1814f104",
       "title": "Placebo♥Battler",
-      "image": "images/88c0fc2c17c33a3d1814f104.webp"
+      "image": "images/88c0fc2c17c33a3d1814f104.webp",
+      "digest": "b65888b5a5296e225d4961435ff2f57a655a9fe99c402dfd0779edf765db8494"
     },
     {
       "songid": "94546da03e122a1d8774bc4a",
       "title": "FURETE-MITAI",
-      "image": "images/94546da03e122a1d8774bc4a.webp"
+      "image": "images/94546da03e122a1d8774bc4a.webp",
+      "digest": "d30e8c78c6c645277a1f305033af239d6cfaf179369210f59ca939ad6bd3f3f1"
     },
     {
       "songid": "6bf699e33a876e7966052c03",
       "title": "Prayer",
-      "image": "images/6bf699e33a876e7966052c03.webp"
+      "image": "images/6bf699e33a876e7966052c03.webp",
+      "digest": "51acb11749b4367f14a6e2075cd52ac9627f3006795302cea90c363897c303a3"
     },
     {
       "songid": "afffbaad6d98332b9e364ef6",
       "title": "Can I Friend You on Bassbook? Lol",
-      "image": "images/afffbaad6d98332b9e364ef6.webp"
+      "image": "images/afffbaad6d98332b9e364ef6.webp",
+      "digest": "f503eda3ebe5bb1c583c9f0b98196706c515ca1fd24567bbdb326f77850d4372"
     },
     {
       "songid": "6ae0ba7f5937851c0af93173",
       "title": "Hotarubi no Yuki",
-      "image": "images/6ae0ba7f5937851c0af93173.webp"
+      "image": "images/6ae0ba7f5937851c0af93173.webp",
+      "digest": "70eef0e29834ea146833421341e824f59fe3c0bc4f4134079038cb92b2171a1d"
     },
     {
       "songid": "3c1ad1abe90b5c2194df1f14",
       "title": "World Ender",
-      "image": "images/3c1ad1abe90b5c2194df1f14.webp"
+      "image": "images/3c1ad1abe90b5c2194df1f14.webp",
+      "digest": "e322c592581a102a1c33e0821655836f41f3620404ce0553bad67cd775f31b76"
     },
     {
       "songid": "b24db9502234725f64f86c6c",
       "title": "A Wandering Melody of Love",
-      "image": "images/b24db9502234725f64f86c6c.webp"
+      "image": "images/b24db9502234725f64f86c6c.webp",
+      "digest": "ef0ecfde4e820477f16d300e050e971e1bbf502288e0f8bcbbbbb6956c113e2d"
     },
     {
       "songid": "8b3ead369cba0623601248ca",
       "title": "Redraw the Colorless World",
-      "image": "images/8b3ead369cba0623601248ca.webp"
+      "image": "images/8b3ead369cba0623601248ca.webp",
+      "digest": "b2b69ce112c8ac76497748ad9d03733621f45cad209be1cff29f9566e70bb29a"
     },
     {
       "songid": "e7bf75453842d434e62f51d3",
       "title": "Lawless Point",
-      "image": "images/e7bf75453842d434e62f51d3.webp"
+      "image": "images/e7bf75453842d434e62f51d3.webp",
+      "digest": "ca647f509ffd7457f56af4d80e04ab5e81564fc121d8c2d4c45141bd35446bef"
     },
     {
       "songid": "f959b8939ca289ee9d3ac5cc",
       "title": "Melty Rhapsody",
-      "image": "images/f959b8939ca289ee9d3ac5cc.webp"
+      "image": "images/f959b8939ca289ee9d3ac5cc.webp",
+      "digest": "09d4045291c5609f5648a160fe0aa84734d0f00e02b3c413f6b8c7c34247e851"
     },
     {
       "songid": "132b5ec232d91033930655b6",
       "title": "trappola bewitching",
-      "image": "images/132b5ec232d91033930655b6.webp"
+      "image": "images/132b5ec232d91033930655b6.webp",
+      "digest": "c1a37d65f6a0156ab0100e2054bd7926dea64791137963f0f282276ff749c868"
     },
     {
       "songid": "97b64517fc16ef26186f21f0",
       "title": "Yosakura Fubuki",
-      "image": "images/97b64517fc16ef26186f21f0.webp"
+      "image": "images/97b64517fc16ef26186f21f0.webp",
+      "digest": "149a189de24aec0c4aca688b44b3877e78326b89ca4b7599453ec1e28db0a81a"
     },
     {
       "songid": "ce0501da79c4c1659a380b70",
       "title": "yomibito_shirazu",
-      "image": "images/ce0501da79c4c1659a380b70.webp"
+      "image": "images/ce0501da79c4c1659a380b70.webp",
+      "digest": "83fba61ba3f8ca2840158ec6307aced1c4d01722ac63bcce650001bd7a55b2e8"
     },
     {
       "songid": "23d6e5877d912534038df223",
       "title": "Lavie",
-      "image": "images/23d6e5877d912534038df223.webp"
+      "image": "images/23d6e5877d912534038df223.webp",
+      "digest": "0cafb8593350a9392ca5c87188a680d86f68d2fffb03812c6e421766a890fa18"
     },
     {
       "songid": "f3415eeeb35fd953e745efca",
       "title": "Raven's Pride",
-      "image": "images/f3415eeeb35fd953e745efca.webp"
+      "image": "images/f3415eeeb35fd953e745efca.webp",
+      "digest": "9ed3db2f895046c88dad3ad3f0854bde2a3dc61cd57afc6a6720a0557673f5c8"
     },
     {
       "songid": "f2f733b8b9c832fda1e4d2c2",
       "title": "REKKA RESONANCE",
-      "image": "images/f2f733b8b9c832fda1e4d2c2.webp"
+      "image": "images/f2f733b8b9c832fda1e4d2c2.webp",
+      "digest": "63a7d0e9b12bad0c01dc02d918b0c80ca439ed3225421ee832bf86e50a9fa1b4"
     },
     {
       "songid": "af1afecacbed7a4269929db0",
       "title": "͟͝͞Ⅱ́̕",
-      "image": "images/af1afecacbed7a4269929db0.webp"
+      "image": "images/af1afecacbed7a4269929db0.webp",
+      "digest": "330894403f3007fb004f29d2ee01178d765106d38fe27e66729d94cf3ec19004"
     },
     {
       "songid": "76ed65bc56ea84b5284e9296",
       "title": "#1f1e33",
-      "image": "images/76ed65bc56ea84b5284e9296.webp"
+      "image": "images/76ed65bc56ea84b5284e9296.webp",
+      "digest": "9be440df6f9281e1914879545c7ba72964b9f4fe1398bd72c9b84d8311349533"
     },
     {
       "songid": "d1c836ed9e08fe66b59a6739",
       "title": "+1(UNKNOWN)-NUMBER",
-      "image": "images/d1c836ed9e08fe66b59a6739.webp"
+      "image": "images/d1c836ed9e08fe66b59a6739.webp",
+      "digest": "90bdb9b3106c1ba57039a5b29a87923254541fb1f2fc24e7c2d9f6193a33d05a"
     },
     {
       "songid": "c8e3d8df5d97217bcd713d95",
       "title": "0xe0e1ccull",
-      "image": "images/c8e3d8df5d97217bcd713d95.webp"
+      "image": "images/c8e3d8df5d97217bcd713d95.webp",
+      "digest": "2b734df4f7c8c0e5e76e31491a9288d2b119bfc0a64fca23f0a3d7d1411b22e6"
     },
     {
       "songid": "8c91139aff13a777de7ad23a",
       "title": "10pt8ion",
-      "image": "images/8c91139aff13a777de7ad23a.webp"
+      "image": "images/8c91139aff13a777de7ad23a.webp",
+      "digest": "ae7eb3ec5e16bb5282eaa5f9e8eff5002b7aa0862f6c50e5de358e2d394b9d91"
     },
     {
       "songid": "868ee1a84f68e5c2a48db34a",
       "title": "1F√",
-      "image": "images/868ee1a84f68e5c2a48db34a.webp"
+      "image": "images/868ee1a84f68e5c2a48db34a.webp",
+      "digest": "b399e7b80497a4209f2de62ed699f5128a32f545a479d391623a9e9578be232f"
     },
     {
       "songid": "da2f86802b463cdb46d09a52",
       "title": "3rd Avenue",
-      "image": "images/da2f86802b463cdb46d09a52.webp"
+      "image": "images/da2f86802b463cdb46d09a52.webp",
+      "digest": "8b5a517e39a4541948fc5fcff2ad143187c35f5285a00b967c0694aa96c45f70"
     },
     {
       "songid": "3e47fac0122a6b2627da1a76",
       "title": "7thSense",
-      "image": "images/3e47fac0122a6b2627da1a76.jpg"
+      "image": "images/3e47fac0122a6b2627da1a76.jpg",
+      "digest": "551dd903e3a97804f56a7d09c7dd66051164536822c04174c0598b8bfbc16933"
     },
     {
       "songid": "9dde1aff81c358b5c1911512",
       "title": "8-EM",
-      "image": "images/9dde1aff81c358b5c1911512.webp"
+      "image": "images/9dde1aff81c358b5c1911512.webp",
+      "digest": "58a3a27dae44be557720ce4d0c484a2acf4ed74b3f15ed13523b572e085dec6b"
     },
     {
       "songid": "019302225631a7940f945b5d",
       "title": "99 Glooms",
-      "image": "images/019302225631a7940f945b5d.webp"
+      "image": "images/019302225631a7940f945b5d.webp",
+      "digest": "60ae891f787254af212a4e6dceb16f59c64e3bc7fffe5d15c86ca32094ade375"
     },
     {
       "songid": "e49057bfc6e7c817c66b8a00",
       "title": "[X]",
-      "image": "images/e49057bfc6e7c817c66b8a00.webp"
+      "image": "images/e49057bfc6e7c817c66b8a00.webp",
+      "digest": "ccd2b4ca37369ef254ce896d94c1761de7081a24077a0b98ac0e919a2c484999"
     },
     {
       "songid": "ec572d4737f5f6f3c9cef103",
       "title": "~_+",
-      "image": "images/ec572d4737f5f6f3c9cef103.webp"
+      "image": "images/ec572d4737f5f6f3c9cef103.webp",
+      "digest": "1fdb12e9f83b5bb656d4d9a1f50467f604fbfb7959320f05e26f7d189291ce98"
     },
     {
       "songid": "48217198e4f3d7b210a22181",
       "title": "〇、",
-      "image": "images/48217198e4f3d7b210a22181.jpg"
+      "image": "images/48217198e4f3d7b210a22181.jpg",
+      "digest": "f2f96105e09227ee79652ea840b03c26bbd2ebf000d6ef81c281b34104bd1b5e"
     },
     {
       "songid": "94c8166cbad65d247fcaacc0",
       "title": "Ävril -Flicka i krans-",
-      "image": "images/94c8166cbad65d247fcaacc0.webp"
+      "image": "images/94c8166cbad65d247fcaacc0.webp",
+      "digest": "ba3ee119424865b8540511022a5cbc6b671a469a4d98ade06419e60fba3f67be"
     },
     {
       "songid": "bd504e89162be16eeea78a5b",
       "title": "ΛZΛLEΛ",
-      "image": "images/bd504e89162be16eeea78a5b.webp"
+      "image": "images/bd504e89162be16eeea78a5b.webp",
+      "digest": "a75ee5451f10b0d6e9e8bf1b82e201e0d4a99fb90c4c8001ea5102886265f350"
     },
     {
       "songid": "f554bdca72a230355b6612ea",
       "title": "ΟΔΥΣΣΕΙΑ",
-      "image": "images/f554bdca72a230355b6612ea.webp"
+      "image": "images/f554bdca72a230355b6612ea.webp",
+      "digest": "766e500e31f909731016a754f4c42d16f65992287e98704e0c39f0fbc3e12a82"
     },
     {
       "songid": "45be96c7339c21ed4dac7e8d",
       "title": "αterlβus",
-      "image": "images/45be96c7339c21ed4dac7e8d.webp"
+      "image": "images/45be96c7339c21ed4dac7e8d.webp",
+      "digest": "fcf945f40192c28f0bf04a5e3b3a71510c8be782f95946387892393f1c999688"
     },
     {
       "songid": "31c4843d5a4c690cbd66b8eb",
       "title": "γuarδina",
-      "image": "images/31c4843d5a4c690cbd66b8eb.webp"
+      "image": "images/31c4843d5a4c690cbd66b8eb.webp",
+      "digest": "b256702cd4266f87e16cbc73743bbe20095b6df114c3d5be470f84d1505d260d"
     },
     {
       "songid": "b202ede980bcb3ecacc15590",
       "title": "μ",
-      "image": "images/b202ede980bcb3ecacc15590.webp"
+      "image": "images/b202ede980bcb3ecacc15590.webp",
+      "digest": "2ad6a0ed226198a7d0513e26ebd4f248705d66be2ad33a5ec8ce811ed17f210a"
     },
     {
       "songid": "a1f225d7ce14de4687493cb1",
       "title": "τ (tau)",
-      "image": "images/a1f225d7ce14de4687493cb1.webp"
+      "image": "images/a1f225d7ce14de4687493cb1.webp",
+      "digest": "215715676e3b10b73212f4b52c54132e1db6d4be249d193b767aeeb7b6bd74c0"
     },
     {
       "songid": "8f64f5ed93be31c48bb82846",
       "title": "ω4",
-      "image": "images/8f64f5ed93be31c48bb82846.webp"
+      "image": "images/8f64f5ed93be31c48bb82846.webp",
+      "digest": "3a688ae76b98780469f1a28112cece0da884f35905f9b4690f3b59c44d596ca6"
     },
     {
       "songid": "Die_in",
       "title": "DIE IN",
-      "image": "images/Die_in.webp"
+      "image": "images/Die_in.webp",
+      "digest": "b823b1801adc4323ec37103c7bb234fcdde450d207ebd15da13dfb84adf6bc92"
     },
     {
       "songid": "CataclysmCry",
       "title": "Cataclysm Cry",
-      "image": "images/Cataclysm.webp"
+      "image": "images/CataclysmCry.webp",
+      "digest": "849c04f4f548e863e1ac556c01531eb75df90ae96182e10c5066c7f4e7462960"
     },
     {
       "songid": "RivenPilgrimage",
       "title": "Riven Pilgrimage",
-      "image": "images/Riven.webp"
+      "image": "images/RivenPilgrimage.webp",
+      "digest": "b077ddd662e9797c09a8e43745e8bfcd71ee5513116b8f80c5b09a5e71a245da"
     },
     {
       "songid": "un",
       "title": "un",
-      "image": "images/Un.webp"
+      "image": "images/un.webp",
+      "digest": "829178a1fea81a636e888126c9f069c659fbb5bab287cbc9417bf96acdfd8a1b"
     },
     {
       "songid": "DreadArea",
       "title": "Dread Area",
-      "image": "images/Dread_area.webp"
+      "image": "images/DreadArea.webp",
+      "digest": "01a676b5846a0bc891e1f77da13684825ccdd1b69d1a9cea6d25f9e58599fdea"
     },
     {
       "songid": "Balor",
       "title": "Balor",
-      "image": "images/Balor.webp"
+      "image": "images/Balor.webp",
+      "digest": "f523899612960e2cbdfa190b4cd889fdcae6c3d20b39f7bb9010b179746784e5"
     },
     {
       "songid": "Ember",
       "title": "Ember",
-      "image": "images/Songs_ember.jpg"
+      "image": "images/Ember.jpg",
+      "digest": "08dc82f781d39c0e67e1a66e4153bf2058ac4bf67992558398b63d0e98cdc5c4"
     },
     {
       "songid": "DEINOSPHAINEIN",
       "title": "DEINOS PHAINEIN",
-      "image": "images/Songs_deinosphainein.jpg"
+      "image": "images/DEINOSPHAINEIN.jpg",
+      "digest": "383328f52f1b0de786a5372e1950c0c63ccfbc987e614b9497b8bda5309a4b85"
     },
     {
       "songid": "sacrosanct",
       "title": "⊥⊬",
-      "image": "images/Songs_sacrosanct.jpg"
+      "image": "images/sacrosanct.jpg",
+      "digest": "270d8539231cf6a040efa3e4d727f62b3134e3c175e1c508f88eb10d0900215d"
     },
     {
       "songid": "chateaudecartes",
       "title": "Château de cartes",
-      "image": "images/Songs_chateaudecartes.jpg"
+      "image": "images/chateaudecartes.jpg",
+      "digest": "32e46e0e8485e6a53202a12c93cb2c29df1c9c3ba7ec5727c7a7f375617100a3"
+    },
+    {
+      "songid": "etherdrive",
+      "title": "Ether Drive",
+      "image": "images/etherdrive.jpg",
+      "digest": "0c007069ae049c2bde0b043ab7316bc3eb9c49f4a4818da1f2f953b4084139cd"
+    },
+    {
+      "songid": "ran",
+      "title": "Ran",
+      "image": "images/ran.jpg",
+      "digest": "45129fce95e82e64cfa8e2afce1bb6c07626b0cc76fb2cdfaac28e8145df94bf"
+    },
+    {
+      "songid": "fatality",
+      "title": "Fatality",
+      "image": "images/fatality.jpg",
+      "digest": "38cc375118c8c85ce5ce56dcbbee9c751ac05cae8f837254c6d71db7485d32b8"
+    },
+    {
+      "songid": "schrago",
+      "title": "Schra Go (Uchina Time)",
+      "image": "images/schrago.jpg",
+      "digest": "019a6152814721c2ce2551b6bb0e37c5b1cead4fcdac4b24565739d8f07f35ea"
+    },
+    {
+      "songid": "parallax",
+      "title": "Parallax",
+      "image": "images/parallax.jpg",
+      "digest": "9efdccc0fbd8998597dbb0918f39764d66651e915cf7c631cdcc8740f15a79cf"
+    },
+    {
+      "songid": "trickmaster",
+      "title": "Tr!cK Ma?tEr",
+      "image": "images/trickmaster.jpg",
+      "digest": "bd45ee1809cd38424471579c1825532ec2751f764b116ba33caec31d2aed19ba"
+    },
+    {
+      "songid": "voyagetofuture",
+      "title": "Voyage to the Future",
+      "image": "images/voyagetofuture.jpg",
+      "digest": "5b46ba64876292acb4ad9f61b8f2aa9fffb9eabaf68c07d81dd801ff199bcd1e"
+    },
+    {
+      "songid": "speedoflight",
+      "title": "Speed of Light",
+      "image": "images/speedoflight.jpg",
+      "digest": "78e8aeab559f6089e21170c80e4c6b9f01d48fe0f5913308b37ed13109b9be5a"
+    },
+    {
+      "songid": "fadingsky",
+      "title": "Fading Sky",
+      "image": "images/fadingsky.jpg",
+      "digest": "153f91a91dc0c31f95768f06b0a7e178e6fc74836fdc5ee7a23c5965318ac984"
+    },
+    {
+      "songid": "missyou",
+      "title": "Miss You",
+      "image": "images/missyou.jpg",
+      "digest": "1e2a393669a3a9d07ebbfe4cc7a3eb045df0a1d64527cff0fe0f048050c498dd"
+    },
+    {
+      "songid": "radiant",
+      "title": "Radiant",
+      "image": "images/radiant.jpg",
+      "digest": "a39693dbe831023d5c4c27e113f38527600e7ea3516da86758a5a23e08c1313f"
+    },
+    {
+      "songid": "hascome",
+      "title": "......已至。",
+      "image": "images/hascome.jpg",
+      "digest": "72b635be2a98475a4679685e4f3e8c1e1f9594e54c9e9c46bb3e99f34c76d7aa"
+    },
+    {
+      "songid": "opspectheme",
+      "title": "Operation Spectrum Battle Theme",
+      "image": "images/opspectheme.jpg",
+      "digest": "c01f7c299283a127ceb7bb57552e42bb2b2a32955d9d875bdd887951537ec602"
+    },
+    {
+      "songid": "somniomancer",
+      "title": "Somniomancer [null set]",
+      "image": "images/somniomancer.jpg",
+      "digest": "f79e105f12dff51acdd31172ae1ec6ac1920f411bb9289891ee81767804697e1"
+    },
+    {
+      "songid": "alive",
+      "title": "ALIVE",
+      "image": "images/alive.jpg",
+      "digest": "18fb2ce1ba89273ad7dc4c5f64426f7e723e8b52d065b1bf0fc1017a2f23515f"
+    },
+    {
+      "songid": "renegadeark",
+      "title": "Renegade",
+      "image": "images/renegadeark.jpg",
+      "digest": "ed4cdb87d7b83ad708295dfb4538f00e5b5e7c0dd71eb177f0128d0822e3cd9b"
+    },
+    {
+      "songid": "bittertimes",
+      "title": "Bitter Times",
+      "image": "images/bittertimes.jpg",
+      "digest": "bc8075e6c6880bede148934c3237128b1190651887254dd656c06bec3da715da"
+    },
+    {
+      "songid": "dancingmoon",
+      "title": "Dancing on the Moon",
+      "image": "images/dancingmoon.jpg",
+      "digest": "4db25dbbe08597e4c0d6889d3987b086a1edd7b62e19b987225d353a4d1f4e6d"
+    },
+    {
+      "songid": "macchitodoncho",
+      "title": "Match to Doncho",
+      "image": "images/macchitodoncho.jpg",
+      "digest": "c03b1bea977f981c1cff71ef62f919200999e48d3cb76ab4752078260c3dda91"
+    },
+    {
+      "songid": "raiden",
+      "title": "Rαiden",
+      "image": "images/raiden.jpg",
+      "digest": "65ea3908b3b6af25616823ff339de9e208c058655ecca8814bb7be9a4ce5fc43"
+    },
+    {
+      "songid": "everything",
+      "title": "Everything",
+      "image": "images/everything.jpg",
+      "digest": "d833b6be4bff2d23bc621ee687a57fb84a40cba766c89136d4113774eb972989"
     }
   ]
 }

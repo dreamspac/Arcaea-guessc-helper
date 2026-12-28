@@ -1030,7 +1030,7 @@
       "songid": "647f0335bdfa833baab3c2e8",
       "title": "GIMMICK",
       "artist": "Ms.Sill",
-      "image": "images/647f0335bdfa833baab3c2e8.webp"
+      "image": "images/647f0335bdfa833baab3c2e8.jpg"
     },
     {
       "songid": "789da217fdaaad40226564eb",
@@ -3328,25 +3328,25 @@
       "songid": "CataclysmCry",
       "title": "Cataclysm Cry",
       "artist": "Aid",
-      "image": "images/Cataclysm.webp"
+      "image": "images/CataclysmCry.webp"
     },
     {
       "songid": "RivenPilgrimage",
       "title": "Riven Pilgrimage",
       "artist": "rejection & Supire feat. eili",
-      "image": "images/Riven.webp"
+      "image": "images/RivenPilgrimage.webp"
     },
     {
       "songid": "un",
       "title": "un",
       "artist": "黒魔",
-      "image": "images/Un.webp"
+      "image": "images/un.webp"
     },
     {
       "songid": "DreadArea",
       "title": "Dread Area",
       "artist": "Ashrount vs. 打打だいず",
-      "image": "images/Dread_area.webp"
+      "image": "images/DreadArea.webp"
     },
     {
       "songid": "Balor",
@@ -3358,25 +3358,151 @@
       "songid": "Ember",
       "title": "Ember",
       "artist": "Powerless & siqlo feat. Tia",
-      "image": "images/Songs_ember.jpg"
+      "image": "images/Ember.jpg"
     },
     {
       "songid": "DEINOSPHAINEIN",
       "title": "DEINOS PHAINEIN",
       "artist": "Blacklolita vs Juggernaut.",
-      "image": "images/Songs_deinosphainein.jpg"
+      "image": "images/DEINOSPHAINEIN.jpg"
     },
     {
       "songid": "sacrosanct",
       "title": "⊥⊬",
       "artist": "Silentroom Dismantled XOR かたぎり",
-      "image": "images/Songs_sacrosanct.jpg"
+      "image": "images/sacrosanct.jpg"
     },
     {
       "songid": "chateaudecartes",
       "title": "Château de cartes",
       "artist": "Inverted Silence ft. Pernelle",
-      "image": "images/Songs_chateaudecartes.jpg"
+      "image": "images/chateaudecartes.jpg"
+    },
+    {
+      "songid": "etherdrive",
+      "title": "Ether Drive",
+      "artist": "crayvxn",
+      "image": "images/etherdrive.jpg"
+    },
+    {
+      "songid": "ran",
+      "title": "Ran",
+      "artist": "Feryquitous",
+      "image": "images/ran.jpg"
+    },
+    {
+      "songid": "fatality",
+      "title": "Fatality",
+      "artist": "Renpul",
+      "image": "images/fatality.jpg"
+    },
+    {
+      "songid": "schrago",
+      "title": "Schra Go (Uchina Time)",
+      "artist": "REMO-CON",
+      "image": "images/schrago.jpg"
+    },
+    {
+      "songid": "parallax",
+      "title": "Parallax",
+      "artist": "xi vs ak+q (lowiro)",
+      "image": "images/parallax.jpg"
+    },
+    {
+      "songid": "trickmaster",
+      "title": "Tr!cK Ma?tEr",
+      "artist": "Nothing But Requiem",
+      "image": "images/trickmaster.jpg"
+    },
+    {
+      "songid": "voyagetofuture",
+      "title": "Voyage to the Future",
+      "artist": "Shunji Fujii feat. 千花",
+      "image": "images/voyagetofuture.jpg"
+    },
+    {
+      "songid": "speedoflight",
+      "title": "Speed of Light",
+      "artist": "DJ OKAWARI, 二宮愛",
+      "image": "images/speedoflight.jpg"
+    },
+    {
+      "songid": "fadingsky",
+      "title": "Fading Sky",
+      "artist": "AJURIKA",
+      "image": "images/fadingsky.jpg"
+    },
+    {
+      "songid": "missyou",
+      "title": "Miss You",
+      "artist": "David Lin, Erik Castro",
+      "image": "images/missyou.jpg"
+    },
+    {
+      "songid": "radiant",
+      "title": "Radiant",
+      "artist": "Mary Clare, Erik Castro",
+      "image": "images/radiant.jpg"
+    },
+    {
+      "songid": "hascome",
+      "title": "......已至。",
+      "artist": "秋田真典",
+      "image": "images/hascome.jpg"
+    },
+    {
+      "songid": "opspectheme",
+      "title": "Operation Spectrum Battle Theme",
+      "artist": "cybermiso, DOT96, tigerlily",
+      "image": "images/opspectheme.jpg"
+    },
+    {
+      "songid": "somniomancer",
+      "title": "Somniomancer [null set]",
+      "artist": "Crywolf",
+      "image": "images/somniomancer.jpg"
+    },
+    {
+      "songid": "alive",
+      "title": "ALIVE",
+      "artist": "Obadiah Brown-Beach, Cristina Vee",
+      "image": "images/alive.jpg"
+    },
+    {
+      "songid": "renegadeark",
+      "title": "Renegade",
+      "artist": "Jason Walsh, Substantial, X. ARI",
+      "image": "images/renegadeark.jpg"
+    },
+    {
+      "songid": "bittertimes",
+      "title": "Bitter Times",
+      "artist": "celesti whispers & Patricia Taxxon",
+      "image": "images/bittertimes.jpg"
+    },
+    {
+      "songid": "dancingmoon",
+      "title": "Dancing on the Moon",
+      "artist": "roop",
+      "image": "images/dancingmoon.jpg"
+    },
+    {
+      "songid": "macchitodoncho",
+      "title": "Match to Doncho",
+      "artist": "Juka_Box feat. 綜花",
+      "image": "images/macchitodoncho.jpg"
+    },
+    {
+      "songid": "raiden",
+      "title": "Rαiden",
+      "artist": "WHITEFISTS feat. 相宮零",
+      "image": "images/raiden.jpg"
+    },
+    {
+      "songid": "everything",
+      "title": "Everything",
+      "artist": "Avans",
+      "image": "images/everything.jpg"
     }
   ]
 }

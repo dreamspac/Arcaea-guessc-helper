@@ -1,15 +1,15 @@
-# Arcaea Guessc Helper
+# Arcaea Guessc Helper v1.0.2
 
 从一小块 Arcaea 曲绘中识别曲目。粘贴截图后，程序会显示完整曲绘、曲名和曲师，点击 **复制曲名** 即可复制答案。
 
-**[下载 Windows 便携版](https://github.com/dreamspac/Arcaea-guessc-helper/releases)** · [快速上手](#快速上手) · [识别示例](#识别示例) · [更新曲库](#更新曲库)
+**[下载 Windows 便携版](https://github.com/dreamspac/Arcaea-guessc-helper/releases/latest)** · [快速上手](#快速上手) · [识别示例](#识别示例) · [更新记录](#更新记录) · [更新曲库](#更新曲库)
 
 ## 快速上手
 
 适用于 **Windows 10 / 11（64 位 x64）**。
 
-1. 在发布页的 **Assets** 中下载便携版压缩包，完整解压到同一个文件夹。
-2. 双击 `ArcaeaGuessc.exe`，等待曲库准备完成。
+1. 在发布页的 **Assets** 中下载 `guessc.zip`，完整解压到同一个文件夹。
+2. 双击 `Arcaea guessc-helper.exe`，等待曲库准备完成。
 3. 将局部曲绘截图复制到剪贴板，切回程序，按 **Ctrl + V** 或点击左上角的 **粘贴曲绘**。
 4. 对照完整曲绘确认结果，点击 **复制曲名**。如果有多个相似结果，可以在表格中比较排名、曲名、曲师、匹配分（0–100）和匹配依据。
 
@@ -52,9 +52,14 @@
 
 </details>
 
+## 更新记录
+
+- **v1.0.2**　加快曲库加载和截图识别，支持增量更新，统一曲绘文件名。
+- **v1.0.1**　新增 21 张曲绘，共 584 张，收录至 [Arcaea 7.3.11](https://wiki.arcaea.cn/版本更新日志)。
+
 ## 更新曲库
 
-便携版收录了 Arcaea 7.0.260 的全部曲绘。点击程序右下角的 **打开资源库文件夹**，即可进入 [`resources/`](resources/)。
+点击程序右下角的 **打开资源库文件夹**，即可进入 [`resources/`](resources/)。
 
 | 位置 | 内容 |
 | --- | --- |
@@ -63,7 +68,7 @@
 
 新增曲目时，按以下步骤手动更新曲库。
 
-1. 将新曲绘放入 `resources/images/`。
+1. 将新曲绘命名为 `<songid>.<扩展名>`，放入 `resources/images/`。
 2. 打开 `resources/songlist.json`，在 `songs` 数组中按已有条目的格式添加一条记录。填写唯一的 `songid`、曲名 `title`、曲师 `artist` 和图片路径 `image`。
 3. 保存文件并重启程序。更新后首次加载曲库可能需要较长时间。
 
