@@ -2,7 +2,7 @@
 
 从一小块 Arcaea 曲绘中识别曲目。粘贴截图后，程序会显示完整曲绘、曲名和曲师，点击 **复制曲名** 即可复制答案。
 
-**[下载 Windows 便携版](https://github.com/dreamspac/Arcaea_guessc_helper/releases)** · [快速上手](#快速上手) · [识别示例](#识别示例) · [更新曲库](#更新曲库)
+**[下载 Windows 便携版](https://github.com/dreamspac/Arcaea-guessc-helper/releases)** · [快速上手](#快速上手) · [识别示例](#识别示例) · [更新曲库](#更新曲库)
 
 ## 快速上手
 
